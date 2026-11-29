@@ -24,7 +24,52 @@ window.BRIEFINGS = [
     "Das Briefing gibt es auch als Story auf Instagram, das wichtigste Thema des Tages als Karussell."
    ]
   },
-  "abend": null,
+  "abend": {
+   "titel": "Tagesrückblick",
+   "audio": null,
+   "dauer": null,
+   "themen": [
+    "Spanien: Prognosen sehen PP und Vox vor der absoluten Mehrheit, Sánchez droht die Abwahl",
+    "Schweiz: Ja zu Feuerwerksinitiative und Kriegsmaterialgesetz, Nein zu Mehrwertsteuer und Ehepaar-Initiative",
+    "Israel: Arabische Partei Raam stuft Hamas als Terrororganisation ein",
+    "Anschlagspläne auf Synagogen: Experten ordnen die Gefahr durch iranisch gesteuerte Gruppen ein"
+   ],
+   "text": [
+    "Guten Abend. Hier ist dein Tagesrückblick von DoytschlandTv, Sonntag, 29. November.",
+    "Spanien: Bei der vorgezogenen Parlamentswahl liegt das rechte Lager laut Prognosen vorn. Nach Angaben der dpa kommt die konservative Volkspartei PP von Alberto Núñez Feijóo auf bis zu 134 Sitze, die rechtspopulistische Vox auf bis zu 48. Zusammen wären das 182 von 350 Sitzen; die absolute Mehrheit liegt bei 176. Die Sozialisten von Ministerpräsident Pedro Sánchez kämen auf bis zu 124 Sitze. Das sind Prognosen und kein Endergebnis; laut dpa gab es bei früheren Wahlen im Laufe des Abends deutliche Verschiebungen. Die Beteiligung lag bis 18 Uhr bei mehr als 68 Prozent, laut Bericht ein Höchstwert für diese Uhrzeit seit 1978. Anlass der Neuwahl waren zwei Mieterschutz-Dekrete der Minderheitsregierung, die im Parlament keine Mehrheit fanden. Die Regierungsbildung bleibt abzuwarten. (dpa über Rhein-Zeitung, 29.11.; SRF, 29.11.)",
+    "Schweiz: Die Stimmberechtigten haben über vier Vorlagen entschieden. Nach dem Stand des Bundes-Dashboards von 15.20 Uhr, vorläufig, wurde die Feuerwerksinitiative mit 59,70 Prozent Ja angenommen, die Änderung des Kriegsmaterialgesetzes mit 54,29 Prozent Ja. Abgelehnt wurden die Mehrwertsteuer-Zusatzfinanzierung für die 13. AHV-Rente mit 44,00 Prozent Ja und die Ehepaar-Initiative für faire Bundessteuern mit 41,12 Prozent Ja. Die Beteiligung lag bei etwa 48 Prozent. Damit hat sich eines der Themen aus unserem Morning Briefing entschieden. (imTicker, 29.11.; swissinfo, 29.11.)",
+    "Israel: Der Chef der arabischen Partei Raam, Mansur Abbas, hat die Hamas laut ZDFheute öffentlich als Terrororganisation eingestuft. Der Oppositionsführer Gadi Eisenkot hatte das nach dem Bericht zur Voraussetzung für alle Koalitionspartner gemacht. Ministerpräsident Benjamin Netanjahu warf Abbas vor, die Öffentlichkeit zu täuschen. Das ist eine Eigenangabe der Beteiligten und noch keine Regierungsbildung; Eisenkot hat bis zum 6. Dezember Zeit, verlängerbar um 14 Tage. (ZDFheute-Newsticker, 28.11.; ZDFheute, 28.11.)",
+    "Anschlagspläne auf Synagogen: Nach den Festnahmen vom Donnerstag in Köln und Heidelberg ordnen Experten laut ZDFheute die Gefahr durch iranisch gesteuerte Gruppen in Europa ein. Die Verdächtigen sollen einer proiranischen Vereinigung angehören; für sie gilt die Unschuldsvermutung. Die Bundesanwaltschaft sieht laut dpa Anzeichen auf Verbindungen zum iranischen Staat, belegt ist das nicht. Die Forderung nach einer Ausweisung des iranischen Botschafters ist laut ZDFheute eine Forderung, eine Entscheidung wurde nicht gemeldet. Unsere Einordnung: Schutz jüdischen Lebens ist eine staatliche Pflicht, die Aufklärung gehört in ein rechtsstaatliches Verfahren. (ZDFheute, 28.11.; dpa über Handelsblatt, 26.11.)",
+    "Morgen: Am Montag, 30. November, stehen laut Terminliste um 14 Uhr die vorläufigen deutschen Verbraucherpreise für November an; ab 10 Uhr folgen die Werte mehrerer Bundesländer. In Brüssel stehen laut Terminliste ein Treffen der EU-Verkehrsminister und ein EU-Handelsministertreffen an, jeweils ohne Uhrzeit. (dpa-AFX Tagesvorschau, 27.11.)",
+    "Das war der Tagesrückblick. Zu jedem Thema gibt es ein Karussell auf Instagram und TikTok und die ausführliche Fassung auf unserer Website. Einen guten Abend wünscht dir DoytschlandTv."
+   ],
+   "quellen": [
+    {
+     "titel": "dpa über Rhein-Zeitung, 29.11.2026"
+    },
+    {
+     "titel": "SRF, 29.11.2026"
+    },
+    {
+     "titel": "imTicker, 29.11.2026"
+    },
+    {
+     "titel": "swissinfo, 29.11.2026"
+    },
+    {
+     "titel": "ZDFheute-Newsticker, 28.11.2026"
+    },
+    {
+     "titel": "ZDFheute, 28.11.2026"
+    },
+    {
+     "titel": "dpa über Handelsblatt, 26.11.2026"
+    },
+    {
+     "titel": "dpa-AFX Tagesvorschau, 27.11.2026"
+    }
+   ]
+  },
   "karussells": [
    {
     "zusatz": true,
