@@ -1,5 +1,144 @@
 window.BRIEFINGS = [
  {
+  "datum": "2026-11-29",
+  "morgen": {
+   "titel": "Morning Briefing",
+   "audio": null,
+   "dauer": null,
+   "themen": [
+    "Anschlagspläne auf Synagogen: Zwei mutmaßliche Mitglieder einer proiranischen Terrorgruppe in Köln und Heidelberg festgenommen",
+    "Israel: Netanjahu bietet Eisenkot den ersten Platz bei einer Rotation an, Frist zur Regierungsbildung bis 6. Dezember",
+    "VW-Tarifstreit: Zehn Tarifverträge gekündigt, Niedersachsens Ministerpräsident Lies kritisiert die Konzernführung",
+    "Ex-BND-Chef Hanning: BGH verwirft laut AFP die Haftbeschwerde, es gilt die Unschuldsvermutung",
+    "Heute und diese Woche: Abstimmung in der Schweiz, Inflation am Montag, Lagarde im EU-Parlament"
+   ],
+   "text": [
+    "Guten Morgen. Hier ist dein Morning Briefing von DoytschlandTv für Sonntag, den 29. November.",
+    "Anschlagspläne auf Synagogen: Die Bundesanwaltschaft hat am Donnerstag in Köln und Heidelberg zwei mutmaßliche Mitglieder einer proiranischen terroristischen Vereinigung festnehmen lassen, beide sind laut dpa Iraker. Ihnen wird die Mitgliedschaft in einer inländischen terroristischen Vereinigung vorgeworfen; es gilt die Unschuldsvermutung. Mehr als 250 Polizisten durchsuchten 17 Objekte in Baden-Württemberg, Nordrhein-Westfalen und Hessen. Die Gruppe soll vor etwa einem Jahr gegründet worden sein, Geld beschafft und externe Personen für Sprengstoffanschläge angeworben haben. Ende März sollen Unbekannte in zwei Nächten Synagogen in Köln und einer weiteren europäischen Stadt aufgesucht haben, vermutlich mit Sprengsätzen; warum nichts geschah, ist laut Bundesanwaltschaft unklar. Es gebe Anzeichen auf mögliche Verbindungen zum iranischen Staat. (dpa über Handelsblatt, 26.11.; dpa über RNZ, 26.11.; ZDFheute, 28.11.)",
+    "Israel: Vier Wochen nach der Parlamentswahl vom 27. Oktober hat Ministerpräsident Benjamin Netanjahu laut ZDFheute (dpa, Reuters) seinem Rivalen Gadi Eisenkot am Samstagabend angeboten, einer Einheitsregierung zunächst vorzustehen und erst danach selbst zu übernehmen. Eisenkot hat bis zum 6. Dezember Zeit für die Regierungsbildung, verlängerbar um 14 Tage. Die Opposition wirft Netanjahu laut Bericht ein Täuschungsmanöver vor. (ZDFheute, 28.11.)",
+    "VW-Tarifstreit: Niedersachsens Ministerpräsident Olaf Lies (SPD) hat die Konzernführung laut dpa scharf kritisiert. Volkswagen hat zehn Tarifverträge der Kernmarke gekündigt; der Forderungskatalog sieht laut dpa unter anderem Nullrunden 2027 und 2028 vor. Die Friedenspflicht endet am 31. Dezember, danach sind Warnstreiks möglich. Die zweite Verhandlungsrunde ist für Mitte Dezember in Zwickau geplant. Die IG Metall spricht von einem Generalangriff. (dpa über Handelsblatt, 29.11.)",
+    "Ex-BND-Chef Hanning: Der Bundesgerichtshof hat die Haftbeschwerde des früheren BND-Präsidenten August Hanning laut AFP verworfen, er bleibt in Untersuchungshaft. Ihm werden Spionage und versuchter Landesverrat vorgeworfen; sein Verteidiger weist den Vorwurf zurück. Es gilt die Unschuldsvermutung. (AFP über Yahoo Nachrichten, 27.11.)",
+    "Zahl des Tages: 10. So viele Tarifverträge der Kernmarke Volkswagen hat der Konzern laut dpa gekündigt. (dpa über Handelsblatt, 29.11.)",
+    "Heute: Laut Dow Jones Newswires stimmt die Schweiz über eine Anhebung der Mehrwertsteuer, die Besteuerung von Ehepaaren und das Kriegsmaterialgesetz ab; außerdem tagt die Opec+. Nach einer ZDFheute-Meldung wird in Spanien ein neues Parlament gewählt.",
+    "Diese Woche: Am Montag, 30. November, erwartet Dow Jones für die vorläufige deutsche Inflation im November 2,8 Prozent zum Vorjahr; am Dienstag folgen die Euro-Zone-Zahlen. EZB-Präsidentin Lagarde ist am Montag im Wirtschaftsausschuss des EU-Parlaments, der US-Arbeitsmarktbericht kommt am Freitag. (Dow Jones Newswires, 27.11.; aktiencheck.de, 26.11.)",
+    "Das Briefing gibt es auch als Story auf Instagram, das wichtigste Thema des Tages als Karussell."
+   ]
+  },
+  "abend": null,
+  "karussells": [
+   {
+    "zusatz": true,
+    "thema": "Anschlagspläne auf Synagogen: Festnahmen in Köln und Heidelberg",
+    "caption": "Die Bundesanwaltschaft hat laut dpa am Donnerstag in Köln und Heidelberg zwei mutmaßliche Mitglieder einer proiranischen terroristischen Vereinigung festnehmen lassen. 17 Objekte in drei Ländern wurden durchsucht. Ende März sollen Unbekannte Synagogen in Köln und einer weiteren europäischen Stadt aufgesucht haben, vermutlich mit Sprengsätzen. Es gibt laut Bundesanwaltschaft Anzeichen auf Verbindungen zum iranischen Staat; für die Verdächtigen gilt die Unschuldsvermutung. Unsere Frage: Wie sollte Deutschland auf mutmaßlich staatlich gesteuerte Anschlagspläne reagieren? Quellen auf unserer Website, Link in der Bio.",
+    "hashtags": "#doytschlandtv #synagoge #köln #bundesanwaltschaft #iran #terrorabwehr #jüdischesleben #nachrichten #einordnung #aktuell",
+    "slides": [
+     {
+      "typ": "cover",
+      "titel": "Anschlagspläne auf Synagogen",
+      "kicker": "Sicherheit · Bundesanwaltschaft",
+      "bild": {
+       "url": "cover-synagogen-2026-11-29.jpg"
+      }
+     },
+     {
+      "typ": "fakten",
+      "label": "Donnerstag, 26. November",
+      "titel": "Anschlagspläne auf Synagogen: Zwei Festnahmen in Köln und Heidelberg.",
+      "text": "Die Bundesanwaltschaft lässt laut dpa zwei mutmaßliche Mitglieder einer proiranischen Terrorvereinigung festnehmen, beide Iraker. Vorwurf: Mitgliedschaft in einer inländischen terroristischen Vereinigung. Es gilt die Unschuldsvermutung.",
+      "quelle": "dpa (Handelsblatt), 26.11.2026; dpa (RNZ), 26.11.2026"
+     },
+     {
+      "typ": "zahl",
+      "label": "Die Zahl",
+      "zahl": "17 Objekte",
+      "text": "wurden laut dpa in Baden-Württemberg, Nordrhein-Westfalen und Hessen durchsucht, mit mehr als 250 Polizisten. Mehrere Betroffene sind laut Bundesanwaltschaft nicht tatverdächtig.",
+      "quelle": "dpa (Handelsblatt), 26.11.2026"
+     },
+     {
+      "typ": "betrifft",
+      "label": "Was bekannt ist",
+      "titel": "Was die Ermittler sagen.",
+      "punkte": [
+       {
+        "kopf": "Die Gruppe",
+        "text": "Vor etwa einem Jahr gegründet, soll sie Geld beschafft und externe Personen für Sprengstoffanschläge angeworben haben."
+       },
+       {
+        "kopf": "Das Ziel",
+        "text": "Ende März sollen Unbekannte in zwei Nächten Synagogen in Köln und einer weiteren Stadt aufgesucht haben, vermutlich mit Sprengsätzen."
+       },
+       {
+        "kopf": "Iran-Bezug",
+        "text": "Es gebe Anzeichen auf mögliche Verbindungen zum iranischen Staat; einer der Männer soll einen in den USA angeklagten HAYI-Mann kennen."
+       },
+       {
+        "kopf": "Ausgangspunkt",
+        "text": "Das Verfahren geht laut Bundesanwaltschaft auf Erkenntnisse des Bundesamts für Verfassungsschutz zurück."
+       }
+      ],
+      "quelle": "dpa (Handelsblatt), 26.11.2026; dpa (RNZ), 26.11.2026"
+     },
+     {
+      "typ": "einordnung",
+      "label": "Einordnung",
+      "titel": "Ein größeres Netzwerk?",
+      "text": "Extremismusexpertin Rebecca Schönenbach beschreibt laut ZDFheute ein Netzwerk regimegesteuerter Gruppen vom Irak bis Europa; wie viele dazugehören, sei wenig durchleuchtet. Hans-Jakob Schindler (Counter Extremism Project) wertet Irans Ankündigungen, sich außerhalb der Region zu wehren, als Staatsterrorismus. Das sind Einschätzungen, keine Gerichtsfeststellungen.",
+      "quelle": "ZDFheute, 28.11.2026"
+     },
+     {
+      "typ": "betrifft",
+      "label": "Beide Seiten",
+      "titel": "Zwei Sichtweisen.",
+      "punkte": [
+       {
+        "kopf": "Härtere Antwort",
+        "text": "Schönenbach fordert laut ZDFheute, regimenahe Institutionen und Banken zu schließen, den iranischen Botschafter auszuweisen und die Beziehungen herabzustufen."
+       },
+       {
+        "kopf": "Wachsam, aber ruhig",
+        "text": "Die Polizeigewerkschaft mahnt laut ZDFheute zur Wachsamkeit, man solle sich aber die Weihnachtsstimmung nicht nehmen lassen."
+       }
+      ],
+      "quelle": "ZDFheute, 28.11.2026"
+     },
+     {
+      "typ": "cta",
+      "frage": "Wie sollte Deutschland auf mutmaßlich staatlich gesteuerte Anschlagspläne reagieren, und warum?"
+     }
+    ]
+   }
+  ],
+  "storys": [
+   {
+    "zusatz": true,
+    "art": "nachricht",
+    "typ": "betrifft",
+    "band": "Briefing",
+    "label": "Gestern und zuletzt",
+    "titel": "Was am Samstag wichtig war",
+    "punkte": [
+     {
+      "kopf": "Synagogen-Anschlagspläne",
+      "text": "Laut dpa sitzen zwei mutmaßliche Mitglieder einer proiranischen Terrorgruppe in U-Haft."
+     },
+     {
+      "kopf": "Israel",
+      "text": "Netanjahu bietet Eisenkot den ersten Platz bei einer Rotation an; Frist bis 6. Dezember."
+     },
+     {
+      "kopf": "VW-Tarifstreit",
+      "text": "Lies kritisiert die Kündigung von zehn Tarifverträgen; Friedenspflicht endet am 31.12."
+     },
+     {
+      "kopf": "Ex-BND-Chef Hanning",
+      "text": "Laut AFP bleibt er in U-Haft; es gilt die Unschuldsvermutung."
+     }
+    ],
+    "quelle": "dpa, ZDFheute, AFP, 26. bis 29.11.2026"
+   }
+  ]
+ },
+ {
   "datum": "2026-11-28",
   "morgen": {
    "titel": "Morning Briefing",
