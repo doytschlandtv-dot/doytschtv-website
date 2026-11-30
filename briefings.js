@@ -21,7 +21,41 @@ window.BRIEFINGS = [
     "Das Briefing gibt es auch als Story auf Instagram."
    ]
   },
-  "abend": null,
+  "abend": {
+   "titel": "Tagesrückblick",
+   "audio": null,
+   "dauer": null,
+   "themen": [
+    "Inflation sinkt im November auf 2,6 Prozent, Tankrabatt dämpft die Energiepreise",
+    "Sarkozy: Pariser Berufungsgericht bestätigt fünf Jahre Haft, Revision angekündigt",
+    "Trier: Weihnachtsmarkt wegen Gefährdungslage geräumt, ein Mann festgenommen",
+    "Rente: Koalition streitet weiter, Schweitzer legt eigenes Konzept vor"
+   ],
+   "text": [
+    "Guten Abend. Hier ist dein Tagesrückblick von DoytschlandTv, Montag, 30. November.",
+    "Inflation: Die Teuerung in Deutschland ist im November auf 2,6 Prozent gesunken, nach 2,8 Prozent im Oktober. Das ist die erste Schätzung des Statistischen Bundesamts. Laut ZDFheute drückten vor allem günstigere Kraftstoffe die Rate; die Energiepreise lagen 9,6 Prozent über dem Vorjahresmonat, im Oktober waren es 12,7 Prozent. Lebensmittel verteuerten sich um 0,8 Prozent, nach 0,4 Prozent im Oktober. Laut Handelsblatt (dpa) erwartet die Bundesbank zum Jahreswechsel einen Anstieg um etwa 0,5 Prozentpunkte, weil die Energiesteuersenkung auf Benzin und Diesel Ende Dezember ausläuft. Das war im Morning Briefing angekündigt; die Zahlen sind vorläufig. (ZDFheute, 30.11.; Handelsblatt/dpa, 30.11.)",
+    "Sarkozy: Ein Pariser Berufungsgericht hat den früheren französischen Präsidenten Nicolas Sarkozy laut ZDFheute (dpa) wegen Mitgliedschaft in einer kriminellen Vereinigung zu fünf Jahren Haft verurteilt. Es geht um mutmaßlich aus Libyen stammende Gelder für den Wahlkampf 2007. Vom Vorwurf der illegalen Wahlkampffinanzierung wurde er freigesprochen. Das Urteil ist nicht rechtskräftig, Sarkozy will Revision einlegen und hat stets seine Unschuld beteuert. Laut Bericht wird die Strafe dann vorerst nicht vollstreckt. (ZDFheute, 30.11.)",
+    "Trier: Die Polizei hat am Montag den Weihnachtsmarkt geräumt und die Bevölkerung aufgerufen, die Innenstadt zu meiden; sie sprach von einer Gefährdungslage. Laut t-online (dpa, SWR) nahm sie später einen 22 Jahre alten Studenten fest. Die Polizei nannte konkrete Erkenntnisse aus unterschiedlichen Quellen, wonach von ihm eine erhebliche Gefahr ausgehen könnte; Details und Motiv sind unbekannt, die Ermittlungen laufen. Laut Polizeisprecher bestehe aus Sicht der Polizei keine Gefahr mehr, der Markt sollte um 18 Uhr wieder öffnen. Es gilt die Unschuldsvermutung. (ZDFheute, 30.11.; t-online, 30.11.)",
+    "Rente: Die Koalition streitet laut ZDFheute weiter über die Rentenreform; Kanzler Merz will einen Kompromiss noch vor Weihnachten. Arbeitsminister Alexander Schweitzer (SPD) schlägt vor, die Rente nach 45 Beitragsjahren beizubehalten, den Kreis der Berechtigten aber zu verkleinern, und nennt das im ZDF eine gute Grundlage für eine Einigung. JU-Chef Johannes Winkel hält das für unzureichend und fordert eine substanzielle Reform. Auf einen gemeinsamen Gesetzentwurf konnte sich die Koalition laut Bericht nicht einigen. (ZDFheute, 30.11.)",
+    "Korrektur zum Morning Briefing: Zum Ergebnis der Spanien-Wahl nennt ZDFheute am Morgen 184 Sitze für das rechte Lager (PP 132, Vox 52) und 116 für die Sozialisten; unser Morning Briefing nannte nach dpa 186 Sitze für PP und Vox. Die Abweichung konnten wir nicht aufklären, die Angaben sind vorläufig. (ZDFheute, 30.11.)",
+    "Morgen: Am Dienstag erscheint um 11 Uhr die vorläufige Verbraucherpreisschätzung für den Euroraum, außerdem treffen sich in Brüssel die EU-Telekommunikationsminister und die für Entwicklungshilfe zuständigen EU-Minister (dpa-AFX, Tagesvorschau, 30.11.).",
+    "Das war der Tagesrückblick. Zu jedem Thema gibt es ein Karussell auf Instagram und TikTok und die ausführliche Fassung auf unserer Website. Einen guten Abend wünscht dir DoytschlandTv."
+   ],
+   "quellen": [
+    {
+     "titel": "ZDFheute, 30.11.2026"
+    },
+    {
+     "titel": "Handelsblatt (dpa), 30.11.2026"
+    },
+    {
+     "titel": "t-online (dpa), 30.11.2026"
+    },
+    {
+     "titel": "dpa-AFX Tagesvorschau, 30.11.2026"
+    }
+   ]
+  },
   "karussells": [],
   "storys": [
    {
