@@ -1,5 +1,59 @@
 window.BRIEFINGS = [
  {
+  "datum": "2026-11-30",
+  "morgen": {
+   "titel": "Morning Briefing",
+   "audio": null,
+   "dauer": null,
+   "themen": [
+    "Spanien: Rechtes Lager gewinnt die Parlamentswahl, PP und Vox kommen laut dpa zusammen auf 186 von 350 Sitzen",
+    "FDP-Vorstand beschließt, Abstimmungen an der Sache auszurichten; keine Zusammenarbeit mit extremen Parteien",
+    "Israel billigt laut ZDFheute eine erste internationale Truppe im Gazastreifen als Pilotversuch",
+    "Heute: Inflationsschätzung für Deutschland um 14 Uhr, EU-Verkehrs- und Handelsminister in Brüssel"
+   ],
+   "text": [
+    "Guten Morgen. Hier ist dein Morning Briefing von DoytschlandTv für Montag, den 30. November.",
+    "Spanien: Bei der vorgezogenen Parlamentswahl am Sonntag hat das rechte Lager laut dpa die absolute Mehrheit von 176 Sitzen überschritten. Nach Angaben des Innenministeriums, die dpa wiedergibt, kommen Volkspartei (PP) und Vox zusammen auf 186 der 350 Sitze, die Sozialisten (PSOE) auf 116. Ministerpräsident Pedro Sánchez räumte seine Niederlage ein. PP-Chef Alberto Núñez Feijóo will mit Vox eine Koalition bilden; über Details müssen beide sich noch einigen. Die Wahlbeteiligung lag laut dpa bei fast 80 Prozent (dpa, Tagesspiegel, 29. und 30.11.). Die Zahlen sind vorläufig.",
+    "FDP: Der Parteivorstand hat laut dpa am Sonntagabend einen neuen Beschluss zum Umgang mit der AfD gefasst. Er nennt die AfD nicht mehr namentlich. Die FDP richte ihr Abstimmungsverhalten an der Sache aus, unabhängig von der Zustimmung oder Ablehnung anderer Parteien; Mandatsträger seien grundsätzlich frei. Mit extremen Parteien gebe es keine Absprachen, Zusammenarbeit oder Koalitionen. Ein Parteisprecher bestätigte einen Bericht von Politico. Der Beschluss ersetzt laut dpa eine Linie von 2020, die ausdrücklich die Zusammenarbeit mit der AfD ablehnte (dpa, t-online, 29.11.; dpa-AFX, finanzen.net, 29.11.).",
+    "Gazastreifen: Das israelische Kabinett hat laut ZDFheute einer ersten Entsendung einer internationalen Stabilisierungstruppe in den Gazastreifen zugestimmt. Das israelische Außenministerium nennt das auf X einen ersten Pilotversuch; die Truppe soll die Hamas entwaffnen. Laut ZDFheute folgte der Beschluss auf Druck der USA. Herkunftsländer, Größe und Termin der Entsendung nennt der Artikel nicht (ZDFheute, 30.11.).",
+    "Heute: Um 14 Uhr erscheint die vorläufige Verbraucherpreisschätzung für Deutschland für November, in Brüssel treffen sich die EU-Verkehrsminister und die EU-Handelsminister (dpa-AFX, Tagesvorschau, 27.11.).",
+    "Diese Woche: Am Dienstag um 11 Uhr folgt die erste Schätzung der Inflation im Euroraum für November, am Donnerstag treffen sich die EU-Innenminister in Brüssel (dpa-AFX, Wochenvorschau, 27.11.).",
+    "Das Briefing gibt es auch als Story auf Instagram."
+   ]
+  },
+  "abend": null,
+  "karussells": [],
+  "storys": [
+   {
+    "zusatz": true,
+    "art": "nachricht",
+    "typ": "betrifft",
+    "band": "Briefing",
+    "label": "Gestern und zuletzt",
+    "titel": "Was am Sonntag wichtig war",
+    "punkte": [
+     {
+      "kopf": "Spanien-Wahl",
+      "text": "Laut dpa kommen PP und Vox zusammen auf 186 von 350 Sitzen; Sánchez räumt die Niederlage ein."
+     },
+     {
+      "kopf": "FDP und AfD",
+      "text": "Der FDP-Vorstand beschließt laut dpa: Abstimmen nach der Sache, keine Zusammenarbeit mit extremen Parteien."
+     },
+     {
+      "kopf": "Gaza-Truppe",
+      "text": "Israels Kabinett billigt laut ZDFheute eine erste internationale Truppe als Pilotversuch."
+     },
+     {
+      "kopf": "Heute, 14 Uhr",
+      "text": "Vorläufige Inflationsschätzung für Deutschland im November laut dpa-AFX-Tagesvorschau."
+     }
+    ],
+    "quelle": "dpa, ZDFheute, dpa-AFX, 29. und 30.11.2026"
+   }
+  ]
+ },
+ {
   "datum": "2026-11-29",
   "morgen": {
    "titel": "Morning Briefing",
