@@ -106,6 +106,93 @@ window.BRIEFINGS = [
       "frage": "Welche Antwort auf mutmaßlich staatlich gesteuerte Sabotage hältst du für angemessen, und warum?"
      }
     ]
+   },
+   {
+    "zusatz": true,
+    "thema": "Spanien: Rechtes Lager gewinnt die Wahl, Sánchez abgewählt",
+    "caption": "Bei der vorgezogenen Parlamentswahl in Spanien am 29. November hat das rechte Lager eine Mehrheit gewonnen: Die konservative PP von Alberto Núñez Feijóo kommt laut ABC auf 132 Sitze, die Rechtsaußenpartei Vox auf 52, zuvor waren es 33. Pedro Sánchez hat die Niederlage anerkannt. Ob PP und Vox gemeinsam regieren, ist offen: Feijóo hat sich zur Koalitionsfrage nicht festgelegt, Vox will Ministerposten. Erstmals seit Francos Tod könnte eine Rechtsaußenpartei an einer spanischen Regierung beteiligt sein. Quellen auf unserer Website, Link in der Bio. Soll eine konservative Partei mit einer Rechtsaußenpartei regieren?",
+    "hashtags": "#doytschlandtv #spanien #wahl #vox #feijoo #sanchez #europa #nachrichten #einordnung #aktuell",
+    "slides": [
+     {
+      "typ": "cover",
+      "titel": "Spanien: Rechtes Lager gewinnt, Sánchez abgewählt",
+      "kicker": "Ausland · Spanien",
+      "bild": {
+       "url": "cover-spanien-2026-12-01.jpg"
+      }
+     },
+     {
+      "typ": "fakten",
+      "band": "Ausland",
+      "label": "Sonntag, 29. November",
+      "titel": "PP und Vox haben zusammen eine Mehrheit.",
+      "text": "Die konservative PP von Alberto Núñez Feijóo wurde stärkste Kraft, laut ABC mit 132 Sitzen. Vox kommt auf 52. Für die Mehrheit sind 176 der 350 Sitze nötig. Die Sozialisten von Pedro Sánchez erreichen 116 Sitze, Sánchez erkannte die Niederlage an.",
+      "quelle": "ABC News, t-online (Reuters, AFP, dpa), 30.11.2026"
+     },
+     {
+      "typ": "zahl",
+      "band": "Ausland",
+      "label": "Die Zahl",
+      "zahl": "52 Sitze",
+      "text": "hat Vox gewonnen, zuvor waren es 33. Das ist der größte Zuwachs aller Parteien. Die PP verlor laut ABC fünf Sitze, von 137 auf 132.",
+      "quelle": "ZDFheute, 30.11.2026; ABC News, 30.11.2026"
+     },
+     {
+      "typ": "betrifft",
+      "band": "Ausland",
+      "label": "Was Vox will",
+      "titel": "Das steht auf der Agenda von Vox.",
+      "punkte": [
+       {
+        "kopf": "Migration",
+        "text": "Stopp irregulärer Einwanderung, Abschiebungen. Laut Abascal Koalitionsforderung."
+       },
+       {
+        "kopf": "Soziales",
+        "text": "„Nationale Priorität“: Spanier sollen bei Sozialleistungen und Wohnungen bevorzugt werden."
+       },
+       {
+        "kopf": "Gesellschaft",
+        "text": "Weniger Abtreibungs- und LGBTQ-Rechte, Kampf gegen den Green Deal (laut t-online)."
+       },
+       {
+        "kopf": "Wirtschaft",
+        "text": "Steuersenkungen und weniger Regulierung. Das wollen PP und Vox gemeinsam."
+       }
+      ],
+      "quelle": "ZDFheute, ABC News, t-online, 30.11.2026"
+     },
+     {
+      "typ": "einordnung",
+      "band": "Ausland",
+      "label": "Wie es weitergeht",
+      "titel": "Noch keine Regierung.",
+      "text": "Das neue Parlament tritt am 23. Dezember zusammen, danach nominiert König Felipe einen Kandidaten. Feijóo hat sich zur Koalition nicht geäußert. Laut ABC bevorzugt er ein geduldetes Minderheitskabinett, Vox will Ministerposten. In vier Regionen regieren beide Parteien schon gemeinsam.",
+      "quelle": "t-online (Reuters, AFP, dpa), ABC News, 30.11.2026"
+     },
+     {
+      "typ": "betrifft",
+      "band": "Ausland",
+      "label": "Beide Seiten",
+      "titel": "Zwei Sichtweisen.",
+      "punkte": [
+       {
+        "kopf": "Für den Wandel",
+        "text": "Feijóo: Spanien habe für klaren Wandel gestimmt. Er verspricht eine Million Wohnungen, die Mieten steigen stärker als die Löhne."
+       },
+       {
+        "kopf": "Die Sorge",
+        "text": "Erstmals seit Francos Tod könnte eine Rechtsaußenpartei mitregieren. Auch Feijóo hält die „nationale Priorität“ für unvereinbar mit Verfassung und EU-Verträgen."
+       }
+      ],
+      "quelle": "t-online, ABC News, 30.11.2026"
+     },
+     {
+      "typ": "cta",
+      "band": "Ausland",
+      "frage": "Soll eine konservative Partei mit einer Rechtsaußenpartei regieren?"
+     }
+    ]
    }
   ],
   "storys": [
