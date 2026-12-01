@@ -110,7 +110,7 @@ window.BRIEFINGS = [
    {
     "zusatz": true,
     "thema": "Spanien: Rechtes Lager gewinnt die Wahl, Sánchez abgewählt",
-    "caption": "Bei der vorgezogenen Parlamentswahl in Spanien am 29. November hat das rechte Lager eine Mehrheit gewonnen: Die konservative PP von Alberto Núñez Feijóo kommt laut ABC auf 132 Sitze, die Rechtsaußenpartei Vox auf 52, zuvor waren es 33. Pedro Sánchez hat die Niederlage anerkannt. Ob PP und Vox gemeinsam regieren, ist offen: Feijóo hat sich zur Koalitionsfrage nicht festgelegt, Vox will Ministerposten. Erstmals seit Francos Tod könnte eine Rechtsaußenpartei an einer spanischen Regierung beteiligt sein. Quellen auf unserer Website, Link in der Bio. Soll eine konservative Partei mit einer Rechtsaußenpartei regieren?",
+    "caption": "Bei der vorgezogenen Parlamentswahl in Spanien am 29. November hat das rechte Lager eine Mehrheit gewonnen: Die konservative PP von Alberto Núñez Feijóo kommt laut ABC auf 132 Sitze, die Rechtsaußenpartei Vox auf 52, zuvor waren es 33. Pedro Sánchez hat die Niederlage anerkannt. Ob PP und Vox gemeinsam regieren, ist offen: Feijóo hat sich zur Koalitionsfrage nicht festgelegt, Vox will Ministerposten. Erstmals seit Francos Tod könnte eine Rechtsaußenpartei an einer spanischen Regierung beteiligt sein. Zu Palästina: Sánchez erkannte Palästina 2024 an, Vox kündigte damals an, das rückgängig zu machen, die PP lehnte die Anerkennung ab. Quellen auf unserer Website, Link in der Bio. Soll eine konservative Partei mit einer Rechtsaußenpartei regieren?",
     "hashtags": "#doytschlandtv #spanien #wahl #vox #feijoo #sanchez #europa #nachrichten #einordnung #aktuell",
     "slides": [
      {
@@ -161,6 +161,35 @@ window.BRIEFINGS = [
        }
       ],
       "quelle": "ZDFheute, ABC News, t-online, 30.11.2026"
+     },
+     {
+      "typ": "einordnung",
+      "band": "Ausland",
+      "label": "Einordnung: Europa",
+      "titel": "Vieles kennt man aus anderen Ländern.",
+      "text": "Vox nutzt den Begriff „Remigration“, den laut Marketscreener auch die AfD verwendet. Ein Politikwissenschaftler im Tagesspiegel sieht die Partei in einer Linie mit Fratelli d’Italia und Rassemblement National. Vox weist die Einordnung als rechtsextrem zurück. Anders als die CDU gegenüber der AfD haben Spaniens Konservative keine Brandmauer gezogen.",
+      "quelle": "Marketscreener, Tagesspiegel, MiGAZIN, 30.11.2026"
+     },
+     {
+      "typ": "betrifft",
+      "band": "Ausland",
+      "label": "Palästina",
+      "titel": "Was ein Wechsel für Palästina heißt.",
+      "punkte": [
+       {
+        "kopf": "Bisher",
+        "text": "Die Regierung Sánchez erkannte Palästina 2024 als Staat an und verhängte ein Waffenembargo gegen Israel."
+       },
+       {
+        "kopf": "PP",
+        "text": "Feijóo nennt Gaza ein „Massaker“, nicht Völkermord. Er unterstützt die Zweistaatenlösung, lehnte die Anerkennung aber ab."
+       },
+       {
+        "kopf": "Vox",
+        "text": "Abascal wies den Genozid-Vorwurf zurück und kündigte 2024 an, die Anerkennung rückgängig zu machen."
+       }
+      ],
+      "quelle": "Al Jazeera, New Arab, Brussels Signal"
      },
      {
       "typ": "einordnung",
