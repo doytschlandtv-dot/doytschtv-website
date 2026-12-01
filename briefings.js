@@ -1,5 +1,144 @@
 window.BRIEFINGS = [
  {
+  "datum": "2026-12-01",
+  "morgen": {
+   "titel": "Morning Briefing",
+   "audio": null,
+   "dauer": null,
+   "themen": [
+    "Estland schließt laut Tiroler Tageszeitung alle Übergänge nach Russland, zunächst für sechs Monate",
+    "Union und SPD einigen sich laut Reuters auf EEG-Novelle und Netzpaket, feste Solarvergütung bis 20 kW bleibt",
+    "Polen: Präsident Nawrocki stoppt laut Keystone-SDA die Lockerung des Abtreibungsrechts",
+    "Rente: Gespräche im Kanzleramt laut dpa ohne bekanntes Ergebnis",
+    "Heute: Euroraum-Inflation um 11 Uhr; diese Woche EU-Innenminister, Ultranet-Inbetriebnahme, Grundsteuer-Verfahren in Münster"
+   ],
+   "text": [
+    "Guten Morgen. Hier ist dein Morning Briefing von DoytschlandTv für Dienstag, den 1. Dezember.",
+    "Estland: Das Land hat nach Angaben der Tiroler Tageszeitung am 1. Dezember seine Grenzübergänge nach Russland für Fußgänger und Straßenverkehr geschlossen, unbefristet, zunächst für sechs Monate, danach prüft die Regierung. Auslöser ist laut Generalstaatsanwältin Astrid Asi ein versuchter Brandanschlag auf eine Drohnenfabrik in Viimsi in der Nacht zum 14. November; acht Verdächtige wurden festgenommen, drei davon laut SRF inzwischen wieder freigelassen. Ministerpräsident Kristen Michal spricht von einem vom russischen Militärgeheimdienst GRU angeordneten Sabotageversuch; das ist eine Eigenangabe der estnischen Regierung. Der Kreml weist laut Tagesspiegel die Vorwürfe zurück. Der Schienengüterverkehr soll laut Tiroler Tageszeitung unter strengen Zollkontrollen weiterlaufen (Tiroler Tageszeitung, 1.12.; Tagesspiegel und SRF, 16.11.2026).",
+    "EEG und Netzpaket: Union und SPD haben sich laut Reuters am Montag auf ein Energiepaket aus EEG-Reform und Netzanschlusspaket geeinigt. Die feste Einspeisevergütung für neue Solaranlagen auf Einfamilienhäusern bis 20 Kilowatt bleibt fünf weitere Jahre erhalten; wer in dieser Zeit baut, erhält 20 Jahre lang einen gesetzlich festgelegten Satz. Statt des vom Wirtschaftsministerium geplanten Redispatch-Vorbehalts soll die maximale Einspeiseleistung neuer Anlagen begrenzt werden. Ein Termin für den Bundestagsbeschluss geht aus den Berichten nicht hervor; der Branchenverband BEE nennt die Einigung laut Cleanthinking gerade noch rechtzeitig für ein Inkrafttreten am 1. Januar 2027, die EU-Kommission muss die Förderung beihilferechtlich noch genehmigen. Der Grünen-Politiker Michael Kellner kritisiert fehlende Planungssicherheit (Reuters via onvista, AFP via Schwarzwälder Bote, Cleanthinking, 30.11.2026).",
+    "Polen: Präsident Karol Nawrocki hat laut Keystone-SDA sein Veto gegen zwei vom Parlament im Oktober beschlossene Gesetze eingelegt, die das Abtreibungsrecht gelockert hätten. Abbrüche bleiben damit nur nach Vergewaltigung, bei Inzest oder bei Gefahr für das Leben der Schwangeren erlaubt. Regierungschef Donald Tusk schrieb auf X, er werde einen anderen Weg suchen. Nawrocki hat seit Amtsantritt im August 2025 laut Keystone-SDA mehr als 50 Gesetzentwürfe blockiert (nau.ch, 30.11.2026).",
+    "Rente: Führende Koalitionspolitiker von Union und SPD haben laut dpa im Kanzleramt über Kompromisse zur Rentenreform beraten, darunter die abschlagsfreie Rente nach 45 Beitragsjahren, Minijobs und Generationengerechtigkeit. Ergebnisse wurden zunächst nicht bekannt. Der Zeitplan von Kanzler Merz, noch vor Weihnachten mit der Gesetzgebung zu beginnen, droht laut dpa zu scheitern (dpa via WirtschaftsWoche, 1.12.2026).",
+    "Zahl des Tages: 760.000 Grenzübertritte zählte Estland laut dem estnischen Rundfunk ERR (zitiert von der Tiroler Tageszeitung) in diesem Jahr bisher an der Grenze zu Russland, 2022 waren es noch 1,6 Millionen.",
+    "Heute: Um 11 Uhr erscheint die vorläufige Verbraucherpreisschätzung für den Euroraum für November, um 9.55 Uhr der Einkaufsmanagerindex für das deutsche Verarbeitende Gewerbe; in Brüssel treffen sich die EU-Telekommunikationsminister und die Entwicklungsminister (dpa-AFX, Tagesvorschau, 30.11.).",
+    "Diese Woche: Am Donnerstag treffen sich die EU-Innenminister in Brüssel. Am Freitag verhandelt das Oberverwaltungsgericht Münster eine Klage aus Bochum im Streit um die Grundsteuer in Nordrhein-Westfalen, und in Meerbusch wird die Gleichstromleitung Ultranet zwischen Nordrhein-Westfalen und Baden-Württemberg offiziell in Betrieb genommen (dpa-AFX, Wochenvorschau, 30.11.).",
+    "Das Briefing gibt es auch als Story auf Instagram, das wichtigste Thema des Tages als Karussell."
+   ]
+  },
+  "abend": null,
+  "karussells": [
+   {
+    "zusatz": true,
+    "thema": "Estland schließt die Grenze zu Russland",
+    "caption": "Estland hat laut Tiroler Tageszeitung am 1. Dezember seine Grenzübergänge nach Russland für Fußgänger und Straßenverkehr geschlossen, unbefristet, zunächst für sechs Monate. Auslöser ist ein versuchter Brandanschlag auf eine Drohnenfabrik bei Tallinn in der Nacht zum 14. November. Estlands Regierung nennt ihn einen vom russischen Militärgeheimdienst GRU angeordneten Sabotageversuch; das ist eine Eigenangabe, der Kreml weist die Vorwürfe zurück. Unsere Frage: Welche Antwort auf mutmaßlich staatlich gesteuerte Sabotage hältst du für angemessen, und warum? Quellen auf unserer Website, Link in der Bio.",
+    "hashtags": "#doytschlandtv #estland #russland #grenze #narva #sabotage #hybriderkrieg #nachrichten #einordnung #aktuell",
+    "slides": [
+     {
+      "typ": "cover",
+      "titel": "Estland schließt die Grenze zu Russland",
+      "kicker": "Ausland · Estland",
+      "bild": {
+       "url": "cover-estland-2026-12-01.jpg"
+      }
+     },
+     {
+      "typ": "fakten",
+      "label": "Dienstag, 1. Dezember",
+      "titel": "Estland schließt die Grenze zu Russland.",
+      "text": "Laut Tiroler Tageszeitung sind die Übergänge für Fußgänger und Straßenverkehr seit dem 1. Dezember geschlossen, unbefristet, zunächst für sechs Monate; danach prüft die Regierung. Auslöser ist ein versuchter Brandanschlag auf eine Drohnenfabrik in Viimsi bei Tallinn in der Nacht zum 14. November.",
+      "quelle": "Tiroler Tageszeitung, 1.12.2026; Tagesspiegel, 16.11.2026"
+     },
+     {
+      "typ": "zahl",
+      "label": "Die Zahl",
+      "zahl": "760.000 Übertritte",
+      "text": "zählte Estland laut dem Rundfunk ERR in diesem Jahr bisher an der Grenze zu Russland, mehr als die Hälfte über Narva. 2022 waren es noch 1,6 Millionen.",
+      "quelle": "Tiroler Tageszeitung (nach ERR), 1.12.2026"
+     },
+     {
+      "typ": "betrifft",
+      "label": "Was sich ändert",
+      "titel": "Wen die Schließung trifft.",
+      "punkte": [
+       {
+        "kopf": "Reisende",
+        "text": "Der Landweg nach Russland über Estland ist zu; die Einreise über Lettland bleibt laut Tiroler Tageszeitung möglich."
+       },
+       {
+        "kopf": "Narva",
+        "text": "Die Grenzstadt ist überwiegend russischstämmig, viele haben Familie im russischen Iwangorod, und sie lebt auch vom Grenztourismus."
+       },
+       {
+        "kopf": "Güter",
+        "text": "Der Schienengüterverkehr soll laut Tiroler Tageszeitung unter strengen Zollkontrollen weiterlaufen."
+       },
+       {
+        "kopf": "Verdächtige",
+        "text": "Acht Menschen wurden festgenommen, drei davon laut SRF inzwischen wieder frei."
+       }
+      ],
+      "quelle": "Tiroler Tageszeitung, 1.12.2026; Tagesspiegel und SRF, 16.11.2026"
+     },
+     {
+      "typ": "einordnung",
+      "label": "Einordnung",
+      "titel": "Eigenangaben, keine Gerichtsfeststellung.",
+      "text": "Ministerpräsident Kristen Michal spricht von einem vom GRU angeordneten Sabotageversuch, Außenminister Tsahkna von klaren Beweisen. Das sind Angaben der estnischen Regierung. Der Kreml nennt die Vorwürfe laut Tagesspiegel grundlos. Laut SRF zählt eine ICCT-Studie in vier Jahren 151 russische Sabotageakte in Europa.",
+      "quelle": "Tagesspiegel, 16.11.2026; SRF, 16.11.2026"
+     },
+     {
+      "typ": "betrifft",
+      "label": "Beide Seiten",
+      "titel": "Zwei Sichtweisen.",
+      "punkte": [
+       {
+        "kopf": "Estlands Regierung",
+        "text": "Die Schließung soll laut Michal die Risiken für Bevölkerung und nationale Sicherheit verringern; er spricht von einem hybriden Krieg."
+       },
+       {
+        "kopf": "Sorge in Narva",
+        "text": "Die Stadt befürchtet laut Tiroler Tageszeitung Folgen für Familien über der Grenze und für den Grenztourismus."
+       }
+      ],
+      "quelle": "Tagesspiegel, 16.11.2026; Tiroler Tageszeitung, 1.12.2026"
+     },
+     {
+      "typ": "cta",
+      "frage": "Welche Antwort auf mutmaßlich staatlich gesteuerte Sabotage hältst du für angemessen, und warum?"
+     }
+    ]
+   }
+  ],
+  "storys": [
+   {
+    "zusatz": true,
+    "art": "nachricht",
+    "typ": "betrifft",
+    "band": "Briefing",
+    "label": "Gestern und zuletzt",
+    "titel": "Was am Montag wichtig war",
+    "punkte": [
+     {
+      "kopf": "Estland-Grenze",
+      "text": "Estland schließt laut Tiroler Tageszeitung alle Übergänge nach Russland, zunächst für sechs Monate."
+     },
+     {
+      "kopf": "EEG-Einigung",
+      "text": "Union und SPD einigen sich laut Reuters auf EEG und Netzpaket; Solarvergütung bis 20 kW bleibt fünf Jahre."
+     },
+     {
+      "kopf": "Polen-Veto",
+      "text": "Präsident Nawrocki stoppt laut Keystone-SDA die Lockerung des Abtreibungsrechts; Tusk sucht einen anderen Weg."
+     },
+     {
+      "kopf": "Rente",
+      "text": "Nach den Gesprächen im Kanzleramt gibt es laut dpa kein bekanntes Ergebnis; Merz' Zeitplan wackelt."
+     }
+    ],
+    "quelle": "Tiroler Tageszeitung, Reuters, Keystone-SDA, dpa, 30.11. und 1.12.2026"
+   }
+  ]
+ },
+ {
   "datum": "2026-11-30",
   "morgen": {
    "titel": "Morning Briefing",
