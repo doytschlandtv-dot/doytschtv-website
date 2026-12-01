@@ -24,7 +24,49 @@ window.BRIEFINGS = [
     "Das Briefing gibt es auch als Story auf Instagram, das wichtigste Thema des Tages als Karussell."
    ]
   },
-  "abend": null,
+  "abend": {
+   "titel": "Tagesrückblick",
+   "audio": null,
+   "dauer": null,
+   "themen": [
+    "Spritpreisdeckel: Bundesregierung einigt sich laut dpa, Kabinett soll am Mittwoch beschließen",
+    "Energiegesetze: Einigung zu EEG und Netzpaket laut taz nur unter Vorbehalt der Unions-Fachpolitiker",
+    "Rente: Gespräche im Kanzleramt laut dpa ohne bekannte Ergebnisse",
+    "Estland: Grenzschließung zu Russland, Kreml kündigt laut Frankfurter Rundschau Gegenmaßnahmen an"
+   ],
+   "text": [
+    "Guten Abend. Hier ist dein Tagesrückblick von DoytschlandTv, Dienstag, 1. Dezember.",
+    "Erstens: Spritpreisdeckel. Die Bundesregierung hat sich laut dpa auf die Ausgestaltung eines Spritpreisdeckels geeinigt, Einzelheiten wurden zunächst nicht bekannt. Nach den bisherigen Plänen des Wirtschaftsministeriums sollen ab dem 4. Januar werktags bundesweite Höchstpreise je Liter für Super E5, Super E10 und Diesel ermittelt werden; sie setzen sich aus Einkaufskosten, einer Marge der Tankstellen und staatlichen Bestandteilen wie Steuern und Abgaben zusammen. Das Kabinett könnte den Deckel am Mittwoch beschließen; für die Verordnung und Gesetzesänderungen müssen Bundestag und Bundesrat zustimmen. Das Wirtschaftsministerium betont laut dpa, der Deckel sei keine Entlastungsmaßnahme, er könne nur bei Preisspitzen dämpfend wirken. SPD-geführte Ministerien hatten Änderungen am Plan verlangt, die genaue Ausgestaltung war umstritten. Konkrete Preise nennt die Meldung nicht (dpa via Handelsblatt, 1.12.2026).",
+    "Zweitens: Energiegesetze. Im Morning Briefing hatten wir die Einigung von Union und SPD zu EEG-Novelle und Netzpaket gemeldet. Mit Stand von heute Abend ist sie laut taz an einen Vorbehalt geknüpft: Fachpolitiker der Union wollen mehr Zeit zur Prüfung. Inhaltlich bleibt es laut taz dabei, dass Solaranlagen bis 20 Kilowatt, die in den nächsten fünf Jahren in Betrieb gehen, 20 Jahre lang eine feste Einspeisevergütung erhalten; der Satz steht noch nicht fest. Der Redispatch-Vorbehalt entfällt, in überlasteten Netzgebieten soll der Netzanschluss für sieben Jahre gedrosselt werden, während der Netzbetreiber ausbaut. Der Wirtschaftsausschuss des Bundestags soll die Einigung laut taz kommende Woche beraten, das Ziel ist ein Beschluss noch in diesem Jahr; die Nachfolgeregelung braucht zudem die Genehmigung der EU-Kommission. Die Deutsche Umwelthilfe nennt den Kompromiss ein energiepolitisches Armutszeugnis, der Branchenverband BEE begrüßt ihn und mahnt eine rasche Notifizierung an (taz, 1.12.2026; Table.Briefings, 30.11.2026).",
+    "Drittens: Rente. Die Gespräche führender Koalitionspolitiker im Kanzleramt dauerten laut dpa mehrere Stunden; Details oder Zwischenergebnisse wurden zunächst nicht bekannt, und in den von uns gelesenen Berichten werden auch bis zum Abend keine Ergebnisse genannt. Streitpunkte sind die abschlagsfreie Rente nach 45 Beitragsjahren, Minijobs und Generationengerechtigkeit. Der Zeitplan von Kanzler Merz, vor Weihnachten mit der Gesetzgebung zu beginnen, ist laut dpa in Gefahr (dpa via Handelsblatt, 1.12.2026).",
+    "Viertens: Estland. Zu unserem Morning Briefing gibt es zwei Ergänzungen. Laut Frankfurter Rundschau sind alle fünf Grenzübergänge nach Russland für den Straßenverkehr geschlossen, mindestens für sechs Monate; ob der Bahnverkehr betroffen ist, geht aus den heute gelesenen Berichten nicht hervor, wir nehmen unsere Angabe dazu vom Morgen daher nicht wieder auf. Innenminister Igor Taro schließt laut taz jede Ausnahme aus und lehnt auch einen humanitären Korridor für schwer kranke oder sterbende Angehörige ab. Der Kreml nennt die Schließung laut taz eine Fortsetzung der unfreundlichen Politik Estlands und kündigt laut Frankfurter Rundschau Gegenmaßnahmen an. Dass Russlands Militärgeheimdienst hinter dem versuchten Anschlag auf eine Drohnenfabrik stehe, ist weiterhin eine Eigenangabe der estnischen Regierung; Moskau weist das zurück. Unsere Einordnung: Das Sicherheitsinteresse eines Staates und das Recht von Familien auf Kontakt stehen hier in Spannung, und gerade die Ablehnung jeder Ausnahme müsste die Regierung in Tallinn begründen (taz, 1.12.2026; Frankfurter Rundschau via Yahoo, 1.12.2026).",
+    "Morgen: Das Kabinett soll laut dpa den Spritpreisdeckel beschließen. Um 11 Uhr veröffentlicht die EU die Arbeitslosenquote für Oktober, um 14 Uhr verhandelt das Gericht der EU in Luxemburg über Beihilfen für RWE im Zusammenhang mit dem Braunkohleausstieg. In Belgien treffen sich die Außenminister der NATO, Generalsekretär Mark Rutte gibt um 16.15 Uhr eine Pressekonferenz, und um 17 Uhr lädt Finanzminister Lars Klingbeil zum Dialog Deutschland 2035 (dpa-AFX, Tagesvorschau, 1.12.2026).",
+    "Das war der Tagesrückblick. Zu jedem Thema gibt es ein Karussell auf Instagram und TikTok und die ausführliche Fassung auf unserer Website. Einen guten Abend wünscht dir DoytschlandTv."
+   ],
+   "quellen": [
+    {
+     "titel": "dpa via Handelsblatt, 1.12.2026"
+    },
+    {
+     "titel": "taz, 1.12.2026"
+    },
+    {
+     "titel": "Table.Briefings, 30.11.2026"
+    },
+    {
+     "titel": "dpa via Handelsblatt, 1.12.2026 (Rente)"
+    },
+    {
+     "titel": "taz, 1.12.2026 (Estland)"
+    },
+    {
+     "titel": "Frankfurter Rundschau via Yahoo, 1.12.2026"
+    },
+    {
+     "titel": "dpa-AFX Tagesvorschau, 1.12.2026"
+    }
+   ]
+  },
   "karussells": [
    {
     "zusatz": true,
