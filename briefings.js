@@ -1,5 +1,62 @@
 window.BRIEFINGS = [
  {
+  "datum": "2026-12-02",
+  "morgen": {
+   "titel": "Morning Briefing",
+   "audio": null,
+   "dauer": null,
+   "themen": [
+    "Ford beendet laut dpa-AFX im Juni 2028 die Autoproduktion in Köln, 2.300 Arbeitsplätze fallen weg",
+    "Westjordanland: Siedler setzen laut Euronews und AFP eine Kirche in Taybeh in Brand und greifen eine zweite in Aboud an",
+    "Bundesanwaltschaft klagt laut dpa zwei mutmaßliche russische Agenten an, die einen Rüstungsunternehmer in Bayern ausgespäht haben sollen",
+    "Spritpreisdeckel: Bundesregierung einigt sich laut dpa, das Kabinett könnte heute beschließen",
+    "Heute: NATO-Außenminister in Belgien, EU-Gericht zu RWE-Beihilfen; diese Woche EU-Innenminister, Grundsteuer-Verfahren in Münster, Ultranet-Inbetriebnahme"
+   ],
+   "text": [
+    "Guten Morgen. Hier ist dein Morning Briefing von DoytschlandTv für Mittwoch, den 2. Dezember.",
+    "Ford: Der Konzern stellt die Fahrzeugproduktion im Kölner Werk im Juni 2028 ein. Nach Angaben von dpa-AFX fallen dadurch 2.300 Arbeitsplätze weg; Ford nennt hohe Kosten, schwache Nachfrage und anhaltende Verluste im europäischen Pkw-Geschäft als Gründe. Komponentenfertigung, Verwaltung, Vertrieb und Entwicklung sollen in Köln bleiben. Laut Betriebsrat blieben Ende 2028 rund 5.300 Stellen am Standort. Die IG Metall NRW spricht von einem industriepolitischen Kahlschlag. NRW-Wirtschaftsministerin Mona Neubaur (Grüne) erwartet laut dpa-AFX keine betriebsbedingten Kündigungen. Ford bietet Abfindungen an (dpa-AFX via onvista, 1.12.2026).",
+    "Westjordanland: In der Nacht zum Dienstag haben israelische Siedler laut Euronews und AFP in den Dörfern Taybeh und Aboud Kirchen angegriffen. In Taybeh brannte die griechisch-melkitische Kirche; der Priester Jack Abed sprach laut Al Jazeera von Schäden an rund 80 Prozent des Gebäudes. An Wände wurden hebräische Parolen gesprüht, darunter „Religiöser Krieg“. Das israelische Militär erklärte, es verurteile Brandanschläge dieser Art, die Täter seien vor dem Eintreffen der Soldaten geflohen; die Polizei ermittelt. Das Lateinische Patriarchat in Jerusalem spricht von einem Muster von Siedlergewalt. Der US-Botschafter in Israel, Mike Huckabee, forderte, die Täter zur Rechenschaft zu ziehen (Euronews, 1.12.2026; Al Jazeera, 1.12.2026).",
+    "Spionage: Die Bundesanwaltschaft hat laut dpa beim Oberlandesgericht München Anklage gegen einen 43-jährigen Ukrainer und eine Frau mit rumänisch-moldauisch-türkischer Staatsangehörigkeit erhoben. Sie sollen für einen russischen Geheimdienst gearbeitet und eine Tötungsoperation gegen den Gründer eines bayerischen Drohnenlieferanten vorbereitet haben. Beide sitzen in Untersuchungshaft, ob und wann ein Prozess stattfindet, entscheidet das Gericht; bis dahin gilt die Unschuldsvermutung (Handelsblatt/dpa, 1.12.2026).",
+    "Spritpreisdeckel: Die Bundesregierung hat sich laut dpa auf die Ausgestaltung eines Spritpreisdeckels geeinigt; das Kabinett könnte ihn heute beschließen. Er soll den Tankrabatt im Januar ablösen. Es braucht eine Verordnung und Gesetzesänderungen, die Bundestag und Bundesrat passieren müssen. Welche Änderungen am Entwurf des Wirtschaftsministeriums vereinbart wurden, nennt die Meldung nicht (Handelsblatt/dpa, 1.12.2026).",
+    "Zahl des Tages: 2.300 Arbeitsplätze fallen laut dpa-AFX bei Ford in Köln weg. Ende des letzten Jahrzehnts hatte das Unternehmen dort laut Betriebsrat noch etwa 20.000 Beschäftigte.",
+    "Heute: Um 14 Uhr verhandelt das Gericht der EU in Luxemburg über Staatshilfen an RWE für den Braunkohleausstieg; in Belgien treffen sich die NATO-Außenminister, um 16.15 Uhr gibt Generalsekretär Mark Rutte eine Pressekonferenz; um 17 Uhr startet im Bundesfinanzministerium ein Dialogprozess „Deutschland 2035“ mit Minister Lars Klingbeil (dpa-AFX, Tagesvorschau, 1.12.).",
+    "Diese Woche: Am Donnerstag treffen sich die EU-Innenminister in Brüssel, das Kraftfahrt-Bundesamt veröffentlicht die Neuzulassungszahlen. Am Freitag verhandelt das Oberverwaltungsgericht Münster den Streit um die Grundsteuer in Nordrhein-Westfalen, in Meerbusch wird die Stromleitung Ultranet offiziell in Betrieb genommen, und aus den USA kommt der Arbeitsmarktbericht für November (dpa-AFX, Wochenvorschau, 1.12.).",
+    "Das Briefing gibt es auch als Story auf Instagram."
+   ]
+  },
+  "abend": null,
+  "karussells": [],
+  "storys": [
+   {
+    "zusatz": true,
+    "art": "nachricht",
+    "typ": "betrifft",
+    "band": "Briefing",
+    "label": "Gestern und zuletzt",
+    "titel": "Was am Dienstag wichtig war",
+    "punkte": [
+     {
+      "kopf": "Ford-Aus in Köln",
+      "text": "Laut dpa-AFX endet die Autoproduktion im Juni 2028; 2.300 Arbeitsplätze fallen weg."
+     },
+     {
+      "kopf": "Kirchen im Westjordanland",
+      "text": "Siedler setzen laut Euronews eine Kirche in Taybeh in Brand; die Polizei ermittelt."
+     },
+     {
+      "kopf": "Spionage-Anklage",
+      "text": "Laut dpa Anklage gegen zwei mutmaßliche russische Agenten; es gilt die Unschuldsvermutung."
+     },
+     {
+      "kopf": "Spritpreisdeckel",
+      "text": "Die Regierung einigt sich laut dpa; das Kabinett könnte heute beschließen."
+     }
+    ],
+    "quelle": "dpa-AFX, Handelsblatt (dpa), Euronews, Al Jazeera, 1.12.2026"
+   }
+  ]
+ },
+ {
   "datum": "2026-12-01",
   "morgen": {
    "titel": "Morning Briefing",
