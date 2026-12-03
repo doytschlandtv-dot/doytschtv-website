@@ -2,37 +2,31 @@
    Format: {z: Zeitpunkt der Quelle (ISO), t: Meldung in einem Satz, q: Quelle, u: Link}.
    Meldungen, die älter als 24 Stunden sind, blendet die Startseite von selbst aus. stand = letzte Durchsicht. */
 window.TICKER = {
- "stand": "2026-12-03T05:48:00+01:00",
+ "stand": "2026-12-03T21:30:00+01:00",
  "items": [
   {
-   "z": "2026-12-02T12:30:00+01:00",
-   "t": "Das Bundeskabinett bringt laut tagesschau.de den „Gebäudetyp E“ für einfacheres Bauen auf den Weg; der Entwurf geht in den Bundestag",
-   "q": "tagesschau.de",
-   "u": "https://www.tagesschau.de/inland/innenpolitik/kabinett-gebaeudetyp-e-100.html"
+   "z": "2026-12-03T09:31:00+01:00",
+   "t": "Das Auswärtige Amt bestellt laut ZDFheute den russischen Botschafter ein, nachdem eine Drohne nahe der deutschen Botschaft in Kiew eingeschlagen ist; ob gezielt, sei laut Außenminister Wadephul unbekannt",
+   "q": "ZDFheute",
+   "u": "https://www.zdfheute.de/politik/ausland/botschafter-einbestellung-ukraine-krieg-russland-100.html"
   },
   {
-   "z": "2026-12-02T13:12:00+01:00",
-   "t": "Die Innenminister der Länder wollen laut tagesschau.de vom Bund prüfen lassen, ob die Abschiebung obdachloser EU-Bürger erleichtert werden kann; die Wohnungslosenhilfe kritisiert das",
-   "q": "tagesschau.de",
-   "u": "https://www.tagesschau.de/inland/innenpolitik/innenministerkonferenz-abschiebung-auslaendischer-obdachloser-100.html"
+   "z": "2026-12-03T12:56:00+01:00",
+   "t": "Die EU-Innenminister einigen sich laut Euronews unverbindlich darauf, die Zahl der Visa für russische Touristen und Sportler deutlich zu senken",
+   "q": "Euronews",
+   "u": "https://de.euronews.com/2026/12/03/eu-staaten-einigen-sich-weniger-visa-fur-russische-touristen-und-sportler"
   },
   {
-   "z": "2026-12-02T18:00:00+01:00",
-   "t": "Laut Recherchen von WDR, NDR und Süddeutscher Zeitung plant das Verteidigungsministerium ein Paket über 6,7 Milliarden Euro für Fähigkeiten im Weltraum",
-   "q": "tagesschau.de (WDR/NDR)",
-   "u": "https://www.tagesschau.de/investigativ/ndr-wdr/weltraum-waffen-bundesregierung-100.html"
+   "z": "2026-12-03T17:48:00+01:00",
+   "t": "Verteidigungsminister Pistorius äußert sich laut Handelsblatt zu den Berichten über ein 6,7-Milliarden-Paket für Fähigkeiten im Weltraum; der Bundestag soll im Dezember zustimmen",
+   "q": "Handelsblatt",
+   "u": "https://www.handelsblatt.com/politik/deutschland/verteidigung-deutschland-bewaffnet-sich-im-weltraum/100274814.html"
   },
   {
-   "z": "2026-12-02T22:28:00+01:00",
-   "t": "In Kiew schlägt laut Auswärtigem Amt eine russische Drohne etwa 30 Meter von der deutschen Botschaft ein; laut Präsident Selenskyj sterben in der Stadt acht Menschen",
-   "q": "tagesschau.de",
-   "u": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-114.html"
-  },
-  {
-   "z": "2026-12-03T04:54:00+01:00",
-   "t": "Nach dem Repräsentantenhaus stimmt laut tagesschau.de auch der US-Senat einem zweiten Epstein-Gesetz zu; ob Präsident Trump es unterzeichnet, ist unklar",
-   "q": "tagesschau.de",
-   "u": "https://www.tagesschau.de/ausland/amerika/epstein-akten-gesetz-100.html"
+   "z": "2026-12-03T18:07:00+01:00",
+   "t": "Beim EU-Solidaritätspool 2027 sind laut Euronews Polen, Österreich, Kroatien, Tschechien und Estland vollständig befreit; die formale Bestätigung ist für den 15. Dezember geplant",
+   "q": "Euronews",
+   "u": "https://de.euronews.com/2026/12/03/eu-einigung-warum-polen-2027-keine-migranten-aufnehmen-und-nicht-zahlen-muss"
   }
  ]
 };

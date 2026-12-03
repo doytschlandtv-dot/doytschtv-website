@@ -24,7 +24,40 @@ window.BRIEFINGS = [
     "Das Briefing gibt es auch als Story auf Instagram."
    ]
   },
-  "abend": null,
+  "abend": {
+   "titel": "Tagesrückblick",
+   "audio": null,
+   "dauer": null,
+   "themen": [
+    "Kiew: Nach dem Drohneneinschlag nahe der deutschen Botschaft bestellt das Auswärtige Amt den russischen Botschafter ein",
+    "Weltraum-Paket: Pistorius äußert sich zu den Berichten über Fähigkeiten gegen gegnerische Satelliten, Bundestag soll im Dezember zustimmen",
+    "EU-Innenminister: Unverbindliche Zusage, Visa für russische Touristen und Sportler deutlich zu senken",
+    "EU-Solidaritätspool 2027: Polen, Österreich, Kroatien, Tschechien und Estland sind befreit"
+   ],
+   "text": [
+    "Guten Abend. Hier ist dein Tagesrückblick von DoytschlandTv, Donnerstag, 3. Dezember.",
+    "Erstens: Kiew. Im Morning Briefing ging es um den Drohneneinschlag nahe der deutschen Botschaft. Dazu gibt es einen Stand von heute: Laut ZDFheute bestellt das Auswärtige Amt den russischen Botschafter in Deutschland ein. Außenminister Johann Wadephul (CDU) teilte das in Lugano vor Journalisten mit. Er sprach von schweren Sachschäden im Umfeld; die Fassade wurde beschädigt, Scheiben gingen zu Bruch, verletzt wurde niemand, weil sich die Mitarbeiter in Schutzräumen befanden. Ob der Einschlag gezielt war, wisse man nicht, so Wadephul. Eine Stellungnahme der russischen Seite enthält der Bericht nicht (ZDFheute, 3.12.2026).",
+    "Zweitens: Weltraum. Das 6,7-Milliarden-Paket des Verteidigungsministeriums, über das WDR, NDR und Süddeutsche Zeitung berichtet haben, war schon Thema im Morning Briefing. Laut Euronews sieht es unter anderem Mittel vor, mit denen die Bundeswehr gegnerische Satelliten vom Boden aus bekämpfen könnte, außerdem Aufklärungssatelliten, mobile Bodenstationen und gesicherte Startplätze. Das Ministerium will den Bundestag im Dezember um Zustimmung bitten. Verteidigungsminister Boris Pistorius (SPD) sagte laut Handelsblatt, die meisten im All aktiven Staaten könnten bereits offensiv auf fremde Satelliten wirken; es wäre sehr töricht, sich nicht dagegen zu schützen. Laut Euronews betonte er, die Fähigkeiten dienten dem Schutz eigener Satelliten und bedrohten niemanden. Einen Bericht mit Stimmen der Opposition haben wir nicht gefunden (Handelsblatt, 3.12.2026; Euronews, 3.12.2026).",
+    "Drittens: Visa für Russen. Die EU-Innenminister haben sich laut Euronews am Donnerstagmorgen in Brüssel darauf geeinigt, die Zahl der Visa für russische Touristen, Sportler und Mannschaften deutlich zu senken. Die Zusage ist unverbindlich, konkrete Zielwerte gibt es nicht; umsetzen müssen sie die Mitgliedstaaten. Vorgesehen sind außerdem eine strengere Prüfung der Anträge, Beschränkungen für russische nicht-biometrische Pässe und Schengen-weite Hinweise auf Personen, die als Sicherheitsrisiko gelten. Ein Einreiseverbot wird separat im Rahmen eines neuen Sanktionspakets verhandelt. Laut einem vor dem Treffen verteilten Dokument stellte die EU im vergangenen Jahr 477.478 Visa für russische Touristen aus. Estlands Innenminister Igor Taro sagte, Sicherheitsdienste hätten die Beteiligung russischer Nachrichtendienste an mehr als zehn physischen Angriffen in Estland bestätigt. Das ist eine Angabe der estnischen Seite. Die Londoner Denkfabrik RUSI hält laut Euronews strengere Visaregeln allein für kaum geeignet, Sabotage zu verhindern (Euronews, 3.12.2026).",
+    "Viertens: Solidaritätspool. Beim selben Treffen haben die Innenminister sich laut Euronews politisch auf die Regeln des EU-Solidaritätsmechanismus für 2027 verständigt. Fünfzehn Mitgliedstaaten sind zur Hilfe verpflichtet, die Höhe richtet sich zu gleichen Teilen nach Bevölkerungszahl und Wirtschaftsleistung. Polen, Österreich, Kroatien, Tschechien und Estland sind für 2027 vollständig befreit, Bulgarien nur teilweise: Es muss zehn Personen umsiedeln. Unterstützung erhalten können Griechenland, Zypern, Spanien und Italien. Die Hilfe kann als Aufnahme von Asylsuchenden, als Geld oder als andere Unterstützung geleistet werden. Rechtskraft erhalten die Regeln erst durch einen Ratsbeschluss, die formale Bestätigung ist laut Euronews für den 15. Dezember geplant (Euronews, 3.12.2026).",
+    "Morgen: Laut dpa-AFX-Tagesvorschau verhandelt um 9 Uhr der Bundesgerichtshof in Karlsruhe über Ausgleichsansprüche nach Schäden in Wohnungseigentümergemeinschaften, um 10 Uhr das Oberverwaltungsgericht Nordrhein-Westfalen über den Streit um die Grundsteuer, und um 11 Uhr wird in Meerbusch die Gleichstromleitung Ultranet zwischen Nordrhein-Westfalen und Baden-Württemberg offiziell in Betrieb genommen. Um 14.30 Uhr erscheint der US-Arbeitsmarktbericht für November (dpa-AFX, Tagesvorschau, 3.12.2026).",
+    "Das war der Tagesrückblick. Zu jedem Thema gibt es ein Karussell auf Instagram und TikTok und die ausführliche Fassung auf unserer Website. Einen guten Abend wünscht dir DoytschlandTv."
+   ],
+   "quellen": [
+    {
+     "titel": "ZDFheute, 3.12.2026"
+    },
+    {
+     "titel": "Handelsblatt, 3.12.2026"
+    },
+    {
+     "titel": "Euronews, 3.12.2026"
+    },
+    {
+     "titel": "dpa-AFX, Tagesvorschau, 3.12.2026"
+    }
+   ]
+  },
   "karussells": [],
   "storys": [
    {
