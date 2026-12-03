@@ -1,5 +1,62 @@
 window.BRIEFINGS = [
  {
+  "datum": "2026-12-03",
+  "morgen": {
+   "titel": "Morning Briefing",
+   "audio": null,
+   "dauer": null,
+   "themen": [
+    "Kiew: Russische Drohne schlägt laut Auswärtigem Amt etwa 30 Meter von der deutschen Botschaft ein; laut Selenskyj sterben in der Stadt acht Menschen",
+    "Kabinett bringt „Gebäudetyp E“ auf den Weg: einfacheres Bauen soll die Baukosten senken",
+    "Innenministerkonferenz: Länder bitten den Bund zu prüfen, ob die Abschiebung obdachloser EU-Bürger erleichtert werden kann; Sozialverbände kritisieren das",
+    "Laut WDR, NDR und Süddeutscher Zeitung plant das Verteidigungsministerium ein Weltraum-Paket über 6,7 Milliarden Euro",
+    "Heute: Treffen der EU-Innenminister in Brüssel, Neuzulassungszahlen des Kraftfahrt-Bundesamts; diese Woche Grundsteuer-Verfahren in Münster und Ultranet-Inbetriebnahme"
+   ],
+   "text": [
+    "Guten Morgen. Hier ist dein Morning Briefing von DoytschlandTv für Donnerstag, den 3. Dezember.",
+    "Kiew: Russland hat die Ukraine am Mittwoch laut tagesschau.de erneut schwer angegriffen. In Kiew wurden laut Präsident Selenskyj acht Menschen getötet, nach Angaben von Bürgermeister Klitschko etwa 50 verletzt. Eine Drohne schlug nach Angaben des Auswärtigen Amts rund 30 Meter von der deutschen Botschaft ein; der deutsche Botschafter Boris Ruge bestätigte Schäden an Fenstern und Fassade, alle Mitarbeiter seien wohlauf. Ruge sagte, ob der Einschlag gezielt war, lasse sich nicht beurteilen. Außenminister Johann Wadephul (CDU) sagte in Brüssel, die Bundesregierung lasse sich nicht einschüchtern. In Charkiw starben laut Selenskyj bei einem Angriff auf einen Busbahnhof sechs Menschen. Die Angaben zu Opfern stammen von ukrainischer Seite (tagesschau.de, 2.12.2026).",
+    "Bauen: Das Bundeskabinett hat den Gesetzentwurf zum „Gebäudetyp E“ beschlossen. E steht für einfach: Bauherren sollen leichter von nicht zwingend vorgeschriebenen Komfortstandards abweichen können, etwa beim Trittschallschutz; bei Sicherheit und Gesundheit sind keine Abstriche vorgesehen. Dafür soll das Bauvertragsrecht geändert werden. Laut tagesschau.de könnten die Bauwerkskosten so um zehn bis 15 Prozent sinken. Mieter- und Verbrauchervertreter warnen vor weniger Qualität zum gleichen Preis. Als Nächstes berät der Bundestag (tagesschau.de, 2.12.2026).",
+    "Innenministerkonferenz: Bei der dreitägigen Sitzung in Hamburg bitten die Innenminister der Länder die Bundesregierung laut tagesschau.de zu prüfen, ob die Regeln für die Abschiebung obdachloser EU-Bürger verschärft werden können. Der Vorsitzende Andy Grote (SPD) schlägt eine Vermutungsregel vor, die die Beweislast von den Behörden auf die Betroffenen verlagern würde. Die Bundesarbeitsgemeinschaft Wohnungslosenhilfe kritisiert, Obdachlosigkeit sei eine Notlage, auf die der Staat mit Hilfe antworten müsse (tagesschau.de, 2.12.2026).",
+    "Weltraum: Das Verteidigungsministerium will laut vertraulichen Unterlagen, die WDR, NDR und die Süddeutsche Zeitung einsehen konnten, noch im Dezember ein Paket über 6,7 Milliarden Euro durch den Bundestag bringen. Es soll der Bundeswehr bislang fehlende Fähigkeiten im All geben, darunter Inspektorsatelliten und Bodenstationen, die Satelliten stören oder beschädigen können. Das Raumfahrtzentrum DLR soll eine zentrale Rolle übernehmen. Ein DLR-Sprecher äußerte sich laut tagesschau.de nicht zu Einzelheiten (tagesschau.de, 2.12.2026).",
+    "Zahl des Tages: 6,7 Milliarden Euro soll das Weltraum-Paket des Verteidigungsministeriums laut den Recherchen von WDR, NDR und Süddeutscher Zeitung umfassen.",
+    "Heute: Die EU-Innenminister treffen sich in Brüssel, ebenso die EU-Minister für Binnenmarkt und Industrie (ab 10 Uhr). Das Kraftfahrt-Bundesamt veröffentlicht die Neuzulassungszahlen, der VDMA um 9 Uhr den Auftragseingang für Oktober (dpa-AFX, Tagesvorschau, 2.12.).",
+    "Diese Woche: Am Freitag verhandelt das Oberverwaltungsgericht Münster um 10 Uhr den Streit um die Grundsteuer in Nordrhein-Westfalen, um 11 Uhr wird in Meerbusch die Stromleitung Ultranet offiziell in Betrieb genommen, und der BGH in Karlsruhe verhandelt zu Schäden in Wohnungseigentümergemeinschaften (dpa-AFX, Wochenvorschau, 2.12.).",
+    "Das Briefing gibt es auch als Story auf Instagram."
+   ]
+  },
+  "abend": null,
+  "karussells": [],
+  "storys": [
+   {
+    "zusatz": true,
+    "art": "nachricht",
+    "typ": "betrifft",
+    "band": "Briefing",
+    "label": "Gestern und zuletzt",
+    "titel": "Was am Mittwoch wichtig war",
+    "punkte": [
+     {
+      "kopf": "Drohne an der Botschaft",
+      "text": "In Kiew schlägt laut Auswärtigem Amt eine Drohne 30 Meter von der deutschen Botschaft ein."
+     },
+     {
+      "kopf": "Gebäudetyp E",
+      "text": "Das Kabinett bringt einfacheres Bauen auf den Weg; die Bauwerkskosten könnten laut ARD um 10 bis 15 % sinken."
+     },
+     {
+      "kopf": "Obdachlose EU-Bürger",
+      "text": "Die Länder bitten den Bund zu prüfen, ob Abschiebungen erleichtert werden; Verbände kritisieren das."
+     },
+     {
+      "kopf": "Weltraum-Paket",
+      "text": "Laut WDR, NDR und SZ will das Verteidigungsministerium 6,7 Milliarden Euro für Fähigkeiten im All."
+     }
+    ],
+    "quelle": "tagesschau.de (ARD, WDR/NDR), 2.12.2026"
+   }
+  ]
+ },
+ {
   "datum": "2026-12-02",
   "morgen": {
    "titel": "Morning Briefing",
