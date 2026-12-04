@@ -23,7 +23,43 @@ window.BRIEFINGS = [
     "Das Briefing gibt es auch als Story auf Instagram."
    ]
   },
-  "abend": null,
+  "abend": {
+   "titel": "Tagesrückblick",
+   "audio": null,
+   "dauer": null,
+   "themen": [
+    "Kiew: Nach dem Drohneneinschlag nahe der deutschen Botschaft bestellt Berlin den russischen Botschafter ein, Pistorius ordnet weitere Iris-T-Raketen an",
+    "Grünen-Parteitag in Berlin beginnt mit Wirtschaftsdebatte, Kretschmann-Abschied und einem Gerichtsurteil zur Satzungsreform",
+    "US-Arbeitsmarkt: Im November gehen laut Bericht 6.000 Stellen verloren, erwartet war ein Plus von 90.000",
+    "Bundestag: Laut dpa gelten ab dem 14. Dezember Zugangskontrollen auch für Mitarbeitende mit Hausausweis"
+   ],
+   "text": [
+    "Guten Abend. Hier ist dein Tagesrückblick von DoytschlandTv, Freitag, 4. Dezember.",
+    "Kiew: Bei dem russischen Angriff auf die ukrainische Hauptstadt am Mittwoch schlug laut ZDFheute eine Drohne in unmittelbarer Nähe der deutschen Botschaft ein. Mindestens acht Menschen starben, die Fassade der Botschaft wurde beschädigt, niemand in der Botschaft wurde verletzt. Das Auswärtige Amt bestellte den russischen Botschafter Sergej Netschajew ein. Außenminister Wadephul sagte, ob der Einschlag gezielt war, wisse man nicht, Moskau habe aber zumindest in Kauf genommen, ein dicht besiedeltes Gebiet zu treffen und viele Zivilisten zu töten. Verteidigungsminister Pistorius ordnete zusätzliche Iris-T-Flugabwehrraketen für die Ukraine aus Bundeswehrbeständen an; eine Stückzahl nennt ZDFheute nicht. Die russische Botschaft in Berlin weist die Verantwortung zurück und verlangt Belege, dass eine russische Drohne und nicht die ukrainische Flugabwehr den Schaden verursacht hat. Das ist eine Eigenangabe der russischen Seite (ZDFheute, 3.12.).",
+    "Grüne: In Berlin hat am Freitagnachmittag der Bundesparteitag mit 823 erwarteten Delegierten begonnen; er dauert bis Sonntag. Am ersten Tag stand die Wirtschaftspolitik auf dem Programm, umstritten sind laut dpa-AFX die Rolle des Wachstums und das Ausmaß staatlicher Eingriffe. Am Abend sollte der frühere baden-württembergische Ministerpräsident Winfried Kretschmann verabschiedet werden. Vor Beginn entschied das Landgericht Berlin, dass mindestens elf zusätzliche Anträge behandelt werden müssen. Hintergrund ist eine Klage von Mitgliedern gegen die per Urabstimmung beschlossene Satzungsreform; nach dem Parteiengesetz müssen Satzungsänderungen auf einem Parteitag beschlossen werden. Parteichefin Brantner erklärte, der Ablauf bleibe normal. Über die Reformen soll der Parteitag ohnehin erneut abstimmen (dpa-AFX via Ariva und Aktiencheck, 4.12.).",
+    "US-Arbeitsmarkt: Wie im Morning Briefing angekündigt, erschien am Nachmittag der Bericht für November. Außerhalb der Landwirtschaft gingen laut dpa-AFX 6.000 Stellen verloren, Volkswirte hatten ein Plus von 90.000 erwartet. Es ist der erste Rückgang seit Juli; die Zuwächse der beiden Vormonate wurden insgesamt um 78.000 Stellen nach unten korrigiert. Am Mittwoch, 9. Dezember, steht der Fed-Zinsentscheid an (dpa-AFX Überblick Konjunktur, 4.12.; dpa-AFX Wochenvorschau, 4.12.).",
+    "Bundestag: Laut einer Hausmitteilung, die der dpa vorlag, sollen ab dem 14. Dezember an allen Eingängen aller Bundestagsgebäude auch Inhaber von Dienst- und Hausausweisen kontrolliert werden, etwa Mitarbeitende von Abgeordneten, Fraktionen und der Verwaltung; Abgeordnete sind ausgenommen. Die Hausordnung sah das bereits vor, es wurde bisher nicht angewendet. Als Hintergrund nennt die dpa die verschärfte Sicherheitslage und Bundestagspräsidentin Klöckners Sicht, der Bundestag werde zunehmend in die gesellschaftliche Polarisierung hineingezogen. Sieben AfD-Mitarbeitenden wurden laut dpa Hausausweise und IT-Zugänge verweigert, nachdem Zuverlässigkeitsüberprüfungen sicherheitskritische Erkenntnisse ergeben hatten. Wie häufig kontrolliert wird, bleibt unklar: Der Bericht spricht von stichprobenartigen, die Hausmitteilung von anlassunabhängigen Kontrollen (dpa via news.de, 4.12.).",
+    "Morgen: Der Grünen-Parteitag geht am Samstag mit der Neuwahl des Vorstands um die Vorsitzenden Franziska Brantner und Felix Banaszak weiter. Um 17 Uhr spricht EZB-Chefvolkswirt Lane bei einer Konferenz des CEPR zu Volatilität und globalen Risiken. Am Montag folgen der Auftragseingang der deutschen Industrie für Oktober und der Sentix-Konjunkturindex (dpa-AFX, Tagesvorschau, 4.12.).",
+    "Das war der Tagesrückblick. Zu jedem Thema gibt es ein Karussell auf Instagram und TikTok und die ausführliche Fassung auf unserer Website. Einen guten Abend wünscht dir DoytschlandTv."
+   ],
+   "quellen": [
+    {
+     "titel": "ZDFheute, 3.12.2026"
+    },
+    {
+     "titel": "dpa-AFX via Ariva, 4.12.2026 (Grüne, Konjunktur)"
+    },
+    {
+     "titel": "dpa-AFX via Aktiencheck, 4.12.2026"
+    },
+    {
+     "titel": "dpa via news.de, 4.12.2026"
+    },
+    {
+     "titel": "dpa-AFX Tagesvorschau, 4.12.2026"
+    }
+   ]
+  },
   "karussells": [],
   "storys": [
    {

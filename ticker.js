@@ -2,25 +2,25 @@
    Format: {z: Zeitpunkt der Quelle (ISO), t: Meldung in einem Satz, q: Quelle, u: Link}.
    Meldungen, die älter als 24 Stunden sind, blendet die Startseite von selbst aus. stand = letzte Durchsicht. */
 window.TICKER = {
- "stand": "2026-12-04T06:15:00+01:00",
+ "stand": "2026-12-04T21:24:00+01:00",
  "items": [
   {
-   "z": "2026-12-03T15:03:00+01:00",
-   "t": "Die UniCredit will laut Handelsblatt auf einer Commerzbank-Hauptversammlung über einen Vertrauensentzug gegen alle sieben Vorstände abstimmen lassen; die Commerzbank nennt das laut dpa-AFX eine unnötige Eskalation",
-   "q": "Handelsblatt",
-   "u": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/banken-unicredit-will-misstrauensvoten-gegen-alle-commerzbank-vorstaende/100274849.html"
+   "z": "2026-12-04T07:12:00+01:00",
+   "t": "Zum Start des Grünen-Parteitags in Berlin hat das Landgericht Berlin laut dpa-AFX entschieden, dass mindestens elf zusätzliche Anträge behandelt werden müssen",
+   "q": "dpa-AFX (Aktiencheck)",
+   "u": "https://aktiencheck.de/artikel/gruenen-parteitag-in-berlin-wirtschaftspolitik-zum-auftakt-wie-viel-staat-wie"
   },
   {
-   "z": "2026-12-03T17:06:00+01:00",
-   "t": "Das Bundesverwaltungsgericht weist die Revision bayerischer Eltern zurück: Der Masernschutz-Nachweis für Schulkinder ist verfassungsgemäß, ein Attest muss die konkrete Gegenanzeige nennen",
-   "q": "LTO",
-   "u": "https://www.lto.de/recht/nachrichten/n/3-c-125-bundesverwaltungsgericht-attest-von-schuelern-fuer-impfbefreiung-masern-muss-hinreichend-konkret-sein?r=rss"
+   "z": "2026-12-04T14:35:00+01:00",
+   "t": "Der Bundestag will laut dpa ab dem 14. Dezember auch Inhaber von Dienst- und Hausausweisen an allen Eingängen kontrollieren; Abgeordnete sind ausgenommen",
+   "q": "dpa (news.de)",
+   "u": "https://www.news.de/politik/860245006/bundestag-verschaerft-kontrollen-an-seinen-eingaengen-sicherheit-im-bundestag-news-der-dpa-aktuell-zu-bundestag-und-sicherheit/1/"
   },
   {
-   "z": "2026-12-03T19:17:00+01:00",
-   "t": "In Sachsen-Anhalt führt laut dpa künftig ein AfD-Politiker das Parlamentarische Kontrollgremium für den Verfassungsschutz; Stellvertreter ist ein BSW-Politiker",
-   "q": "dpa (Volksstimme)",
-   "u": "https://www.volksstimme.de/panorama/afd-politiker-fuhrt-kontrollgremium-fur-verfassungsschutz-4367570"
+   "z": "2026-12-04T17:06:00+01:00",
+   "t": "In den USA sind im November laut dpa-AFX außerhalb der Landwirtschaft 6.000 Stellen weggefallen, erwartet war ein Plus von 90.000",
+   "q": "dpa-AFX (Ariva)",
+   "u": "https://www.ariva.de/news/dpa-afx-ueberblick-konjunktur-vom-04-12-2026-17-00-uhr-12231129"
   }
  ]
 };
