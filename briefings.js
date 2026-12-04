@@ -1,5 +1,61 @@
 window.BRIEFINGS = [
  {
+  "datum": "2026-12-04",
+  "morgen": {
+   "titel": "Morning Briefing",
+   "audio": null,
+   "dauer": null,
+   "themen": [
+    "Gaza: Laut Reuters sollen bis zu 500 Soldaten der internationalen Stabilisierungstruppe binnen 60 Tagen nach Rafah, die USA entsenden keine eigenen Truppen",
+    "Bundesverwaltungsgericht: Schulkinder müssen Masernschutz nachweisen, ein Attest zur Impfbefreiung muss den konkreten Grund nennen",
+    "UniCredit verlangt laut dpa-AFX Vertrauensentzug gegen alle sieben Commerzbank-Vorstände",
+    "Sachsen-Anhalt: Laut dpa führt ein AfD-Politiker künftig das Kontrollgremium für den Verfassungsschutz",
+    "Heute: Ultranet-Inbetriebnahme, Grundsteuer-Verhandlung am OVG Münster, US-Arbeitsmarktbericht; nächste Woche Fed-Zinsentscheid"
+   ],
+   "text": [
+    "Guten Morgen. Hier ist dein Morning Briefing von DoytschlandTv für Freitag, den 4. Dezember.",
+    "Gaza: Der Kommandeur der Internationalen Stabilisierungstruppe, Generalmajor Jasper Jeffers, sagte laut Reuters, bis zu 500 Soldaten sollten innerhalb von 60 Tagen stationiert werden, zunächst in Rafah im Süden des Gazastreifens in einem von Israel kontrollierten Gebiet. Das Board of Peace nennt Vereinbarungen mit Marokko, Kosovo und Albanien; welche Länder die erste Gruppe stellen, blieb offen. Die Truppe steht unter US-Kommando, Washington schickt nach eigenen Angaben aber keine eigenen Soldaten. Jeffers beschrieb die Aufgabe als Sicherheit herstellen und die Entmilitarisierung erleichtern. Nach Angaben von ZDFheute hat Israels Kabinett den Einsatz zuvor als Pilotversuch gebilligt. Das israelische Außenministerium nennt die Entwaffnung der Hamas als einzige Aufgabe der Truppe; das ist enger als das UN-Mandat, das laut Reuters auch Schutz von Hilfslieferungen und den Aufbau einer palästinensischen Polizei umfasst (Reuters via Military Times, 3.12.; ZDFheute, 30.11.).",
+    "Masern: Das Bundesverwaltungsgericht in Leipzig hat am Donnerstag die Revision von Eltern aus Bayern zurückgewiesen (Az. 3 C 1.25). Die Pflicht, für schulpflichtige Kinder einen Masernschutz, eine Immunität oder eine medizinische Gegenanzeige nachzuweisen, ist laut Gericht mit den Grundrechten von Eltern und Kindern vereinbar. Ein Attest zur Impfbefreiung muss den konkreten Grund nennen, der ein Gesundheitsrisiko über die übliche Impfreaktion hinaus anzeigt; die bloße Aussage, das Kind könne nicht geimpft werden, genügt nicht. Die Atteste der Eltern erfüllten das nicht (Bundesverwaltungsgericht, Pressemitteilung 93/2026, und LTO, 3.12.).",
+    "Commerzbank: Die UniCredit hat laut dpa-AFX ihrem Antrag auf eine außerordentliche Hauptversammlung einen Vertrauensentzug gegen alle sieben Vorstandsmitglieder hinzugefügt. Die virtuelle Versammlung soll nach dpa-AFX am 4. Februar stattfinden. Die UniCredit erklärt, sie wolle nicht gegen jedes Mitglied stimmen, die Entscheidung über Vorstände bleibe beim Aufsichtsrat. Die Commerzbank nennt den Schritt eine unnötige Eskalation und verweist auf ihre Gesprächsbereitschaft über einen geordneten Übergang. Laut Handelsblatt ist das Votum vor allem symbolisch, gibt dem Aufsichtsrat aber einen wichtigen Grund für Abberufungen (dpa-AFX via Ariva und Handelsblatt, 3.12.).",
+    "Sachsen-Anhalt: Laut dpa führt Tobias Rausch (AfD) künftig das Parlamentarische Kontrollgremium für den Landesverfassungsschutz, Stellvertreter ist Thomas Schulze (BSW). Das Gremium hat vier Mitglieder, neben Rausch und Schulze sitzen der AfD-Innenpolitiker Matthias Büttner und Chris Schulenburg (CDU) darin. Der Landesverband der AfD ist seit November 2023 vom Landesverfassungsschutz als gesichert rechtsextremistische Bestrebung eingestuft (dpa via Volksstimme, 3.12.).",
+    "Heute: Um 9 Uhr verhandelt der Bundesgerichtshof in Karlsruhe über einen Ausgleichsanspruch nach Schäden in Wohnungseigentümergemeinschaften. Um 10 Uhr verhandelt das Oberverwaltungsgericht Münster eine Klage aus Bochum zur Grundsteuer in NRW. Um 11 Uhr wird die Gleichstromleitung Ultranet in Meerbusch offiziell in Betrieb genommen. Um 14.30 Uhr erscheint der US-Arbeitsmarktbericht für November (dpa-AFX, Tagesvorschau).",
+    "Diese Woche und nächste Woche: Am Montag, 7. Dezember, erscheint der Auftragseingang der deutschen Industrie, am Dienstag die Industrieproduktion. Am Mittwoch, 9. Dezember, steht der Fed-Zinsentscheid an (dpa-AFX, Wochenvorschau).",
+    "Das Briefing gibt es auch als Story auf Instagram."
+   ]
+  },
+  "abend": null,
+  "karussells": [],
+  "storys": [
+   {
+    "zusatz": true,
+    "art": "nachricht",
+    "typ": "betrifft",
+    "band": "Briefing",
+    "label": "Gestern und zuletzt",
+    "titel": "Was am Donnerstag wichtig war",
+    "punkte": [
+     {
+      "kopf": "Gaza-Truppe",
+      "text": "Laut Reuters sollen bis zu 500 Soldaten binnen 60 Tagen nach Rafah; die USA schicken keine eigenen."
+     },
+     {
+      "kopf": "Masern-Urteil",
+      "text": "BVerwG: Schulkinder müssen Masernschutz nachweisen; Atteste müssen den Grund nennen."
+     },
+     {
+      "kopf": "UniCredit und Commerzbank",
+      "text": "UniCredit will laut dpa-AFX Vertrauensentzug gegen alle sieben Vorstände; Commerzbank spricht von Eskalation."
+     },
+     {
+      "kopf": "Sachsen-Anhalt",
+      "text": "Laut dpa führt ein AfD-Politiker das Kontrollgremium für den Verfassungsschutz."
+     }
+    ],
+    "quelle": "Reuters, BVerwG, dpa-AFX, dpa, 3.12.2026"
+   }
+  ]
+ },
+ {
   "datum": "2026-12-03",
   "morgen": {
    "titel": "Morning Briefing",
