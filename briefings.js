@@ -1,5 +1,61 @@
 window.BRIEFINGS = [
  {
+  "datum": "2026-12-05",
+  "morgen": {
+   "titel": "Morning Briefing",
+   "audio": null,
+   "dauer": null,
+   "themen": [
+    "Sarow: Laut russischen Behörden sterben fünf Menschen bei einer Explosion im Atomforschungszentrum, es sei keine Strahlung ausgetreten",
+    "Sachsen-Anhalt: Am Dienstag wird der Ministerpräsident gewählt, SPD und Grüne nominieren Petra Grimm-Benne gegen AfD-Kandidat Ulrich Siegmund",
+    "Einkommensteuerreform: Laut Funke-Medien drängt Klingbeil auf einen Bundestagsbeschluss nächste Woche, die Union knüpft die Reichensteuer an die Arbeitsmarktreform",
+    "PISA: 25 Jahre nach dem ersten Schock erreicht laut tagesschau rund ein Drittel der Neuntklässler in Mathematik und Lesen das Mindestniveau nicht",
+    "Heute: Grünen-Parteitag in Berlin mit Vorstandswahl; Dienstag Ministerpräsidentenwahl in Sachsen-Anhalt, Donnerstag Bundesfinanzhof zur Grundsteuer"
+   ],
+   "text": [
+    "Guten Morgen. Hier ist dein Morning Briefing von DoytschlandTv für Samstag, den 5. Dezember.",
+    "Sarow: Im russischen Atomforschungszentrum Sarow sind nach Angaben der Behörden fünf Mitarbeiter bei einer Explosion in einer Produktionsstätte für konventionelle Munition ums Leben gekommen. Die Behörden sagen, es sei keine erhöhte Strahlung gemessen worden; das Bundesumweltministerium nennt laut ZDFheute keine Hinweise auf freigesetzte Radioaktivität. Die IAEO teilte nach Kontakt mit den russischen Behörden mit, es seien experimentelle Arbeiten mit nicht-nuklearen Sprengstoffen gewesen. Unabhängige Angaben gibt es bislang nicht; Rüstungskontrollexperte Ulrich Kühn sagt, er wäre skeptisch gegenüber den russischen Angaben. (tagesschau, ZDFheute, 4. Dezember)",
+    "Sachsen-Anhalt: Am Dienstag wählt der Landtag den Ministerpräsidenten. SPD und Grüne schicken die geschäftsführende Sozialministerin Petra Grimm-Benne ins Rennen, neben dem AfD-Politiker Ulrich Siegmund und Eva von Angern von den Linken. Die AfD hat 39 von 83 Sitzen, in den ersten beiden Wahlgängen sind 42 Stimmen nötig, im dritten genügt die einfache Mehrheit. Laut tagesschau lehnen BSW und Teile der CDU die Kandidatur Grimm-Bennes ab oder sind skeptisch. (tagesschau, 4. Dezember)",
+    "Einkommensteuerreform: Bundesfinanzminister Lars Klingbeil (SPD) sagte den Funke-Medien, die Reform könne nächste Woche im Bundestag beschlossen werden, sie solle am 1. Januar in Kraft treten. Die Union will die darin enthaltene Anhebung der Reichensteuer laut Spiegel nur mittragen, wenn zeitgleich die vereinbarte Arbeitsmarktreform beschlossen wird. (Spiegel, 5. Dezember)",
+    "PISA: Vor 25 Jahren erschien die erste PISA-Studie. Laut tagesschau lag die Leistung der Neuntklässler bei der Veröffentlichung im September unter dem Niveau des ersten PISA-Schocks; in Mathematik und Lesen erreicht rund ein Drittel das Mindestniveau nicht. Der Plan von Bund und Ländern für bessere Bildung ist laut tagesschau noch nicht finanziert und umgesetzt. (tagesschau, 4. Dezember)",
+    "Heute: Die Grünen setzen ihren Parteitag in Berlin fort, am Nachmittag wird laut dpa der Bundesvorstand gewählt. Deutsche Termine aus der dpa-AFX-Tagesvorschau liegen für Samstag nicht vor.",
+    "Diese Woche: Am Montag veröffentlicht das Statistische Bundesamt den Auftragseingang für Oktober (8 Uhr). Am Dienstag wählt der Landtag in Sachsen-Anhalt den Ministerpräsidenten. Am Donnerstag verkündet der Bundesfinanzhof um 10 Uhr Entscheidungen zu den Grundsteuergesetzen von Hamburg und Hessen, außerdem folgen die endgültigen Verbraucherpreise für November (8 Uhr). (dpa-AFX Wochenvorschau)",
+    "Das Briefing gibt es auch als Story auf Instagram."
+   ]
+  },
+  "abend": null,
+  "karussells": [],
+  "storys": [
+   {
+    "zusatz": true,
+    "art": "nachricht",
+    "typ": "betrifft",
+    "band": "Briefing",
+    "label": "Gestern und zuletzt",
+    "titel": "Was am Freitag wichtig war",
+    "punkte": [
+     {
+      "kopf": "Atomzentrum Sarow",
+      "text": "Laut russischen Behörden fünf Tote und keine Strahlung; unabhängig nicht überprüft."
+     },
+     {
+      "kopf": "Sachsen-Anhalt",
+      "text": "Am Dienstag Wahl: SPD und Grüne nominieren Grimm-Benne gegen AfD-Mann Siegmund."
+     },
+     {
+      "kopf": "Einkommensteuer",
+      "text": "Klingbeil will Beschluss nächste Woche; Union koppelt Reichensteuer an Arbeitsmarktreform."
+     },
+     {
+      "kopf": "PISA",
+      "text": "25 Jahre nach dem Schock verfehlt laut tagesschau rund ein Drittel das Mindestniveau."
+     }
+    ],
+    "quelle": "tagesschau, Spiegel, ZDFheute, 4./5.12.2026"
+   }
+  ]
+ },
+ {
   "datum": "2026-12-04",
   "morgen": {
    "titel": "Morning Briefing",
