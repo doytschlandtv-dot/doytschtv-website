@@ -23,7 +23,37 @@ window.BRIEFINGS = [
     "Das Briefing gibt es auch als Story auf Instagram."
    ]
   },
-  "abend": null,
+  "abend": {
+   "titel": "Tagesrückblick",
+   "audio": null,
+   "dauer": null,
+   "themen": [
+    "Grüne: Brantner und Banaszak wiedergewählt, Parteitag beschließt Vermögensteuer ab 100 Millionen Euro",
+    "BSW: Vier stellvertretende Vorsitzende treten wegen \"Lagerbildung mit der AfD\" aus",
+    "Mercedes-Benz: Einigung über Arbeitskosten, Werke sollen bleiben",
+    "Ukraine: EU-Außenbeauftragte Kallas spricht von möglichen Kriegsverbrechen"
+   ],
+   "text": [
+    "Guten Abend. Hier ist dein Tagesrückblick von DoytschlandTv, Samstag, 5. Dezember.",
+    "Grüne: Auf ihrem Bundesparteitag in Berlin haben die Grünen ihre Vorsitzenden für zwei weitere Jahre bestätigt. Franziska Brantner erhielt ohne Gegenkandidatin rund 80,26 Prozent der Delegiertenstimmen, Felix Banaszak bei zwei Gegenkandidaten 81,77 Prozent, weniger als bei seiner letzten Wahl. Inhaltlich beschlossen die Delegierten, Vermögen ab 100 Millionen Euro zu besteuern; der Bundesvorstand wollte die Grenze bei 500 Millionen ziehen, die Grüne Jugend setzte sich durch. Außerdem will die Partei die sogenannte Rente mit 63 einschränken: Sie soll künftig nur noch Menschen offenstehen, die aus gesundheitlichen Gründen nicht mehr in ihrem Beruf arbeiten können. (ZDFheute, 5. Dezember)",
+    "BSW: Die stellvertretenden Vorsitzenden Christian Leye, Amid Rabieh, Ralph Suikat und Jessica Tatti haben ihren Austritt mit sofortiger Wirkung erklärt. Sie begründen das mit einer \"Lagerbildung mit der AfD\" durch das BSW. Parteigründerin Sahra Wagenknecht bedauert die Austritte; die angesprochenen Differenzen habe es so nicht gegeben, sagte sie der dpa. Das ist auch für Dienstag relevant, wenn der Landtag in Sachsen-Anhalt den Ministerpräsidenten wählt und das BSW laut tagesschau bei der Kandidatur von Petra Grimm-Benne skeptisch war. Unsere Einordnung: Ob und wie eine Partei mit der AfD zusammenarbeitet, ist eine Frage von Positionen und Abstimmungsverhalten, und die muss die Partei öffentlich begründen. (ZDFheute, 5. Dezember; tagesschau, 4. Dezember)",
+    "Mercedes-Benz: Im Streit über die Arbeitskosten haben der Konzern, der Gesamtbetriebsrat und die IG Metall eine Einigung angekündigt. Mercedes verzichtet auf die angedrohte Schließung von Standorten und kündigt Milliardeninvestitionen an. Die Beschäftigten leisten dafür pro Woche 2,5 zusätzliche Arbeitsstunden ohne Entgeltausgleich. (ZDFheute, 5. Dezember)",
+    "Ukraine: Die EU-Außenbeauftragte Kaja Kallas erklärte, die jüngsten russischen Angriffe auf zivile Ziele könnten als Kriegsverbrechen zu werten sein. Drohnen und Raketen hätten Wohngebiete, Einkaufszentren und öffentliche Infrastruktur getroffen. Zudem schlug laut Präsident Selenskyj eine russische Drohne vor einem Weihnachtsbaum in Saporischschja ein, mindestens fünf Menschen wurden verletzt, darunter zwei Kinder. Das ist eine Angabe der ukrainischen Seite. Zivile Objekte dürfen nach dem Völkerrecht nicht gezielt angegriffen werden. (ZDFheute, 5. Dezember)",
+    "Morgen: Für Sonntag liegen uns keine belegten Termine vor. Am Montag meldet das Statistische Bundesamt um 8 Uhr den Auftragseingang der Industrie für Oktober, außerdem treffen sich in Brüssel die EU-Arbeits- und Sozialminister. (dpa-AFX Tagesvorschau, 4. Dezember)",
+    "Das war der Tagesrückblick. Zu jedem Thema gibt es ein Karussell auf Instagram und TikTok und die ausführliche Fassung auf unserer Website. Einen guten Abend wünscht dir DoytschlandTv."
+   ],
+   "quellen": [
+    {
+     "titel": "ZDFheute Newsticker, 5.12.2026"
+    },
+    {
+     "titel": "tagesschau, 4.12.2026"
+    },
+    {
+     "titel": "dpa-AFX Tagesvorschau, 4.12.2026"
+    }
+   ]
+  },
   "karussells": [],
   "storys": [
    {

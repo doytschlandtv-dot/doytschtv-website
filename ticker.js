@@ -2,37 +2,37 @@
    Format: {z: Zeitpunkt der Quelle (ISO), t: Meldung in einem Satz, q: Quelle, u: Link}.
    Meldungen, die älter als 24 Stunden sind, blendet die Startseite von selbst aus. stand = letzte Durchsicht. */
 window.TICKER = {
- "stand": "2026-12-05T06:10:00+01:00",
+ "stand": "2026-12-05T21:23:00+01:00",
  "items": [
   {
-   "z": "2026-12-04T14:55:00+01:00",
-   "t": "Sachsen-Anhalt: SPD und Grüne nominieren Petra Grimm-Benne für die Ministerpräsidentenwahl am Dienstag; laut tagesschau bleiben BSW und Teile der CDU skeptisch",
-   "q": "tagesschau",
-   "u": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-grimm-benne-100.html"
+   "z": "2026-12-05T16:26:00+01:00",
+   "t": "BSW: Vier stellvertretende Vorsitzende treten laut ZDFheute wegen einer \"Lagerbildung mit der AfD\" aus der Partei aus; Wagenknecht bedauert den Schritt",
+   "q": "ZDFheute",
+   "u": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
   },
   {
-   "z": "2026-12-04T18:27:00+01:00",
-   "t": "25 Jahre PISA: Laut tagesschau erreicht in Mathematik und Lesen rund ein Drittel der Neuntklässler das Mindestniveau nicht",
-   "q": "tagesschau",
-   "u": "https://www.tagesschau.de/inland/gesellschaft/pisa-studie-schule-100.html"
+   "z": "2026-12-05T18:28:00+01:00",
+   "t": "Mercedes-Benz, Betriebsrat und IG Metall einigen sich laut ZDFheute auf Arbeitskosten: Werke bleiben, Beschäftigte arbeiten 2,5 Stunden pro Woche ohne Entgeltausgleich mehr",
+   "q": "ZDFheute",
+   "u": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
   },
   {
-   "z": "2026-12-04T19:58:00+01:00",
-   "t": "Sarow: Nach russischen Behördenangaben fünf Tote und keine erhöhte Strahlung; die IAEO nennt nach Kontakt mit Russland Arbeiten mit nicht-nuklearen Sprengstoffen",
-   "q": "tagesschau",
-   "u": "https://www.tagesschau.de/vorfall-in-russischem-atomforschungszentrum-100.html"
+   "z": "2026-12-05T19:25:00+01:00",
+   "t": "Grüne: Brantner mit rund 80,26 und Banaszak mit 81,77 Prozent als Vorsitzende wiedergewählt, laut ZDFheute",
+   "q": "ZDFheute",
+   "u": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
   },
   {
-   "z": "2026-12-05T01:35:00+01:00",
-   "t": "Klingbeil warnt laut Funke-Medien die Union vor einer Blockade der Einkommensteuerreform und will sie nächste Woche im Bundestag beschließen",
-   "q": "Spiegel",
-   "u": "https://www.spiegel.de/politik/lars-klingbeil-warnt-union-vor-blockade-der-einkommensteuerreform-a-4ae8fc72-e15e-40da-8654-20da3b6c9097"
+   "z": "2026-12-05T20:26:00+01:00",
+   "t": "EU-Außenbeauftragte Kallas hält die jüngsten russischen Angriffe auf zivile Ziele in der Ukraine für möglicherweise als Kriegsverbrechen zu wertende Taten (laut ZDFheute)",
+   "q": "ZDFheute",
+   "u": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
   },
   {
-   "z": "2026-12-05T03:31:00+01:00",
-   "t": "Laut Trump ist ein US-Kampfjet F-16 an der Straße von Hormus abgestürzt, dem Piloten gehe es gut; die Ursache ist laut tagesschau unklar",
-   "q": "tagesschau",
-   "u": "https://www.tagesschau.de/ausland/asien/us-kampfflugzeug-hormus-100.html"
+   "z": "2026-12-05T21:14:00+01:00",
+   "t": "Laut US-Heer wurde Nidal Hasan hingerichtet, die erste Hinrichtung des US-Militärs seit 65 Jahren (ZDFheute)",
+   "q": "ZDFheute",
+   "u": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
   }
  ]
 };
