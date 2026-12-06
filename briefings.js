@@ -1,5 +1,61 @@
 window.BRIEFINGS = [
  {
+  "datum": "2026-12-06",
+  "morgen": {
+   "titel": "Morning Briefing",
+   "audio": null,
+   "dauer": null,
+   "themen": [
+    "USA: Laut US-Heer erste Militärhinrichtung seit 65 Jahren, der Fort-Hood-Attentäter Nidal Hasan wird per Erschießungskommando getötet",
+    "Grüne: Brantner und Banaszak wiedergewählt, der Parteitag beschließt Vermögensteuer ab 100 Millionen Euro und engere Rente mit 63",
+    "Mercedes-Benz: Einigung auf Arbeitskosten, alle deutschen Werke bleiben, Beschäftigte arbeiten 2,5 Stunden mehr pro Woche ohne Entgeltausgleich",
+    "Pflegereform: Laut dpa-Umfrage steigen vor den geplanten Kürzungen die Anträge auf einen Pflegegrad deutlich",
+    "Diese Woche: Dienstag Ministerpräsidentenwahl in Sachsen-Anhalt, Mittwoch Regierungsbefragung mit Merz, Donnerstag Bundesfinanzhof zur Grundsteuer"
+   ],
+   "text": [
+    "Guten Morgen. Hier ist dein Morning Briefing von DoytschlandTv für Sonntag, den 6. Dezember.",
+    "USA: Das US-Militär hat erstmals seit 65 Jahren wieder eine Hinrichtung vollstreckt. Ein Erschießungskommando tötete am Samstag auf dem Stützpunkt Fort Hood in Texas den früheren Militärpsychiater Nidal Hasan, wie das US-Heer mitteilte. Hasan hatte dort 2009 13 Menschen getötet und 32 verletzt und war 2013 von einem Militärgericht zum Tode verurteilt worden. Laut US-Heer bestand das Kommando aus 14 freiwilligen Soldaten, 55 Hinterbliebene und Überlebende waren Zeugen. Einen Antrag Hasans auf Aufschub lehnte der Supreme Court kurz vor der Vollstreckung ab. Zuvor hatte der Plan von Verteidigungsminister Pete Hegseth, die Hinrichtung per Livestream zu übertragen, parteiübergreifend Kritik ausgelöst; Präsident Trump sagte ihn ab. Laut Gallup-Umfrage im November befürworten erstmals seit 1971 weniger als die Hälfte der Amerikaner die Todesstrafe bei Mord (49 Prozent) (ZDFheute, 5.12.2026; tagesschau.de, 5.12.2026).",
+    "Grüne: Auf dem Bundesparteitag in Berlin wurden Franziska Brantner mit rund 80 Prozent und Felix Banaszak mit 81,77 Prozent der Delegiertenstimmen als Vorsitzende wiedergewählt. Der Parteitag beschloss laut ZDFheute eine Besteuerung von Vermögen ab 100 Millionen Euro; der Bundesvorstand hatte 500 Millionen Euro vorgeschlagen, die Grüne Jugend setzte sich mit der niedrigeren Grenze durch. Außerdem folgten die Delegierten einem Vorschlag des Vorstands, die sogenannte Rente mit 63 einzuschränken: Abschlagsfrei vor der Regelaltersgrenze soll nur noch gehen, wer aus gesundheitlichen Gründen nicht mehr im Beruf arbeiten kann. Eine weitere Anhebung des Rentenalters schließen die Grünen laut ZDFheute nicht aus (ZDFheute, tagesschau.de, 5.12.2026).",
+    "Mercedes-Benz: Konzern, Gesamtbetriebsrat, IG Metall und Arbeitgeberverband haben sich im Streit um die Arbeitskosten geeinigt. Alle deutschen Produktionsstandorte bleiben erhalten, vereinbart sind Investitionen von mehr als sieben Milliarden Euro. Die Beschäftigten arbeiten dafür 2,5 Stunden pro Woche zusätzlich ohne Entgeltausgleich, die Wochenarbeitszeit steigt damit auf 37,5 Stunden; einzelne tarifliche Leistungen entfallen. Die Regelungen gelten laut Vereinbarung höchstens bis Ende 2031. Die zuständigen Gremien müssen noch zustimmen, alle Verhandlungsparteien empfehlen die Annahme (ZDFheute, tagesschau.de, 5.12.2026).",
+    "Pflegereform: Die Koalition will laut tagesschau.de vor Weihnachten ein Spargesetz für die Pflegeversicherung beschließen, das in wesentlichen Teilen zum 1. Januar gelten soll; vorgesehen sind unter anderem höhere Schwellen bei der Einstufung in Pflegegrade. Nach einer dpa-Umfrage bei TK, Barmer, DAK und AOK gehen seit Oktober deutlich mehr Anträge ein, zusammen mehrere Zehntausend mehr als im Vorjahreszeitraum. Die DAK nennt einen Anstieg von 46 Prozent bei Anträgen auf einen höheren Pflegegrad seit August und von 17 Prozent bei Erstanträgen. Für Anträge, die bis 31. Dezember eingehen, gilt noch die jetzige Rechtslage (tagesschau.de, 6.12.2026).",
+    "Zahl des Tages: 37,5. So viele Stunden soll die Wochenarbeitszeit bei Mercedes-Benz künftig betragen, nach der Einigung bis höchstens Ende 2031.",
+    "Diese Woche: Am Montag lädt das Bundeswirtschaftsministerium um 14 Uhr zu einer Konferenz zu Industrie und Künstlicher Intelligenz, um 15 Uhr gibt Ministerin Katherina Reiche ein Pressestatement. Am Dienstag wird in Sachsen-Anhalt der Ministerpräsident gewählt. Am Mittwoch steht Bundeskanzler Friedrich Merz um 13 Uhr im Bundestag zur Regierungsbefragung, abends entscheidet die US-Notenbank Fed über die Zinsen. Am Donnerstag verkündet der Bundesfinanzhof Entscheidungen zu den Grundsteuer-Landesgesetzen Hamburgs und Hessens (dpa-AFX Wochenvorschau, ZDFheute).",
+    "Das Briefing gibt es auch als Story auf Instagram."
+   ]
+  },
+  "abend": null,
+  "karussells": [],
+  "storys": [
+   {
+    "zusatz": true,
+    "art": "nachricht",
+    "typ": "betrifft",
+    "band": "Briefing",
+    "label": "Gestern und zuletzt",
+    "titel": "Was am Samstag wichtig war",
+    "punkte": [
+     {
+      "kopf": "Hinrichtung Hasan",
+      "text": "Laut US-Heer erste Militärhinrichtung seit 65 Jahren; Hasan tötete 2009 in Fort Hood 13 Menschen."
+     },
+     {
+      "kopf": "Grünen-Parteitag",
+      "text": "Brantner und Banaszak wiedergewählt; Vermögensteuer ab 100 Mio. Euro, engere Rente mit 63 beschlossen."
+     },
+     {
+      "kopf": "Mercedes-Einigung",
+      "text": "Alle deutschen Werke bleiben; Beschäftigte arbeiten 2,5 Stunden mehr pro Woche ohne Entgeltausgleich."
+     },
+     {
+      "kopf": "Pflegereform",
+      "text": "Vor den geplanten Kürzungen steigen laut dpa-Umfrage die Anträge auf einen Pflegegrad deutlich."
+     }
+    ],
+    "quelle": "ZDFheute, tagesschau.de, dpa, 5./6.12.2026"
+   }
+  ]
+ },
+ {
   "datum": "2026-12-05",
   "morgen": {
    "titel": "Morning Briefing",
