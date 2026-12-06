@@ -23,7 +23,40 @@ window.BRIEFINGS = [
     "Das Briefing gibt es auch als Story auf Instagram."
    ]
   },
-  "abend": null,
+  "abend": {
+   "titel": "Tagesrückblick",
+   "audio": null,
+   "dauer": null,
+   "themen": [
+    "Sachsen-Anhalt: CDU-Landesvorstand macht den Weg für einen eigenen Kandidaten bei der Ministerpräsidentenwahl am Dienstag frei",
+    "Steinmeier: Abschiedsbesuch in Israel mit Besuch in Yad Vashem",
+    "Ukraine: Selenskyj sagt, er sei nicht zum G20-Gipfel in den USA eingeladen",
+    "Grüne: Parteitag fordert internationalen Einsatz für eine Pause bei den stärksten KI-Modellen"
+   ],
+   "text": [
+    "Guten Abend. Hier ist dein Tagesrückblick von DoytschlandTv, Sonntag, 6. Dezember.",
+    "Sachsen-Anhalt: Drei Monate nach der Landtagswahl gibt es noch keine neue Regierung, und am Dienstag wählt der Landtag den Ministerpräsidenten, wie wir im Morning Briefing angekündigt hatten. Neu ist: Der am Samstag auf dem Landesparteitag in Zerbst gewählte CDU-Landesvorstand unter dem neuen Vorsitzenden Sepp Müller hat den Weg für einen eigenen CDU-Kandidaten freigemacht. Ob und mit wem die Landtagsfraktion das tut, entscheidet sie selbst; sie tagt am Dienstag vor der Wahl in Magdeburg. Der Landesvorstand bezweifelt laut dpa-AFX, dass die AfD ernsthaft eine Regierung bilden will oder kann. Im Landtag mit 83 Sitzen hat die AfD 39, die CDU 15, SPD, Grüne und Linke je 8 und das BSW 5. In den ersten beiden Wahlgängen sind 42 Stimmen nötig. Antreten wollen Ulrich Siegmund (AfD) und Eva von Angern (Linke); SPD und Grüne unterstützen die geschäftsführende Sozialministerin Petra Grimm-Benne (SPD). Unsere Einordnung: Ohne Mehrheit für einen Kandidaten ist die Regierungsbildung offen; wie die Fraktionen abstimmen, werden sie öffentlich begründen müssen. (dpa-AFX, 6. Dezember; ZDFheute, 6. Dezember)",
+    "Steinmeier: Bundespräsident Frank-Walter Steinmeier ist auf einer Reise nach Katar, Israel und Jordanien, die sein Büro laut ZDFheute als Abschieds- und Vermächtnisreise bezeichnet. Am Sonntagnachmittag besuchte er mit Israels Präsident Isaac Herzog die Gedenkstätte Yad Vashem in Jerusalem und legte laut ZDFheute einen Kranz nieder. Laut ZDFheute sagte er dort, ein von ihm 2020 gegebenes Versprechen sei nicht eingelöst worden, und warnte vor Kräften in Deutschland, die einen Schlussstrich forderten. Am Montag spricht er in Amman bei einer Konferenz zum humanitären Völkerrecht. (ZDFheute, 6. Dezember; Bundespräsident.de, Reiseprogramm)",
+    "Ukraine: Der ukrainische Präsident Wolodymyr Selenskyj sagte dem US-Sender Newsmax in Kiew, er sei nicht zum G20-Gipfel am 14. und 15. Dezember in den USA eingeladen worden; das ist seine eigene Angabe. Präsident Trump habe dagegen Wladimir Putin eingeladen, der abgesagt hat und Außenminister Sergej Lawrow schickt. Selenskyj sagte, er wäre bereit gewesen, Putin dort zu treffen. Ein Termin für ein neues Treffen von Trump und Selenskyj steht laut dpa-AFX nicht fest. (dpa-AFX, 6. Dezember)",
+    "Grüne: Auf dem Bundesparteitag in Berlin forderten die Delegierten laut ZDFheute, dass Deutschland international auf eine Pause bei den stärksten KI-Modellen dringt, bis Sicherheitsfragen geklärt sind. Gestern hatten wir über die Wiederwahl von Brantner und Banaszak und die beschlossene Vermögensteuer ab 100 Millionen Euro berichtet. (ZDFheute, 6. Dezember)",
+    "Morgen: Um 8 Uhr veröffentlicht das Statistische Bundesamt den Auftragseingang der Industrie für Oktober. Um 14 Uhr lädt das Bundeswirtschaftsministerium zu einer Konferenz zu Industrie und Künstlicher Intelligenz, um 15 Uhr gibt Ministerin Katherina Reiche ein Pressestatement. Um 15.15 Uhr empfängt Hessens Wirtschaftsminister Kaweh Mansoori die Spitzen der Deutschen Bahn und der DB InfraGo zu einem Bahn-Spitzengespräch. (dpa-AFX Tagesvorschau, 7. Dezember)",
+    "Das war der Tagesrückblick. Zu jedem Thema gibt es ein Karussell auf Instagram und TikTok und die ausführliche Fassung auf unserer Website. Einen guten Abend wünscht dir DoytschlandTv."
+   ],
+   "quellen": [
+    {
+     "titel": "dpa-AFX, 6. Dezember 2026"
+    },
+    {
+     "titel": "ZDFheute, 6. Dezember 2026"
+    },
+    {
+     "titel": "Bundespräsident.de, Reise nach Katar, Israel und Jordanien, 5. bis 7. Dezember 2026"
+    },
+    {
+     "titel": "dpa-AFX Tagesvorschau für den 7. Dezember 2026"
+    }
+   ]
+  },
   "karussells": [],
   "storys": [
    {
