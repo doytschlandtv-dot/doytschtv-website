@@ -24,7 +24,44 @@ window.BRIEFINGS = [
     "Das Briefing gibt es auch als Story auf Instagram."
    ]
   },
-  "abend": null,
+  "abend": {
+   "titel": "Tagesrückblick",
+   "audio": null,
+   "dauer": null,
+   "themen": [
+    "Sachsen-Anhalt: Vor der Ministerpräsidentenwahl am Dienstag fehlen der AfD laut dpa drei Stimmen, das BSW kündigt Enthaltung an",
+    "Israel: Eisenkot meldet die Regierungsbildung der Knesset; für die Vertrauensabstimmung genügt laut Israelnetz mehr Ja- als Nein-Stimmen",
+    "Industrie: Der Auftragseingang sinkt im Oktober laut dpa-AFX um 3,1 Prozent, erwartet war ein Plus von 1,0 Prozent"
+   ],
+   "text": [
+    "Guten Abend. Hier ist dein Tagesrückblick von DoytschlandTv, Montag, 7. Dezember.",
+    "Sachsen-Anhalt: Am Dienstag wählt der Landtag in Magdeburg den Ministerpräsidenten, wie wir im Morning Briefing angekündigt hatten. Die Sitzung beginnt laut ad-hoc-news (dpa-AFX) um 9.30 Uhr und könnte bis in die Nacht dauern. Von den 83 Sitzen hat die AfD 39, CDU, SPD, Grüne und Linke zusammen ebenfalls 39, das BSW fünf. In den ersten beiden Wahlgängen sind 42 Stimmen nötig, im dritten genügt die einfache Mehrheit der abgegebenen Stimmen. Dem AfD-Kandidaten Ulrich Siegmund fehlen damit drei Stimmen. Das BSW hat laut dpa angekündigt, sich zu enthalten. Gegen Siegmund treten die CDU-Innenministerin Tamara Zieschang, die Linke-Fraktionschefin Eva von Angern und für SPD und Grüne Sozialministerin Petra Grimm-Benne an; laut ad-hoc-news wollen sich die Grünen spätestens bis zum dritten Wahlgang auf einen gemeinsamen Kandidaten einigen. Scheitern die ersten beiden Wahlgänge, kann der Landtag über seine Auflösung entscheiden. Die Wahl ist geheim, ob einzelne Abgeordnete von der Fraktionslinie abweichen, ist offen. Für Dienstag erwartet die Polizei laut dpa mehrere tausend Demonstranten in der Magdeburger Innenstadt. Unsere Einordnung: Entscheidend ist nach den belegten Zahlen, wie sich BSW und CDU im dritten Wahlgang verhalten; Siegmund wäre dort mit Enthaltungen ohne eigene Mehrheit wählbar. (Handelsblatt/dpa, 7. Dezember; ad-hoc-news, 7. Dezember)",
+    "Israel: Gadi Eisenkot hat die Regierungsbildung nach Angaben von Israelnetz am Montag Knessetsprecher Matan Kahana gemeldet, der das Plenum informierte. Ab dieser Meldung läuft eine Frist von sieben Tagen, in der die Vertrauensabstimmung stattfinden muss. Nötig ist nicht die absolute Mehrheit von 61 Stimmen, es genügt laut Israelnetz eine Mehrheit der Ja- gegenüber den Nein-Stimmen. Eisenkot strebt zunächst eine Minderheitsregierung an. Die Gespräche mit dem Vereinigten Tora-Judentum sind laut Israelnetz nicht abgeschlossen, zentral ist die Wehrpflicht für Tora-Studenten; der Likud lehnt eine Regierung mit Unterstützung arabischer Parteien ab. Al Jazeera nennt 46 Abgeordnete, die Eisenkots Bündnis unterstützen, und damit keine Mehrheit; wir hatten am Morgen laut dpa 47 genannt, die Zahlen weichen je nach Quelle ab. Bis zu einer Vereidigung bleibt Benjamin Netanjahu laut Al Jazeera geschäftsführender Ministerpräsident. (Israelnetz, 7. Dezember; Al Jazeera, 7. Dezember)",
+    "Industrie: Der Auftragseingang im Verarbeitenden Gewerbe ist im Oktober laut dem dpa-AFX-Konjunkturüberblick saison- und kalenderbereinigt um 3,1 Prozent gegenüber dem Vormonat gesunken, vor allem wegen der schwachen Autoindustrie. Analysten hatten mit einem Plus von 1,0 Prozent gerechnet. Das Statistische Bundesamt korrigierte den September-Anstieg von 4,4 auf 4,9 Prozent nach oben. Der Sentix-Konjunkturindex für die Eurozone fiel im Dezember um 1,7 Punkte auf 0,7 Punkte, den tiefsten Stand seit Juli. Wirtschaftsministerin Katherina Reiche nannte Künstliche Intelligenz in der Industrie laut dem Überblick eine Jahrhundertchance. (dpa-AFX Überblick Konjunktur, 7. Dezember, 17 Uhr)",
+    "Morgen: In Magdeburg wird ab 9.30 Uhr der Ministerpräsident gewählt. Um 8 Uhr veröffentlicht das Statistische Bundesamt die Industrieproduktion für Oktober, um 7 Uhr legt Thyssenkrupp Jahreszahlen vor. Um 14.30 Uhr beginnt in Berlin der Deutsche Baugewerbetag, bei dem laut Ankündigung unter anderem Verkehrsminister Steffen Bilger und Bauministerin Verena Hubertz sprechen. (dpa-AFX Tagesvorschau für den 8. Dezember; Handelsblatt/dpa, 7. Dezember)",
+    "Das war der Tagesrückblick. Zu jedem Thema gibt es ein Karussell auf Instagram und TikTok und die ausführliche Fassung auf unserer Website. Einen guten Abend wünscht dir DoytschlandTv."
+   ],
+   "quellen": [
+    {
+     "titel": "Handelsblatt/dpa, 7. Dezember 2026"
+    },
+    {
+     "titel": "ad-hoc-news (dpa-AFX), 7. Dezember 2026"
+    },
+    {
+     "titel": "Israelnetz, 7. Dezember 2026"
+    },
+    {
+     "titel": "Al Jazeera, 7. Dezember 2026"
+    },
+    {
+     "titel": "dpa-AFX Überblick Konjunktur, 7. Dezember 2026"
+    },
+    {
+     "titel": "dpa-AFX Tagesvorschau für den 8. Dezember 2026"
+    }
+   ]
+  },
   "karussells": [],
   "storys": [
    {
