@@ -1,5 +1,62 @@
 window.BRIEFINGS = [
  {
+  "datum": "2026-12-07",
+  "morgen": {
+   "titel": "Morning Briefing",
+   "audio": null,
+   "dauer": null,
+   "themen": [
+    "Sachsen-Anhalt: Laut Tagesschau einigt sich die CDU auf Innenministerin Tamara Zieschang als Kandidatin, am Dienstag wird der Ministerpräsident gewählt",
+    "Israel: Gadi Eisenkot meldet laut dpa die Bildung einer Minderheitsregierung, sie hat 47 von 120 Sitzen",
+    "Sipri: Der Umsatz der 100 größten Rüstungskonzerne erreicht 2025 mit 766 Milliarden US-Dollar einen Rekord, Rheinmetall steigt auf Platz 16",
+    "Hormus: Laut US-Zentralkommando stürzte ein US-Kampfjet nach fehlerhafter Zielerfassung eines anderen US-Flugzeugs ab",
+    "Diese Woche: Dienstag Wahl in Sachsen-Anhalt, Mittwoch Regierungsbefragung mit Merz und Fed-Zinsentscheid, Donnerstag Bundesfinanzhof zur Grundsteuer"
+   ],
+   "text": [
+    "Guten Morgen. Hier ist dein Morning Briefing von DoytschlandTv für Montag, den 7. Dezember.",
+    "Sachsen-Anhalt: Die CDU stellt laut Tagesschau zur Ministerpräsidentenwahl am Dienstag die geschäftsführende Innenministerin Tamara Zieschang als eigene Kandidatin auf. Laut dpa tritt außerdem Ulrich Siegmund für die AfD an, die Linke schickt Fraktionschefin Eva von Angern, SPD und Grüne unterstützen Sozialministerin Petra Grimm-Benne. Die AfD hat 39 der 83 Sitze und damit drei weniger als die Mehrheit. In den ersten beiden Wahlgängen sind 42 Stimmen nötig, im dritten genügt die einfache Mehrheit. Das BSW hat angekündigt, sich zu enthalten. Führende CDU-Politiker haben ihre Abgeordneten aufgerufen, Siegmund nicht zu wählen oder sich nicht zu enthalten. Der Landesverband der AfD ist laut dpa vom Verfassungsschutz als gesichert rechtsextremistisch eingestuft (Tagesschau, 6.12.2026; dpa, 7.12.2026).",
+    "Israel: Der frühere Generalstabschef Gadi Eisenkot hat Präsident Izchak Herzog laut dpa kurz vor Fristablauf gemeldet, dass er eine Regierung bilden kann. Geplant ist eine Minderheitsregierung aus Jaschar, Jisrael Beitenu, den Demokraten, Jesch Atid und sechs Abgeordneten, die das Bündnis Bejachad verlassen haben. Sie kommt auf 47 der 120 Sitze, für eine Mehrheit sind 61 nötig. In der Vertrauensabstimmung braucht Eisenkot die Unterstützung oder Enthaltung der 19 arabischen Abgeordneten oder die Stimmen der sieben Abgeordneten des Vereinigten Tora-Judentums. Ungeklärt sind unter anderem die Wehrpflicht für ultraorthodoxe Männer und die Justizreform. Die Regierung würde die rechts-religiöse Koalition von Benjamin Netanjahu ablösen (Tagesspiegel/dpa, 6.12.2026).",
+    "Rüstungsindustrie: Der Umsatz der 100 größten Rüstungsunternehmen der Welt lag 2025 laut dem Friedensforschungsinstitut Sipri bei 766 Milliarden US-Dollar, dem höchsten Wert, den Sipri je verzeichnet hat. 85 der 100 Unternehmen steigerten ihren Umsatz. Auf US-Firmen entfallen 358 Milliarden Dollar, knapp die Hälfte. Europas Anteil ist mit knapp einem Viertel der höchste seit mindestens 2015. Rheinmetall stieg mit einem Umsatzplus von 28 Prozent von Platz 20 auf Platz 16 (Tagesspiegel/dpa, 7.12.2026).",
+    "Nahost: Der Absturz eines US-Kampfjets nahe der Straße von Hormus am vergangenen Freitag geht laut dem US-Zentralkommando Centcom auf das Konto der eigenen Streitkräfte. Nach vorläufiger Einschätzung des Militärs war eine fehlerhafte Zielerfassung durch ein anderes US-Flugzeug die Ursache. Der Pilot rettete sich mit dem Schleudersitz und ist laut US-Militär wohlauf. Eine umfassende Untersuchung läuft. Dem Vorfall gingen laut Bericht Drohnen- und Raketenangriffe der iranischen Revolutionsgarden auf die Handelsschifffahrt und US-Streitkräfte in der Region voraus (t-online, 6.12.2026).",
+    "Zahl des Tages: 766. So viele Milliarden US-Dollar setzten die 100 größten Rüstungskonzerne 2025 laut Sipri um.",
+    "Heute: Das Bundeswirtschaftsministerium lädt um 14 Uhr zu einer Konferenz zu Industrie und Künstlicher Intelligenz, um 15 Uhr gibt Wirtschaftsministerin Katherina Reiche ein Pressestatement. Um 8 Uhr veröffentlicht das Statistische Bundesamt den Auftragseingang der Industrie für Oktober. In Hessen findet ein Bahngipfel mit der Bahnchefin Evelyn Palla vor dem Fahrplanwechsel am 13. Dezember statt. In Brüssel treffen sich die EU-Arbeits- und Sozialminister (dpa-AFX Tagesvorschau).",
+    "Diese Woche: Am Dienstag wird in Sachsen-Anhalt der Ministerpräsident gewählt. Am Mittwoch steht Bundeskanzler Friedrich Merz um 13 Uhr im Bundestag zur Regierungsbefragung, um 20 Uhr entscheidet die US-Notenbank Fed über den Leitzins. Am Donnerstag verkündet der Bundesfinanzhof Urteile zu den Grundsteuer-Landesgesetzen Hamburgs und Hessens, in Moskau gibt Wladimir Putin seine Jahrespressekonferenz. Am Freitag folgt der Deutsch-Französische Wirtschaftstag (dpa-AFX Wochenvorschau).",
+    "Das Briefing gibt es auch als Story auf Instagram."
+   ]
+  },
+  "abend": null,
+  "karussells": [],
+  "storys": [
+   {
+    "zusatz": true,
+    "art": "nachricht",
+    "typ": "betrifft",
+    "band": "Briefing",
+    "label": "Gestern und zuletzt",
+    "titel": "Was am Sonntag wichtig war",
+    "punkte": [
+     {
+      "kopf": "Sachsen-Anhalt",
+      "text": "Laut Tagesschau stellt die CDU Tamara Zieschang auf; Dienstag Wahl, AfD hat 39 von 83 Sitzen."
+     },
+     {
+      "kopf": "Regierung in Israel",
+      "text": "Eisenkot meldet laut dpa Minderheitsregierung mit 47 von 120 Sitzen; 61 sind für die Mehrheit nötig."
+     },
+     {
+      "kopf": "Rüstungsumsatz",
+      "text": "Laut Sipri erreichen die Top 100 2025 mit 766 Mrd. Dollar einen Rekord; Rheinmetall auf Platz 16."
+     },
+     {
+      "kopf": "US-Kampfjet",
+      "text": "Laut Centcom vorläufig: Absturz bei Hormus nach fehlerhafter Zielerfassung eines US-Flugzeugs."
+     }
+    ],
+    "quelle": "Tagesschau, dpa, Tagesspiegel, t-online, 6./7.12.2026"
+   }
+  ]
+ },
+ {
   "datum": "2026-12-06",
   "morgen": {
    "titel": "Morning Briefing",

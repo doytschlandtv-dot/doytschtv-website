@@ -2,31 +2,25 @@
    Format: {z: Zeitpunkt der Quelle (ISO), t: Meldung in einem Satz, q: Quelle, u: Link}.
    Meldungen, die älter als 24 Stunden sind, blendet die Startseite von selbst aus. stand = letzte Durchsicht. */
 window.TICKER = {
- "stand": "2026-12-06T21:24:00+01:00",
+ "stand": "2026-12-07T05:56:00+01:00",
  "items": [
   {
-   "z": "2026-12-06T15:26:00+01:00",
-   "t": "Selenskyj sagt laut dpa-AFX, er sei nicht zum G20-Gipfel in den USA eingeladen; Putin sei eingeladen, habe aber abgesagt und schicke Außenminister Lawrow",
-   "q": "dpa-AFX",
-   "u": "https://www.ariva.de/news/selenskyj-nicht-zu-g20-gipfel-in-den-usa-eingeladen-12231971"
+   "z": "2026-12-06T21:10:00+01:00",
+   "t": "Gadi Eisenkot meldet laut dpa die Bildung einer Minderheitsregierung in Israel; sie hat 47 von 120 Sitzen und braucht arabische Abgeordnete oder das Vereinigte Tora-Judentum für die Vertrauensabstimmung",
+   "q": "Tagesspiegel/dpa",
+   "u": "https://www.tagesspiegel.de/internationales/dpa-regierungsbildung-in-israel-machtwechsel-in-israel-eisenkot-meldet-regierungsbildung-16374950.html"
   },
   {
-   "z": "2026-12-06T15:35:00+01:00",
-   "t": "Der CDU-Landesvorstand in Sachsen-Anhalt macht laut dpa-AFX den Weg für einen eigenen Kandidaten bei der Ministerpräsidentenwahl am Dienstag frei; die Fraktion entscheidet",
-   "q": "dpa-AFX",
-   "u": "https://www.ariva.de/news/roundup-cdu-landesvorstand-will-eigenen-kandidaten-in-12231978"
+   "z": "2026-12-07T02:46:00+01:00",
+   "t": "Sipri: Der Umsatz der 100 größten Rüstungskonzerne erreicht 2025 laut dem Institut mit 766 Milliarden US-Dollar einen Rekord, Rheinmetall steigt auf Platz 16",
+   "q": "Tagesspiegel/dpa",
+   "u": "https://www.tagesspiegel.de/internationales/dpa-neuer-sipri-bericht-geschaft-mit-dem-krieg-boomt--rekordumsatze-fur-hersteller-16375123.html"
   },
   {
-   "z": "2026-12-06T16:06:00+01:00",
-   "t": "Grüne: Der Parteitag fordert laut ZDFheute, dass Deutschland international auf eine Pause bei den stärksten KI-Modellen dringt, bis Sicherheitsfragen geklärt sind",
-   "q": "ZDFheute",
-   "u": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
-  },
-  {
-   "z": "2026-12-06T18:45:00+01:00",
-   "t": "Steinmeier besucht bei seiner Abschiedsreise mit Israels Präsident Herzog die Gedenkstätte Yad Vashem (laut ZDFheute)",
-   "q": "ZDFheute",
-   "u": "https://www.zdfheute.de/politik/bundespraesident-steinmeier-abschiedstour-israel-100.html"
+   "z": "2026-12-07T04:31:00+01:00",
+   "t": "Sachsen-Anhalt: Neben AfD-Kandidat Siegmund tritt laut dpa auch die CDU-Innenministerin Zieschang bei der Ministerpräsidentenwahl am Dienstag an; die AfD hat 39 von 83 Sitzen",
+   "q": "Tagesspiegel/dpa",
+   "u": "https://www.tagesspiegel.de/politik/dpa-wahl-des-regierungschefs-sachsen-anhalt-auch-cdu-kandidatin-tritt-gegen-siegmund-an-16375152.html"
   }
  ]
 };
