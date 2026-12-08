@@ -3,14 +3,16 @@
  "endsm": "Was bedeutet für dich ein historischer Tag?",
  "scenes": [
   {
-   "typ": "roller",
+   "typ": "fotozahl",
    "t0": 0.2,
    "t1": 8.5,
    "label": "SACHSEN-ANHALT · 8. DEZEMBER",
+   "img": "/tmp/ph/t1.jpg",
    "v1": 41,
    "v2": 44,
    "text1": "Stimmen für Ulrich Siegmund (AfD) im 1. Wahlgang",
-   "text2": "2. Wahlgang: 44 Stimmen. Er ist gewählt."
+   "text2": "2. Wahlgang: 44 Stimmen. Er ist gewählt.",
+   "credit": ""
   },
   {
    "typ": "chat",
@@ -39,7 +41,14 @@
      "at": 4.8,
      "fs": 42
     }
-   ]
+   ],
+   "foto": {
+    "src": "/tmp/ph/t2.jpg",
+    "top": 1330,
+    "h": 470,
+    "pos": "40% 30%",
+    "credit": "Foto: Karina Hessland / Reuters"
+   }
   },
   {
    "typ": "parlament",
@@ -87,15 +96,15 @@
    ]
   },
   {
-   "typ": "einordnung",
+   "typ": "fotovoll",
    "t0": 46.5,
    "t1": 51,
    "label": "ZWEI SICHTWEISEN",
+   "img": "/tmp/ph/t3.jpg",
    "titel": "Tabubruch – oder Mehrheit?",
    "rot": "Tabubruch",
-   "fs": 96,
    "text": "Kritiker sehen einen Tabubruch. Die AfD verweist auf die Mehrheit im Landtag.",
-   "top": 800
+   "credit": ""
   },
   {
    "typ": "cta",

@@ -335,7 +335,7 @@ if(MODE==="kx"){
   }else if(L==="fotozahl"){
    BG(S.img,a,b,.5);add(WK(S.label),a,b);
    const n=E(`<div class="abs num" style="left:70px;top:330px;opacity:0;font-size:380px;color:#fff;text-shadow:0 8px 40px rgba(0,0,0,.5)">0</div>`);add(n,a,b);
-   anims.push(t=>{n.textContent=t<a+3.0?Math.round(S.v1*eo(seg(t,a+.5,a+1.9))):S.v1+Math.round((S.v2-S.v1)*eo(seg(t,a+3.0,a+3.5)));n.style.color=t>a+3.0?"#ff5a4f":"#fff"});
+   anims.push(t=>{n.textContent=t<a+3.0?Math.round(S.v1*eo(seg(t,a+.5,a+1.9))):S.v1+Math.round((S.v2-S.v1)*eo(seg(t,a+3.0,a+3.5)))});
    add(BB(S.text1,1180,"font-size:52px;background:rgba(10,10,10,.62);color:#fff"),a,b,.9);add(BB(S.text2,1450,"font-size:56px;background:rgba(178,35,28,.92);color:#fff"),a,b,3.0);
    add(E(`<div class="abs" style="left:70px;right:70px;top:1800px;font:500 24px/1.2 Inter;color:#fff;opacity:0">${S.credit}</div>`),a,b);
   }else if(L==="fotovoll"){
