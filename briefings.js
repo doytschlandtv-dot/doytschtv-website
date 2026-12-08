@@ -24,7 +24,44 @@ window.BRIEFINGS = [
     "Das Briefing gibt es auch als Story auf Instagram."
    ]
   },
-  "abend": null,
+  "abend": {
+   "titel": "Tagesrückblick",
+   "audio": null,
+   "dauer": null,
+   "themen": [
+    "Sachsen-Anhalt: Ulrich Siegmund (AfD) wird im zweiten Wahlgang mit 44 Stimmen zum Ministerpräsidenten gewählt, Merz spricht von einer tiefen Zäsur",
+    "Verfassungsschutz: Laut Bild ist die Verhandlung über die Einstufung der AfD als gesichert rechtsextremistisch für den 10. März 2027 angesetzt",
+    "Industrie: Die Produktion im Produzierenden Gewerbe sinkt im Oktober laut Statistischem Bundesamt um 2,8 Prozent zum Vormonat"
+   ],
+   "text": [
+    "Guten Abend. Hier ist dein Tagesrückblick von DoytschlandTv, Dienstag, 8. Dezember.",
+    "Sachsen-Anhalt: Der Landtag in Magdeburg hat Ulrich Siegmund von der AfD zum Ministerpräsidenten gewählt. Im ersten Wahlgang erhielt er laut ZDFheute 41 Stimmen, nötig waren 42 der 83 Stimmen; auf Tamara Zieschang (CDU) entfielen 26, auf Eva von Angern (Linke) 10. Im zweiten Wahlgang kam Siegmund laut Jüdischer Allgemeiner auf 44 Ja-Stimmen. Die AfD hat 39 Sitze, die Wahl war geheim, woher die zusätzlichen Stimmen stammen, ist nach Angaben der Berichte nicht bekannt. Der stellvertretende CDU-Fraktionsvorsitzende Teßmann sagte laut ZDFheute, alle 15 CDU-Abgeordneten hätten für Zieschang gestimmt. Kanzler Friedrich Merz nannte die Wahl laut t-online (Reuters, AFP) eine tiefe Zäsur, sagte aber, die Demokratie sei nicht abgewählt und Grundrechte würden nicht außer Kraft gesetzt; von der neuen Landesregierung erwarte er, dass sie sich an die Regeln der demokratischen Ordnung hält. Verteidigungsminister Boris Pistorius (SPD) sagte laut Jüdischer Allgemeiner, die Wahl solle keine Folgen für die Koalition im Bund haben. Josef Schuster, Präsident des Zentralrats der Juden, sprach laut derselben Quelle vom Scheitern der demokratischen Mitte. AfD-Chefin Alice Weidel nannte den Tag historisch. In Magdeburg demonstrierten laut dpa über 1.000 Menschen, es kam zu kleineren Rangeleien mit der Polizei. Unsere Einordnung: Die AfD stellt damit erstmals einen Regierungschef; der Landesverband ist laut dpa vom Verfassungsschutz als gesichert rechtsextremistisch eingestuft, deshalb wird die Landesregierung daran zu messen sein, ob sie die Grundrechte aller Menschen achtet, auch die von Minderheiten wie Muslimen (ZDFheute, 8.12.2026; Jüdische Allgemeine, 8.12.2026; t-online, 8.12.2026).",
+    "Verfassungsschutz und AfD: Das Bundesamt für Verfassungsschutz hat beim Verwaltungsgericht Köln seine schriftliche Begründung für die Einstufung der AfD als gesichert rechtsextremistische Bestrebung eingereicht. Die mündliche Verhandlung im Hauptsacheverfahren ist laut einer Sprecherin des Bundesinnenministeriums, die sich gegenüber der Bild äußerte, für den 10. März 2027 angesetzt. Eine gerichtliche Entscheidung steht damit noch aus (HASEPOST nach dts, 8.12.2026).",
+    "Industrie: Die Produktion im Produzierenden Gewerbe ist im Oktober laut Statistischem Bundesamt um 2,8 Prozent gegenüber dem Vormonat gesunken, preis-, saison- und kalenderbereinigt. Die Autoindustrie produzierte 12,3 Prozent weniger als im September, die Energieerzeugung 5,3 Prozent weniger, der Maschinenbau legte um 2,5 Prozent zu. Es handelt sich um vorläufige Zahlen (Statistisches Bundesamt über Recht & Politik und IndexBox, 8.12.2026).",
+    "Morgen: Am Mittwoch steht Kanzler Merz um 13 Uhr im Bundestag zur Regierungsbefragung. Um 9.30 Uhr urteilt das EU-Gericht in Luxemburg zur Nutzung von Meta-Daten für verhaltensorientierte Werbung. Die EU-Staaten wollen sich laut Tagesvorschau auf das Autopaket zum Verbrenner-Aus einigen, eine Uhrzeit nennt sie nicht. Um 20 Uhr folgt der Zinsentscheid der US-Notenbank Fed (dpa-AFX Tagesvorschau, 8.12.2026).",
+    "Das war der Tagesrückblick. Zu jedem Thema gibt es ein Karussell auf Instagram und TikTok und die ausführliche Fassung auf unserer Website. Einen guten Abend wünscht dir DoytschlandTv."
+   ],
+   "quellen": [
+    {
+     "titel": "ZDFheute, 8.12.2026"
+    },
+    {
+     "titel": "Jüdische Allgemeine, 8.12.2026"
+    },
+    {
+     "titel": "t-online (Reuters, AFP), 8.12.2026"
+    },
+    {
+     "titel": "HASEPOST (dts), 8.12.2026"
+    },
+    {
+     "titel": "Statistisches Bundesamt über Recht & Politik, 8.12.2026"
+    },
+    {
+     "titel": "dpa-AFX Tagesvorschau, 8.12.2026"
+    }
+   ]
+  },
   "karussells": [],
   "storys": [
    {
