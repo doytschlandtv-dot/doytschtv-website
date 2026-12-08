@@ -299,6 +299,10 @@ if(MODE==="kx"){
  const red=(t,r)=>r&&t.includes(r)?t.replace(r,`<span style='color:#b2231c'>${r}</span>`):t;
  const els=[];const anims=[];
  const add=(el,a,b,off=0)=>els.push([el,a+off,b]);
+ const BG=(src,a,b,dark=.55)=>{const w=E(`<div class="abs" style="left:0;top:0;width:1080px;height:1920px;overflow:hidden;opacity:0"><img src="${src}" style="width:100%;height:100%;object-fit:cover;transform-origin:50% 40%"><div class="abs" style="left:0;top:0;right:0;bottom:0;background:linear-gradient(180deg,rgba(0,0,0,.45),rgba(0,0,0,${dark}) 50%,rgba(0,0,0,.85))"></div></div>`);const im=w.firstChild;anims.push(t=>{w.style.opacity=win(t,a,a+.5,b-.3,b);const k=seg(t,a,b);im.style.transform=`scale(${1.04+.09*k}) translate(${-k*1.6}%,${k*-1}%)`});return w};
+ const WK=(x)=>E(`<div class="abs kick" style="left:70px;top:210px;opacity:0;color:#fff">${x}</div>`);
+ const PW=(f,a,b)=>{const w=E(`<div class="abs" style="left:70px;width:940px;top:${f.top}px;height:${f.h}px;border-radius:36px;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.25);opacity:0"><img src="${f.src}" style="width:100%;height:100%;object-fit:cover;object-position:${f.pos||"50% 40%"}"><div class="abs" style="left:0;right:0;bottom:0;padding:14px 22px;background:linear-gradient(0deg,rgba(0,0,0,.65),rgba(0,0,0,0));font:500 24px/1.2 Inter;color:#fff">${f.credit}</div></div>`);const im=w.firstChild;add(w,a,b,f.at||.6);anims.push(t=>{const k=seg(t,a,b);im.style.transform=`scale(${1.03+.07*k})`});};
+
  C.scenes.forEach(S=>{
   const a=S.t0,b=S.t1,L=S.typ;
   if(L==="hook"){
@@ -328,6 +332,32 @@ if(MODE==="kx"){
     const br=document.createElement("div");br.style.cssText=`position:absolute;left:0;top:${130+i*220}px;height:100px;width:0;border-radius:22px;background:${x.col};color:#fff;font:700 64px/100px Inter;text-align:right;padding-right:28px;overflow:hidden;white-space:nowrap`;wrap.appendChild(br);
     anims.push(t=>{const k=eo(seg(t,a+1.2+i*2.0,a+2.4+i*2.0));br.style.width=Math.max(0,W*x.v/MX*k)+"px";br.textContent=k>.02?Math.round(x.v*k):""})});
    add(BB(S.text,S.ttop||1230,"font-size:50px"),a,b,5.2);
+  }else if(L==="fotozahl"){
+   BG(S.img,a,b,.5);add(WK(S.label),a,b);
+   const n=E(`<div class="abs num" style="left:70px;top:330px;opacity:0;font-size:380px;color:#fff;text-shadow:0 8px 40px rgba(0,0,0,.5)">0</div>`);add(n,a,b);
+   anims.push(t=>{n.textContent=t<a+3.0?Math.round(S.v1*eo(seg(t,a+.5,a+1.9))):S.v1+Math.round((S.v2-S.v1)*eo(seg(t,a+3.0,a+3.5)));n.style.color=t>a+3.0?"#ff5a4f":"#fff"});
+   add(BB(S.text1,1180,"font-size:52px;background:rgba(10,10,10,.62);color:#fff"),a,b,.9);add(BB(S.text2,1450,"font-size:56px;background:rgba(178,35,28,.92);color:#fff"),a,b,3.0);
+   add(E(`<div class="abs" style="left:70px;right:70px;top:1800px;font:500 24px/1.2 Inter;color:#fff;opacity:0">${S.credit}</div>`),a,b);
+  }else if(L==="fotovoll"){
+   BG(S.img,a,b,.6);add(WK(S.label),a,b);
+   add(E(`<div class="abs h1" style="left:70px;right:70px;top:1000px;opacity:0;font-size:${S.fs||112}px;color:#fff">${S.titel.replace(S.rot,`<span style='color:#ff5a4f'>${S.rot}</span>`)}</div>`),a,b);
+   add(E(`<div class="abs" style="left:70px;right:70px;top:1420px;font:600 54px/1.28 Inter;color:#fff;opacity:0">${S.text}</div>`),a,b,1.2);
+   add(E(`<div class="abs" style="left:70px;right:70px;top:1800px;font:500 24px/1.2 Inter;color:#fff;opacity:0">${S.credit}</div>`),a,b);
+  }else if(L==="parlament"){
+   add(KK(S.label),a,b);add(HH(red(S.titel,S.rot),300,S.fs||96),a,b);
+   const rows=[[250,14],[330,19],[410,23],[480,27]];const dots=[];
+   rows.forEach(([r,n])=>{for(let i=0;i<n;i++){const ang=Math.PI*(1-i/(n-1));dots.push({x:540+r*Math.cos(ang),y:1130-r*Math.sin(ang),ang})}});
+   dots.sort((p,q)=>q.ang-p.ang||p.x-q.x);
+   const wrap=E(`<div class="abs" style="left:0;top:0;width:1080px;height:1920px;opacity:0"></div>`);add(wrap,a,b,.3);
+   const D=dots.map((d,i)=>{const e=document.createElement("div");e.style.cssText=`position:absolute;left:${d.x-21}px;top:${d.y-21}px;width:42px;height:42px;border-radius:50%;background:#d9d6cb`;wrap.appendChild(e);return e});
+   const ring=document.createElement("div");ring.style.cssText=`position:absolute;left:${dots[41].x-33}px;top:${dots[41].y-33}px;width:66px;height:66px;border-radius:50%;border:6px solid #0a0a0a;box-sizing:border-box`;wrap.appendChild(ring);
+   const lab=document.createElement("div");lab.style.cssText=`position:absolute;left:${dots[41].x-190}px;top:${dots[41].y-130}px;width:380px;text-align:center;font:700 36px/1.1 Inter;color:#0a0a0a`;lab.textContent="Mehrheit: 42 von 83";wrap.appendChild(lab);
+   const big=document.createElement("div");big.style.cssText="position:absolute;left:0;width:1080px;top:960px;text-align:center;font:700 200px/1 'Bodoni Moda',serif;color:#0a0a0a";wrap.appendChild(big);
+   const sub=document.createElement("div");sub.style.cssText="position:absolute;left:0;width:1080px;top:1190px;text-align:center;font:700 44px/1.1 Inter;color:#5e5b53";wrap.appendChild(sub);
+   anims.push(t=>{const u=t-a;let n=Math.round(39*eo(seg(u,1.0,2.6)));if(u>4.2)n=39+Math.round(2*eo(seg(u,4.2,4.8)));if(u>7)n=41+Math.round(3*eo(seg(u,7,7.8)));
+    D.forEach((e,i)=>{e.style.background=i<39?(i<n?"#0a0a0a":"#d9d6cb"):(i<n?"#b2231c":"#d9d6cb");e.style.transform=(i>=39&&i<n&&i===n-1)?"scale(1.25)":"scale(1)"});
+    big.textContent=n;sub.textContent=u<4.2?"AfD-Sitze":u<7?"1. Wahlgang":"2. Wahlgang";ring.style.opacity=u>1?1:0;lab.style.opacity=u>1?1:0});
+   add(BB(S.text,1330,"font-size:50px"),a,b,8.6);
   }else if(L==="akte"){
    add(KK(S.label),a,b);
    const c=E(`<div class="pay" style="top:330px;opacity:0"><div class="chip k" style="position:static;display:inline-block;font-size:38px;padding:16px 28px;margin-bottom:34px">${S.chip}</div><div style="font:700 64px/1.12 'Bodoni Moda',serif">${red(S.titel,S.rot)}</div><div style="font:500 50px/1.3 Inter;margin-top:34px">${S.text}</div></div>`);add(c,a,b,.4);
@@ -349,6 +379,7 @@ if(MODE==="kx"){
   }else if(L==="cta"){
    add(KK("Deine Meinung"),a,b);add(HH(S.kopf,300,120),a,b);add(BB(S.text,760),a,b,1.2);
   }
+  if(S.foto)PW(S.foto,a,b);
   if(S.quelle)add(NOTE(S.quelle,S.qtop||1600),a,b,.7);
  });
  const end=END("Wissen,<br>worum es geht.",C.endsm||"Was denkst du? Schreib es in die Kommentare.");

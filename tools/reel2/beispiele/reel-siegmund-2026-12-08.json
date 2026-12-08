@@ -42,35 +42,14 @@
    ]
   },
   {
-   "typ": "balken",
+   "typ": "parlament",
    "t0": 17,
    "t1": 29,
    "label": "DIE ZAHLEN",
    "titel": "Zwei Stimmen über der Mehrheit",
    "rot": "Zwei Stimmen",
    "fs": 96,
-   "max": 50,
-   "linie": 42,
-   "linieText": "Mehrheit: 42 von 83",
-   "balken": [
-    {
-     "label": "AfD-Sitze im Landtag",
-     "v": 39,
-     "col": "#5e5b53"
-    },
-    {
-     "label": "1. Wahlgang",
-     "v": 41,
-     "col": "#8a1a14"
-    },
-    {
-     "label": "2. Wahlgang",
-     "v": 44,
-     "col": "#b2231c"
-    }
-   ],
-   "text": "Geheime Wahl: Woher die zusätzlichen Stimmen kamen, war zunächst unklar.",
-   "ttop": 1420
+   "text": "Geheime Wahl: Woher die zusätzlichen Stimmen kamen, war zunächst unklar."
   },
   {
    "typ": "akte",
