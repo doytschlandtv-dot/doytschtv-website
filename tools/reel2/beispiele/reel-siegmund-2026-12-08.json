@@ -1,0 +1,129 @@
+{
+ "te": 56,
+ "endsm": "Was bedeutet für dich ein historischer Tag?",
+ "scenes": [
+  {
+   "typ": "roller",
+   "t0": 0.2,
+   "t1": 8.5,
+   "label": "SACHSEN-ANHALT · 8. DEZEMBER",
+   "v1": 41,
+   "v2": 44,
+   "text1": "Stimmen für Ulrich Siegmund (AfD) im 1. Wahlgang",
+   "text2": "2. Wahlgang: 44 Stimmen. Er ist gewählt."
+  },
+  {
+   "typ": "chat",
+   "t0": 8.5,
+   "t1": 17,
+   "label": "DIE REAKTION",
+   "msgs": [
+    {
+     "w": "me",
+     "t": "Historischer Tag?",
+     "at": 0.4
+    },
+    {
+     "w": "us",
+     "t": "So nannte es AfD-Chefin Alice Weidel.",
+     "at": 1.8
+    },
+    {
+     "w": "me",
+     "t": "Warum historisch?",
+     "at": 3.4
+    },
+    {
+     "w": "us",
+     "t": "Erstmals seit 1945 führt eine Partei eine Landesregierung, die der Landesverfassungsschutz als gesichert rechtsextremistisch einstuft.",
+     "at": 4.8,
+     "fs": 42
+    }
+   ]
+  },
+  {
+   "typ": "balken",
+   "t0": 17,
+   "t1": 29,
+   "label": "DIE ZAHLEN",
+   "titel": "Zwei Stimmen über der Mehrheit",
+   "rot": "Zwei Stimmen",
+   "fs": 96,
+   "max": 50,
+   "linie": 42,
+   "linieText": "Mehrheit: 42 von 83",
+   "balken": [
+    {
+     "label": "AfD-Sitze im Landtag",
+     "v": 39,
+     "col": "#5e5b53"
+    },
+    {
+     "label": "1. Wahlgang",
+     "v": 41,
+     "col": "#8a1a14"
+    },
+    {
+     "label": "2. Wahlgang",
+     "v": 44,
+     "col": "#b2231c"
+    }
+   ],
+   "text": "Geheime Wahl: Woher die zusätzlichen Stimmen kamen, war zunächst unklar.",
+   "ttop": 1420
+  },
+  {
+   "typ": "akte",
+   "t0": 29,
+   "t1": 38,
+   "label": "DIE EINSTUFUNG",
+   "chip": "LAUT LANDESVERFASSUNGSSCHUTZ",
+   "titel": "Gesichert rechtsextremistisch",
+   "rot": "rechtsextremistisch",
+   "text": "So stuft der Verfassungsschutz Sachsen-Anhalt die AfD im Land ein. Eine gerichtliche Klärung steht noch aus.",
+   "text2": "Erstmals seit 1945 führt so eine Partei eine Landesregierung."
+  },
+  {
+   "typ": "kacheln",
+   "t0": 38,
+   "t1": 46.5,
+   "label": "DAS PASSIERT JETZT",
+   "titel": "Reaktionen",
+   "rot": "",
+   "fs": 96,
+   "kacheln": [
+    {
+     "kopf": "1.000",
+     "count": 1000,
+     "text": "Menschen demonstrierten in Magdeburg"
+    },
+    {
+     "kopf": "Merkel",
+     "text": "Altkanzlerin: ein „Einschnitt“"
+    },
+    {
+     "kopf": "SPD",
+     "text": "Innenminister fordern Prüfung eines AfD-Verbots"
+    }
+   ]
+  },
+  {
+   "typ": "einordnung",
+   "t0": 46.5,
+   "t1": 51,
+   "label": "ZWEI SICHTWEISEN",
+   "titel": "Tabubruch – oder Mehrheit?",
+   "rot": "Tabubruch",
+   "fs": 96,
+   "text": "Kritiker sehen einen Tabubruch. Die AfD verweist auf die Mehrheit im Landtag.",
+   "top": 800
+  },
+  {
+   "typ": "cta",
+   "t0": 51,
+   "t1": 56,
+   "kopf": "Historischer Tag?",
+   "text": "Was bedeutet das für dich? Schreib es in die Kommentare."
+  }
+ ]
+}
