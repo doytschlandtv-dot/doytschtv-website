@@ -1,44 +1,47 @@
 {
- "te": 56,
+ "te": 55.83,
  "endsm": "Was bedeutet für dich ein historischer Tag?",
  "scenes": [
   {
    "typ": "fotozahl",
    "t0": 0.2,
-   "t1": 8.5,
+   "t1": 9.34,
    "label": "SACHSEN-ANHALT · 8. DEZEMBER",
    "img": "/tmp/ph/t1.jpg",
    "v1": 41,
    "v2": 44,
    "text1": "Stimmen für Ulrich Siegmund (AfD) im 1. Wahlgang",
    "text2": "2. Wahlgang: 44 Stimmen. Er ist gewählt.",
-   "credit": ""
+   "credit": "",
+   "sw": 7.5,
+   "c0": 2.6,
+   "c1": 5.2
   },
   {
    "typ": "chat",
-   "t0": 8.5,
-   "t1": 17,
+   "t0": 9.34,
+   "t1": 17.53,
    "label": "DIE REAKTION",
    "msgs": [
     {
      "w": "me",
      "t": "Historischer Tag?",
-     "at": 0.4
+     "at": 0.3
     },
     {
      "w": "us",
      "t": "So nannte es AfD-Chefin Alice Weidel.",
-     "at": 1.8
+     "at": 1.6
     },
     {
      "w": "me",
      "t": "Warum historisch?",
-     "at": 3.4
+     "at": 3.0
     },
     {
      "w": "us",
      "t": "Erstmals seit 1945 führt eine Partei eine Landesregierung, die der Landesverfassungsschutz als gesichert rechtsextremistisch einstuft.",
-     "at": 4.8,
+     "at": 3.7,
      "fs": 42
     }
    ],
@@ -52,29 +55,39 @@
   },
   {
    "typ": "parlament",
-   "t0": 17,
-   "t1": 29,
+   "t0": 17.53,
+   "t1": 28.86,
    "label": "DIE ZAHLEN",
    "titel": "Zwei Stimmen über der Mehrheit",
    "rot": "Zwei Stimmen",
    "fs": 96,
-   "text": "Geheime Wahl: Woher die zusätzlichen Stimmen kamen, war zunächst unklar."
+   "text": "Geheime Wahl: Woher die zusätzlichen Stimmen kamen, war zunächst unklar.",
+   "k": [
+    0.4,
+    2.4,
+    99,
+    99,
+    5.2,
+    6.6
+   ],
+   "tx": 7.8
   },
   {
    "typ": "akte",
-   "t0": 29,
-   "t1": 38,
+   "t0": 28.86,
+   "t1": 36.48,
    "label": "DIE EINSTUFUNG",
    "chip": "LAUT LANDESVERFASSUNGSSCHUTZ",
    "titel": "Gesichert rechtsextremistisch",
    "rot": "rechtsextremistisch",
    "text": "So stuft der Verfassungsschutz Sachsen-Anhalt die AfD im Land ein. Eine gerichtliche Klärung steht noch aus.",
-   "text2": "Erstmals seit 1945 führt so eine Partei eine Landesregierung."
+   "text2": "Erstmals seit 1945 führt so eine Partei eine Landesregierung.",
+   "t2": 4.4
   },
   {
    "typ": "kacheln",
-   "t0": 38,
-   "t1": 46.5,
+   "t0": 36.48,
+   "t1": 46.05,
    "label": "DAS PASSIERT JETZT",
    "titel": "Reaktionen",
    "rot": "",
@@ -93,12 +106,17 @@
      "kopf": "SPD",
      "text": "Innenminister fordern Prüfung eines AfD-Verbots"
     }
+   ],
+   "kt": [
+    0.4,
+    3.3,
+    6.1
    ]
   },
   {
    "typ": "fotovoll",
-   "t0": 46.5,
-   "t1": 51,
+   "t0": 46.05,
+   "t1": 51.35,
    "label": "ZWEI SICHTWEISEN",
    "img": "/tmp/ph/t3.jpg",
    "titel": "Tabubruch – oder Mehrheit?",
@@ -108,8 +126,8 @@
   },
   {
    "typ": "cta",
-   "t0": 51,
-   "t1": 56,
+   "t0": 51.35,
+   "t1": 55.83,
    "kopf": "Historischer Tag?",
    "text": "Was bedeutet das für dich? Schreib es in die Kommentare."
   }

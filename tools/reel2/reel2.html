@@ -335,8 +335,8 @@ if(MODE==="kx"){
   }else if(L==="fotozahl"){
    BG(S.img,a,b,.5);add(WK(S.label),a,b);
    const n=E(`<div class="abs num" style="left:70px;top:330px;opacity:0;font-size:380px;color:#fff;text-shadow:0 8px 40px rgba(0,0,0,.5)">0</div>`);add(n,a,b);
-   anims.push(t=>{n.textContent=t<a+3.0?Math.round(S.v1*eo(seg(t,a+.5,a+1.9))):S.v1+Math.round((S.v2-S.v1)*eo(seg(t,a+3.0,a+3.5)))});
-   add(BB(S.text1,1180,"font-size:52px;background:rgba(10,10,10,.62);color:#fff"),a,b,.9);add(BB(S.text2,1450,"font-size:56px;background:rgba(178,35,28,.92);color:#fff"),a,b,3.0);
+   const sw=S.sw||3.0,c0=S.c0||.5,c1=S.c1||1.9;anims.push(t=>{n.textContent=t<a+sw?Math.round(S.v1*eo(seg(t,a+c0,a+c1))):S.v1+Math.round((S.v2-S.v1)*eo(seg(t,a+sw,a+sw+.5)))});
+   add(BB(S.text1,1180,"font-size:52px;background:rgba(10,10,10,.62);color:#fff"),a,b,.9);add(BB(S.text2,1450,"font-size:56px;background:rgba(178,35,28,.92);color:#fff"),a,b,S.sw||3.0);
    add(E(`<div class="abs" style="left:70px;right:70px;top:1800px;font:500 24px/1.2 Inter;color:#fff;opacity:0">${S.credit}</div>`),a,b);
   }else if(L==="fotovoll"){
    BG(S.img,a,b,.6);add(WK(S.label),a,b);
@@ -354,17 +354,18 @@ if(MODE==="kx"){
    const lab=document.createElement("div");lab.style.cssText=`position:absolute;left:${dots[41].x-190}px;top:${dots[41].y-130}px;width:380px;text-align:center;font:700 36px/1.1 Inter;color:#0a0a0a`;lab.textContent="Mehrheit: 42 von 83";wrap.appendChild(lab);
    const big=document.createElement("div");big.style.cssText="position:absolute;left:0;width:1080px;top:960px;text-align:center;font:700 200px/1 'Bodoni Moda',serif;color:#0a0a0a";wrap.appendChild(big);
    const sub=document.createElement("div");sub.style.cssText="position:absolute;left:0;width:1080px;top:1190px;text-align:center;font:700 44px/1.1 Inter;color:#5e5b53";wrap.appendChild(sub);
-   anims.push(t=>{const u=t-a;let n=Math.round(39*eo(seg(u,1.0,2.6)));if(u>4.2)n=39+Math.round(2*eo(seg(u,4.2,4.8)));if(u>7)n=41+Math.round(3*eo(seg(u,7,7.8)));
+   const K=S.k||[1.0,2.6,4.2,4.8,7,7.8];
+   anims.push(t=>{const u=t-a;let n=Math.round(39*eo(seg(u,K[0],K[1])));if(u>K[2])n=39+Math.round(2*eo(seg(u,K[2],K[3])));if(u>K[4])n=41+Math.round(3*eo(seg(u,K[4],K[5])));
     D.forEach((e,i)=>{e.style.background=i<39?(i<n?"#0a0a0a":"#d9d6cb"):(i<n?"#b2231c":"#d9d6cb");e.style.transform=(i>=39&&i<n&&i===n-1)?"scale(1.25)":"scale(1)"});
-    big.textContent=n;sub.textContent=u<4.2?"AfD-Sitze":u<7?"1. Wahlgang":"2. Wahlgang";ring.style.opacity=u>1?1:0;lab.style.opacity=u>1?1:0});
-   add(BB(S.text,1330,"font-size:50px"),a,b,8.6);
+    big.textContent=n;sub.textContent=u>=K[4]?"2. Wahlgang":(u<K[2]?"AfD-Sitze":"1. Wahlgang");ring.style.opacity=u>K[1]?1:0;lab.style.opacity=u>K[1]?1:0});
+   add(BB(S.text,1330,"font-size:50px"),a,b,S.tx||8.6);
   }else if(L==="akte"){
    add(KK(S.label),a,b);
    const c=E(`<div class="pay" style="top:330px;opacity:0"><div class="chip k" style="position:static;display:inline-block;font-size:38px;padding:16px 28px;margin-bottom:34px">${S.chip}</div><div style="font:700 64px/1.12 'Bodoni Moda',serif">${red(S.titel,S.rot)}</div><div style="font:500 50px/1.3 Inter;margin-top:34px">${S.text}</div></div>`);add(c,a,b,.4);
-   add(BB(S.text2,1160,"font-size:52px"),a,b,3.2);
+   add(BB(S.text2,1160,"font-size:52px"),a,b,S.t2||3.2);
   }else if(L==="kacheln"){
    add(KK(S.label),a,b);add(HH(red(S.titel,S.rot),300,S.fs||96),a,b);
-   S.kacheln.forEach((p,i)=>{const t0=.8+i*1.5;const e=E(`<div class="big2" style="top:${600+i*330}px;height:290px;opacity:0;display:flex;align-items:center;gap:36px;padding:0 48px"><div class="serif" style="font-size:90px;line-height:1;color:#b2231c;min-width:330px">${p.kopf}</div><div style="font:600 46px/1.2 Inter">${p.text}</div></div>`);add(e,a,b,t0);
+   S.kacheln.forEach((p,i)=>{const t0=S.kt?S.kt[i]:.8+i*1.5;const e=E(`<div class="big2" style="top:${600+i*330}px;height:290px;opacity:0;display:flex;align-items:center;gap:36px;padding:0 48px"><div class="serif" style="font-size:90px;line-height:1;color:#b2231c;min-width:330px">${p.kopf}</div><div style="font:600 46px/1.2 Inter">${p.text}</div></div>`);add(e,a,b,t0);
     if(p.count)anims.push(t=>{e.firstChild.textContent=Math.round(p.count*eo(seg(t,a+t0+.2,a+t0+1.3))).toLocaleString("de-DE")})});
   }else if(L==="portraits"){
    add(KK(S.label),a,b);add(HH(red(S.titel,S.rot),300,S.fs||88),a,b);
