@@ -1,5 +1,62 @@
 window.BRIEFINGS = [
  {
+  "datum": "2026-12-08",
+  "morgen": {
+   "titel": "Morning Briefing",
+   "audio": null,
+   "dauer": null,
+   "themen": [
+    "Rentenreform: Laut ZDF verschiebt die Koalition den Kabinettsbeschluss auf 2027, die Kapitalrente soll am 1. Januar 2028 starten",
+    "US-Haushalt: Laut dpa-AFX droht Trump bei einem Shutdown mit dem Abzug von Truppen, Europa wird ausdrücklich genannt",
+    "Audi: Laut Stuttgarter Zeitung sollen bis Anfang des nächsten Jahrzehnts 12.500 weitere Stellen wegfallen",
+    "Sachsen-Anhalt: Am Dienstag wählt der Landtag den Ministerpräsidenten, die AfD hat 39 von 83 Sitzen",
+    "Diese Woche: Mittwoch Regierungsbefragung mit Merz, Donnerstag Bundesfinanzhof zur Grundsteuer, Freitag Deutsch-Französischer Wirtschaftstag"
+   ],
+   "text": [
+    "Guten Morgen. Hier ist dein Morning Briefing von DoytschlandTv für Dienstag, den 8. Dezember.",
+    "Rentenreform: Die schwarz-rote Koalition verschiebt den Kabinettsbeschluss zur Rentenreform ins Jahr 2027, später als von Kanzler Friedrich Merz gewünscht. Er hatte laut ZDF auf einen Beschluss noch vor Weihnachten gedrängt. Nach einem Treffen von Kanzleramtsministerin Nina Warken, Arbeitsminister Alexander Schweitzer und Innenminister Alexander Dobrindt im Kanzleramt wurde der Zeitplan gekippt. Streitpunkt ist die abschlagsfreie Rente nach 45 Versicherungsjahren; laut ZDF-Politbarometer lehnen 69 Prozent der Befragten ihre Abschaffung ab. Aus Regierungskreisen heißt es laut ZDF, der Start der Kapitalrente zum 1. Januar 2028 werde sichergestellt. Dafür sollen ab 2028 zunächst 0,5 Prozent, später zwei Prozent des Bruttoeinkommens zusätzlich eingezahlt und am Kapitalmarkt angelegt werden. Einen Termin für den Kabinettsbeschluss nennt der Artikel nicht (ZDFheute, 8.12.2026).",
+    "US-Haushalt: Präsident Donald Trump droht laut dpa-AFX auf Truth Social, bei einem Shutdown Truppen aus Asien, Europa, Afrika und anderen Teilen der Welt abzuziehen. Ausdrücklich genannt werden Europa einschließlich Ukraine und Nato. Außerdem würden weitere Hilfen für die Ukraine und andere Länder gestrichen. Konkreter wurde Trump dort nicht. Die Übergangsfinanzierung des Haushalts läuft in der Nacht zum Samstag aus; einigen sich Repräsentantenhaus und Senat nicht auf eine Anschlussfinanzierung, droht der Stillstand von Regierungsgeschäften (dpa-AFX über onvista, 7.12.2026).",
+    "Audi: Der Autohersteller will laut Stuttgarter Zeitung bis Anfang des nächsten Jahrzehnts weitere 12.500 Stellen abbauen, zusätzlich zu den 7.500 Stellen, die bis 2029 wegfallen sollen. Zu den Forderungen des Vorstands gehören laut Bericht der Wegfall der Ergebnisbeteiligung und eine Absenkung der Leistungsentgelte um zehn Prozent; der Bericht spricht von Maximalforderungen. Betriebsbedingte Kündigungen sind durch die Beschäftigungssicherung bis Ende 2033 ausgeschlossen. Das Werk Neckarsulm mit rund 15.000 Beschäftigten soll über 2034 hinaus erhalten bleiben. Gesamtbetriebsratschef Jörg Schlagbauer lehnt die Pläne ab: Wer Verzicht verlange, müsse zuerst Sicherheit liefern (Stuttgarter Zeitung, 7.12.2026).",
+    "Sachsen-Anhalt: Im Landtag in Magdeburg steht heute die Wahl des Ministerpräsidenten an. Die AfD hat 39 der 83 Sitze, CDU, Grüne, Linke und SPD zusammen ebenfalls 39, das BSW fünf. Im ersten und zweiten Wahlgang sind 42 Stimmen nötig, im dritten genügt die einfache Mehrheit der abgegebenen Stimmen. Kandidaten sind laut ZDFheute unter anderem Ulrich Siegmund (AfD), Tamara Zieschang (CDU) und Eva von Angern (Linke); Grüne und SPD wollen für Zieschang stimmen. Das BSW will sich enthalten. Nach einer vorläufigen Eilentscheidung des Landesverfassungsgerichts muss es im dritten Wahlgang eine Nein-Stimme geben (ZDFheute, 7.12.2026).",
+    "Zahl des Tages: 12.500. So viele weitere Stellen will Audi laut Stuttgarter Zeitung bis Anfang des nächsten Jahrzehnts abbauen.",
+    "Heute: Um 7 Uhr legt Thyssenkrupp Jahreszahlen vor, um 8 Uhr veröffentlicht das Statistische Bundesamt die Industrieproduktion für Oktober. Um 10.30 Uhr hält der Verband der Chemischen Industrie seine Jahrespressekonferenz, Creditreform stellt zur selben Zeit das Insolvenzgeschehen vor. Um 14.30 Uhr beginnt der Deutsche Baugewerbetag in Berlin (dpa-AFX Tagesvorschau).",
+    "Diese Woche: Am Mittwoch steht Bundeskanzler Friedrich Merz um 13 Uhr im Bundestag zur Regierungsbefragung, um 9.30 Uhr urteilt das EU-Gericht zur Datennutzung von Meta für verhaltensorientierte Werbung. Am Donnerstag verkündet der Bundesfinanzhof um 10 Uhr Entscheidungen zu den Grundsteuer-Landesgesetzen Hamburgs und Hessens, um 8 Uhr folgen die Verbraucherpreise für November. Am Freitag findet um 9 Uhr der Deutsch-Französische Wirtschaftstag mit Wirtschaftsministerin Katherina Reiche statt (dpa-AFX Wochenvorschau).",
+    "Das Briefing gibt es auch als Story auf Instagram."
+   ]
+  },
+  "abend": null,
+  "karussells": [],
+  "storys": [
+   {
+    "zusatz": true,
+    "art": "nachricht",
+    "typ": "betrifft",
+    "band": "Briefing",
+    "label": "Gestern und zuletzt",
+    "titel": "Was am Montag wichtig war",
+    "punkte": [
+     {
+      "kopf": "Rentenreform",
+      "text": "Laut ZDF verschiebt die Koalition den Kabinettsbeschluss auf 2027; die Kapitalrente soll 2028 starten."
+     },
+     {
+      "kopf": "US-Haushalt",
+      "text": "Trump droht laut dpa-AFX bei einem Shutdown mit Truppenabzug aus Europa; die Frist endet in der Nacht zum Samstag."
+     },
+     {
+      "kopf": "Audi",
+      "text": "Laut Stuttgarter Zeitung will Audi 12.500 weitere Stellen abbauen; Neckarsulm soll über 2034 hinaus bleiben."
+     },
+     {
+      "kopf": "Wahl in Magdeburg",
+      "text": "Heute wird der Ministerpräsident gewählt; die AfD hat 39 von 83 Sitzen, im ersten Wahlgang sind 42 nötig."
+     }
+    ],
+    "quelle": "ZDFheute, dpa-AFX, Stuttgarter Zeitung, 7./8.12.2026"
+   }
+  ]
+ },
+ {
   "datum": "2026-12-07",
   "morgen": {
    "titel": "Morning Briefing",
