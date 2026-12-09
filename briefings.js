@@ -24,7 +24,52 @@ window.BRIEFINGS = [
     "Das Briefing gibt es auch als Story auf Instagram."
    ]
   },
-  "abend": null,
+  "abend": {
+   "titel": "Tagesrückblick",
+   "audio": null,
+   "dauer": null,
+   "themen": [
+    "Sachsen-Anhalt: Merz weist im Bundestag Vermutung zurück, CDU-Abgeordnete hätten für Siegmund gestimmt",
+    "Organspende: Bundestag beschließt laut Ärzteblatt die Widerspruchslösung mit 355 zu 211 Stimmen",
+    "Riad: Nach dem Huthi-Angriff auf den Kingdom Tower nennt der Zivilschutz 13 Verletzte",
+    "Wirtschaft: Exporte sinken im Oktober um 2,1 Prozent, die Fed erhöht den Leitzins"
+   ],
+   "text": [
+    "Guten Abend. Hier ist dein Tagesrückblick von DoytschlandTv, Mittwoch, 9. Dezember.",
+    "Sachsen-Anhalt: Einen Tag nach der Wahl von Ulrich Siegmund (AfD) zum Ministerpräsidenten hat sich Kanzler Friedrich Merz im Bundestag den Fragen der Abgeordneten gestellt. Siegmund war am Dienstag im zweiten Wahlgang mit 44 Stimmen gewählt worden; die AfD-Fraktion hat 39 Sitze, mindestens fünf Stimmen kamen also aus anderen Fraktionen. Merz wies die Vermutung zurück, CDU-Abgeordnete hätten für Siegmund gestimmt, und sagte laut news.de, dafür gebe es keinerlei Beleg. Die Grünen beantragten eine Aktuelle Stunde zum Schutz der Demokratie. Bundestagspräsidentin Julia Klöckner verhängte laut news.de nach mehreren Ordnungsrufen ein Ordnungsgeld von 2.000 Euro gegen den Linken-Politiker Luigi Pantisano. Zum Kabinett: Laut taz gehören ihm sieben Minister an, alle Männer; Mike Mohring, früher CDU-Landeschef in Thüringen, wird Staatssekretär im Finanzministerium, die CDU-Spitze strebt laut taz seinen Parteiausschluss an. Unsere Einordnung: Ob die Stimmen aus der CDU kamen, ist nicht belegt; belegt ist, dass die AfD eine Regierung führt, ohne über eine eigene Mehrheit zu verfügen (news.de, Yahoo Nachrichten, taz, 9.12.2026).",
+    "Organspende: Der Bundestag hat am Mittwoch in namentlicher Abstimmung die Widerspruchslösung beschlossen. Laut Ärzteblatt stimmten 355 Abgeordnete dafür, 211 dagegen, 14 enthielten sich. Wer nicht widerspricht, kann künftig Organspender werden; ein Widerspruch soll verlässlich auffindbar sein, das Spenderegister gibt es seit März 2024. Ärzte müssen vor einer Entnahme die nächsten Angehörigen fragen, ob ihnen eine Erklärung bekannt ist; ein eigenes Entscheidungsrecht der Angehörigen entfällt laut Ärzteblatt in der Regel. Dem Gesetz soll eine breite Informationskampagne vorausgehen. Im Morning Briefing war die Abstimmung noch angekündigt (Ärzteblatt, 9.12.2026).",
+    "Riad: Zum Huthi-Angriff auf den Kingdom Tower liegen neue Angaben vor. Der saudische Zivilschutz meldet 13 Verletzte, laut Euronews sieben saudische Staatsangehörige und sechs Ausländer, dazu Sachschaden. Die von Saudi-Arabien geführte Koalition erklärte laut Euronews, die Luftabwehr habe zwei Marschflugkörper zerstört; im Morning Briefing war von ballistischen Raketen die Rede, die Angaben zur Art der Geschosse sind also nicht einheitlich und stammen von einer Konfliktpartei. Es ist laut Euronews der dritte Treffer auf ein großes Gebäude in Riad innerhalb weniger Tage. Unsere Einordnung: Angriffe auf zivile Objekte sind nach dem humanitären Völkerrecht unzulässig; ob das Gebäude militärisch genutzt wurde, geht aus den gelesenen Quellen nicht hervor (Euronews, 9.12.2026).",
+    "Wirtschaft: Die deutschen Exporte sind im Oktober laut dpa-AFX um 2,1 Prozent auf rund 138 Milliarden Euro gesunken, vor allem in den Handel mit Europa und China. Die Zahl neuer Ausbildungsverträge fiel laut dpa-AFX um 3,5 Prozent auf 459.459. In den USA hob die Notenbank Fed den Leitzins laut aktiencheck.de um 0,25 Punkte auf 4,00 bis 4,25 Prozent an; die Entscheidung fiel demnach einstimmig, Fed-Chef Kevin Warsh bestritt, E-Mails des Weißen Hauses zugunsten niedrigerer Zinsen erhalten zu haben (dpa-AFX, aktiencheck.de, 9.12.2026).",
+    "Morgen: Der Bundesfinanzhof verkündet um 10 Uhr Entscheidungen zu Grundsteuer-Landesgesetzen, der Europäische Gerichtshof urteilt um 9.30 Uhr zur Auskunftspflicht im Kartellverfahren gegen Facebook. In Moskau hält Kremlchef Wladimir Putin um 10 Uhr seine Jahrespressekonferenz. Dazu kommen die endgültigen deutschen Verbraucherpreise für November um 8 Uhr, der Zinsentscheid der Schweizer Nationalbank um 9.30 Uhr und die US-Verbraucherpreise um 14.30 Uhr; die EU-Energieminister und die Euro-Gruppe treffen sich in Brüssel (dpa-AFX-Tagesvorschau, 9.12.2026).",
+    "Das war der Tagesrückblick. Zu jedem Thema gibt es ein Karussell auf Instagram und TikTok und die ausführliche Fassung auf unserer Website. Einen guten Abend wünscht dir DoytschlandTv."
+   ],
+   "quellen": [
+    {
+     "titel": "news.de, 9.12.2026"
+    },
+    {
+     "titel": "Yahoo Nachrichten, 9.12.2026"
+    },
+    {
+     "titel": "taz, 8.12.2026"
+    },
+    {
+     "titel": "Ärzteblatt, 9.12.2026"
+    },
+    {
+     "titel": "Euronews, 9.12.2026"
+    },
+    {
+     "titel": "dpa-AFX Überblick Konjunktur, 9.12.2026"
+    },
+    {
+     "titel": "aktiencheck.de, 9.12.2026"
+    },
+    {
+     "titel": "dpa-AFX Tagesvorschau, 9.12.2026"
+    }
+   ]
+  },
   "karussells": [
    {
     "zusatz": true,
