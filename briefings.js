@@ -1,5 +1,62 @@
 window.BRIEFINGS = [
  {
+  "datum": "2026-12-09",
+  "morgen": {
+   "titel": "Morning Briefing",
+   "audio": null,
+   "dauer": null,
+   "themen": [
+    "Sachsen-Anhalt: Laut tagesschau.de streicht die Landesregierung unter Ulrich Siegmund (AfD) ein Ministerium, bundesweit gab es Mahnwachen",
+    "Huthi: Laut AFP trifft ein Geschoss den Kingdom Tower in Riad, der saudische Zivilschutz meldet 13 Verletzte",
+    "Kriegsdienstverweigerung: Laut Bundesamt gingen bis Ende November 18.189 Anträge ein, 2025 waren es 3.879",
+    "Insolvenzen: Laut Creditreform stellten 2026 rund 26.200 Unternehmen einen Insolvenzantrag, neun Prozent mehr als 2025",
+    "Heute: DIW-Konjunkturprognose, Regierungsbefragung mit Merz, Fed-Zinsentscheid; Donnerstag Bundesfinanzhof zur Grundsteuer"
+   ],
+   "text": [
+    "Guten Morgen. Hier ist dein Morning Briefing von DoytschlandTv für Mittwoch, den 9. Dezember.",
+    "Sachsen-Anhalt: Noch am Abend der Vereidigung ist die neue Landesregierung zu ihrer ersten Kabinettssitzung zusammengekommen. Ministerpräsident Ulrich Siegmund (AfD) sagte anschließend in einem Video auf X, das Kabinett habe beschlossen, ein Ministerium einzusparen und die Ressorts neu zuzuschneiden. Die AfD hat keine eigene Mehrheit im Landtag, keine andere Partei will mit ihr koalieren. Bundesweit gab es laut Campact in knapp 250 Orten Kundgebungen und Mahnwachen unter dem Titel „Licht an – Hass aus“; die Organisation geht nach eigenen Angaben von mindestens 50.000 Teilnehmenden aus. Der Landesverband der AfD wird vom dortigen Verfassungsschutz seit 2023 als gesichert rechtsextremistisch eingestuft; er klagt dagegen, das Verfahren ist ausgesetzt (tagesschau.de, 9.12.2026).",
+    "Huthi-Angriff auf Riad: Ein Geschoss hat am frühen Mittwoch laut einem AFP-Reporter den Kingdom Tower in der saudischen Hauptstadt getroffen. Der saudische Zivilschutz teilte mit, 13 Menschen seien verletzt worden und es sei Sachschaden entstanden; die Art des Geschosses werde untersucht. Die von Saudi-Arabien geführte Militärkoalition erklärte, sie habe zwei ballistische Raketen Richtung Riad abgefangen. Es ist laut tagesschau.de der dritte Angriff der Huthi-Miliz auf ein saudisches Wahrzeichen in dieser Woche; am Sonntag war der Al-Faisalijah-Turm getroffen worden (tagesschau.de, 9.12.2026).",
+    "Kriegsdienstverweigerung: Von Anfang Januar bis Ende November gingen beim Bundesamt für Familie und zivilgesellschaftliche Aufgaben 18.189 Anträge auf Kriegsdienstverweigerung ein. Das teilte das Amt laut tagesschau.de der Nachrichtenagentur epd mit. Im gesamten Jahr 2025 waren es 3.879 Anträge, die Zahl ist damit fast fünfmal so hoch. Ende Juni waren es 5.862, Ende Oktober 16.869. Seit dem 1. Januar werden junge Menschen kurz nach dem 18. Geburtstag zu ihrem Interesse am Dienst in der Truppe angeschrieben; Männer müssen den Fragebogen ausfüllen. Verteidigungsminister Boris Pistorius rechnet laut Bericht derzeit nicht mit einer Rückkehr zur Wehrpflicht (tagesschau.de/NDR Info, 9.12.2026).",
+    "Insolvenzen: Laut der Wirtschaftsauskunftei Creditreform stellten 2026 in Deutschland 26.200 Unternehmen einen Insolvenzantrag. Das sind neun Prozent mehr als 2025 mit 24.010 und der höchste Wert seit 14 Jahren. Am stärksten stieg die Zahl im Dienstleistungsgewerbe mit 10,3 Prozent, im Handel mit 7,9 und im Baugewerbe mit 7,8 Prozent. Creditreform-Forscher Patrik-Ludwig Hantzsch nennt als Ursachen geopolitische Einflüsse und „hausgemachte Probleme“ wie Energiepreise, Regulierung und Personalkosten (tagesschau.de, 8.12.2026).",
+    "Zahl des Tages: 18.189. So viele Anträge auf Kriegsdienstverweigerung gingen von Januar bis Ende November 2026 ein, gegenüber 3.879 im ganzen Jahr 2025 (Bundesamt über epd, laut tagesschau.de).",
+    "Heute: Um 9 Uhr stellt das DIW seine Konjunkturprognose vor, um 13 Uhr steht Kanzler Friedrich Merz im Bundestag der Regierungsbefragung Rede und Antwort. Laut Spiegel stimmt der Bundestag erneut über die Widerspruchslösung bei der Organspende ab. Um 20 Uhr folgt der Zinsentscheid der US-Notenbank Fed, die Tui legt Jahreszahlen vor (dpa-AFX-Tagesvorschau, Spiegel, 9.12.2026).",
+    "Diese Woche: Am Donnerstag verkündet der Bundesfinanzhof Entscheidungen zu den Grundsteuer-Landesgesetzen von Hamburg und Hessen; laut tagesschau.de könnte es in Israel am Donnerstag zur Vertrauensabstimmung über die geplante Minderheitsregierung von Gadi Eisenkot kommen. Am Freitag findet in Berlin der 12. Deutsch-Französische Wirtschaftstag statt (dpa-AFX-Wochenvorschau, tagesschau.de).",
+    "Das Briefing gibt es auch als Story auf Instagram."
+   ]
+  },
+  "abend": null,
+  "karussells": [],
+  "storys": [
+   {
+    "zusatz": true,
+    "art": "nachricht",
+    "typ": "betrifft",
+    "band": "Briefing",
+    "label": "Gestern und zuletzt",
+    "titel": "Was am Dienstag wichtig war",
+    "punkte": [
+     {
+      "kopf": "Sachsen-Anhalt",
+      "text": "Siegmunds Kabinett streicht ein Ministerium; laut Campact Mahnwachen in knapp 250 Orten."
+     },
+     {
+      "kopf": "Huthi-Angriff Riad",
+      "text": "Laut AFP trifft ein Geschoss den Kingdom Tower; der saudische Zivilschutz meldet 13 Verletzte."
+     },
+     {
+      "kopf": "Kriegsdienstverweigerer",
+      "text": "18.189 Anträge bis Ende November laut Bundesamt; im ganzen Jahr 2025 waren es 3.879."
+     },
+     {
+      "kopf": "Firmenpleiten",
+      "text": "Laut Creditreform 26.200 Insolvenzanträge 2026, neun Prozent mehr; höchster Wert seit 14 Jahren."
+     }
+    ],
+    "quelle": "tagesschau.de, AFP, Creditreform, 8./9.12.2026"
+   }
+  ]
+ },
+ {
   "datum": "2026-12-08",
   "morgen": {
    "titel": "Morning Briefing",
