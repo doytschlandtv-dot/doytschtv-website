@@ -25,7 +25,166 @@ window.BRIEFINGS = [
    ]
   },
   "abend": null,
-  "karussells": [],
+  "karussells": [
+   {
+    "zusatz": true,
+    "thema": "Kriegsdienstverweigerung: Fast fünfmal so viele Anträge wie 2025",
+    "caption": "Von Anfang Januar bis Ende November 2026 gingen beim Bundesamt für Familie und zivilgesellschaftliche Aufgaben 18.189 Anträge auf Kriegsdienstverweigerung ein, im ganzen Jahr 2025 waren es 3.879. Das teilte das Amt laut tagesschau.de der Nachrichtenagentur epd mit. Seit dem 1. Januar werden junge Menschen kurz nach dem 18. Geburtstag zu ihrem Interesse am Dienst in der Truppe befragt, Männer müssen den Fragebogen ausfüllen. Unsere Frage: Freiwilligkeit oder Pflicht, wie sollte Deutschland die Bundeswehr personell stärken, und warum? Quellen auf unserer Website, Link in der Bio.",
+    "hashtags": "#doytschlandtv #wehrdienst #kriegsdienstverweigerung #bundeswehr #wehrpflicht #grundgesetz #nachrichten #einordnung #aktuell",
+    "slides": [
+     {
+      "typ": "cover",
+      "titel": "Wehrdienst: fast fünfmal so viele Verweigerer",
+      "kicker": "Gesellschaft · Wehrdienst",
+      "bild": {
+       "url": "cover-kriegsdienstverweigerer-2026-12-09.jpg"
+      }
+     },
+     {
+      "typ": "fakten",
+      "label": "Mittwoch, 9. Dezember",
+      "titel": "Die Zahl der Kriegsdienstverweigerer steigt steil.",
+      "text": "Von Anfang Januar bis Ende November gingen beim Bundesamt für Familie und zivilgesellschaftliche Aufgaben 18.189 Anträge ein, teilte das Amt laut tagesschau.de der Nachrichtenagentur epd mit. Im gesamten Jahr 2025 waren es 3.879.",
+      "quelle": "tagesschau.de (NDR Info, epd), 9.12.2026; evangelisch.de (epd), 9.12.2026"
+     },
+     {
+      "typ": "zahl",
+      "label": "Die Zahl",
+      "zahl": "18.189 Anträge",
+      "text": "bis Ende November 2026, fast fünfmal so viele wie im ganzen Jahr 2025. Zum Vergleich: 2022 waren es 951, 2023 1.079 und 2024 2.249.",
+      "quelle": "evangelisch.de (epd), 9.12.2026"
+     },
+     {
+      "typ": "betrifft",
+      "label": "Was gilt",
+      "titel": "Rechtslage und Verfahren.",
+      "punkte": [
+       {
+        "kopf": "Fragebogen",
+        "text": "Seit 1. Januar werden junge Menschen kurz nach dem 18. Geburtstag angeschrieben; Männer müssen den Fragebogen ausfüllen, Frauen nicht."
+       },
+       {
+        "kopf": "Grundgesetz",
+        "text": "Die Wehrpflicht ist seit 2011 ausgesetzt. Artikel 4: „Niemand darf gegen sein Gewissen zum Kriegsdienst mit der Waffe gezwungen werden.“"
+       },
+       {
+        "kopf": "Verfahren",
+        "text": "Zuständig ist das Bundesamt. Laut t-online gehen viele Anträge falsch adressiert ein, auch falsche Informationen zum Antrag kursieren."
+       }
+      ],
+      "quelle": "tagesschau.de, 9.12.2026; t-online (dpa, Reuters), 6.10.2026"
+     },
+     {
+      "typ": "einordnung",
+      "label": "Einordnung",
+      "titel": "Ein Anstieg über mehrere Jahre.",
+      "text": "Schon vor der Wehrerfassung stieg die Zahl, von 951 Anträgen 2022 auf 3.879 im Jahr 2025. Als wesentlicher Grund gilt laut epd mutmaßlich die veränderte Sicherheitslage nach dem russischen Angriff auf die Ukraine; t-online nennt zusätzlich das neue Wehrdienstgesetz. Bis Ende Juni waren es 5.862 Anträge, bis Ende August 12.102, bis Ende Oktober 16.869.",
+      "quelle": "evangelisch.de (epd), 9.12.2026; t-online, 6.10.2026; tagesschau.de, 9.12.2026"
+     },
+     {
+      "typ": "betrifft",
+      "label": "Stand der Debatte",
+      "titel": "Freiwillig oder Pflicht?",
+      "punkte": [
+       {
+        "kopf": "Linie der Regierung",
+        "text": "Verteidigungsminister Pistorius rechnet laut tagesschau.de derzeit nicht mit einer Rückkehr zur Wehrpflicht; die Truppe soll freiwillig wachsen."
+       },
+       {
+        "kopf": "Rückfalloption",
+        "text": "Kommen zu wenige Freiwillige, kann der Bundestag laut t-online eine Bedarfswehrpflicht beschließen."
+       }
+      ],
+      "quelle": "tagesschau.de, 9.12.2026; t-online, 6.10.2026"
+     },
+     {
+      "typ": "cta",
+      "frage": "Freiwilligkeit oder Pflicht: Wie sollte Deutschland die Bundeswehr personell stärken, und warum?"
+     }
+    ]
+   },
+   {
+    "zusatz": true,
+    "thema": "Firmenpleiten 2026: Höchster Stand seit 14 Jahren",
+    "caption": "Laut der Wirtschaftsauskunftei Creditreform stellten 2026 in Deutschland 26.200 Unternehmen einen Insolvenzantrag, neun Prozent mehr als 2025 und der höchste Stand seit 2012. Betroffen waren laut Creditreform rund 305.000 Beschäftigte. Am stärksten stieg die Zahl im Dienstleistungsgewerbe mit plus 10,3 Prozent. Unsere Frage: Was würde Unternehmen in Deutschland jetzt am meisten helfen, und warum? Quellen auf unserer Website, Link in der Bio.",
+    "hashtags": "#doytschlandtv #insolvenzen #firmenpleiten #creditreform #wirtschaft #mittelstand #nachrichten #einordnung #aktuell",
+    "slides": [
+     {
+      "typ": "cover",
+      "titel": "So viele Firmenpleiten wie seit 14 Jahren nicht",
+      "kicker": "Wirtschaft · Insolvenzen",
+      "bild": {
+       "url": "cover-firmenpleiten-2026-12-09.jpg"
+      }
+     },
+     {
+      "typ": "fakten",
+      "label": "Dienstag, 8. Dezember",
+      "titel": "Die Firmenpleiten steigen auf den höchsten Stand seit 2012.",
+      "text": "Laut der Wirtschaftsauskunftei Creditreform stellten 2026 in Deutschland 26.200 Unternehmen einen Insolvenzantrag, neun Prozent mehr als 2025. Damals waren es 24.010.",
+      "quelle": "tagesschau.de, 8.12.2026; AFP (Tagesspiegel), 8.12.2026; Börsen-Zeitung, 8.12.2026"
+     },
+     {
+      "typ": "zahl",
+      "label": "Die Zahl",
+      "zahl": "305.000 Beschäftigte",
+      "text": "waren laut Creditreform 2026 von Firmenpleiten betroffen, nach 285.000 im Vorjahr. Größter Fall war die Warenhauskette Galeria mit mehr als 10.000 Beschäftigten.",
+      "quelle": "Börsen-Zeitung, 8.12.2026"
+     },
+     {
+      "typ": "betrifft",
+      "label": "Branchen",
+      "titel": "Wen es am stärksten trifft.",
+      "punkte": [
+       {
+        "kopf": "Dienstleistungen",
+        "text": "Plus 10,3 Prozent auf gut 16.000 Fälle; laut Creditreform setzen Personal- und Betriebskosten den Firmen zu."
+       },
+       {
+        "kopf": "Handel",
+        "text": "Plus 7,9 Prozent."
+       },
+       {
+        "kopf": "Bau",
+        "text": "Plus 7,8 Prozent."
+       },
+       {
+        "kopf": "Verarbeitendes Gewerbe",
+        "text": "Plus 5,0 Prozent."
+       }
+      ],
+      "quelle": "Börsen-Zeitung, 8.12.2026; AFP (Tagesspiegel), 8.12.2026"
+     },
+     {
+      "typ": "einordnung",
+      "label": "Einordnung",
+      "titel": "Mehr Fälle, weniger Großpleiten.",
+      "text": "Kleinstunternehmen mit bis zu zehn Beschäftigten machen laut Creditreform 81,5 Prozent aller Fälle aus. Die Zahl der Großinsolvenzen sank von 150 auf 130, die Schadenssumme auf rund 46,6 Milliarden Euro, nach 50,7 Milliarden im Vorjahr. Die Privatinsolvenzen stiegen um 2,5 Prozent auf 78.900.",
+      "quelle": "Börsen-Zeitung, 8.12.2026; AFP (Tagesspiegel), 8.12.2026"
+     },
+     {
+      "typ": "betrifft",
+      "label": "Ursachen",
+      "titel": "Die „Krisenzange“.",
+      "punkte": [
+       {
+        "kopf": "Von außen",
+        "text": "Creditreform-Forscher Hantzsch nennt geopolitische Einflüsse wie Kriege und die US-Zollpolitik."
+       },
+       {
+        "kopf": "Hausgemacht",
+        "text": "Er nennt Energiepreise, ein Höchstmaß an Regulatorik, Personalengpässe und hohe Personalkosten; es treffe auch nicht nur angeschlagene Firmen."
+       }
+      ],
+      "quelle": "tagesschau.de, 8.12.2026"
+     },
+     {
+      "typ": "cta",
+      "frage": "Was würde Unternehmen in Deutschland jetzt am meisten helfen, und warum?"
+     }
+    ]
+   }
+  ],
   "storys": [
    {
     "zusatz": true,
