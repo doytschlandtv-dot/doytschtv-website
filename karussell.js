@@ -370,6 +370,10 @@
     ctx.fillStyle = ac; ctx.fillRect(x, y2 + 30, 120, 8);
     head(ctx, s.text, SANS, 400, x, y2 + 90, mw, 1500 - y2 - 90, 54, 30, 1.4, fg, null, ac, 0);
     if (s.quelle) { ctx.font = "400 28px " + SANS; ctx.fillStyle = mu; ctx.fillText("Quelle: " + s.quelle, x, 1560 - 30); }
+    if (photo && s.bild && s.bild.hinweis) {
+      ctx.font = "400 22px " + SANS; ctx.fillStyle = "rgba(255,255,255,.75)";
+      ctx.fillText(s.bild.hinweis, x, 1560 + 14);
+    }
     if (photo && s.bild && s.bild.urheber) {
       ctx.font = "400 22px " + SANS; ctx.fillStyle = "rgba(255,255,255,.75)";
       var cr = "Foto: " + s.bild.urheber + (s.bild.lizenz ? " (" + s.bild.lizenz + ")" : "") + (s.bild.quelle ? ", " + s.bild.quelle : "");

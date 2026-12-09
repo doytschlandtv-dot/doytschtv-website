@@ -212,6 +212,36 @@ window.BRIEFINGS = [
      }
     ],
     "quelle": "tagesschau.de, AFP, Creditreform, 8./9.12.2026"
+   },
+   {
+    "zusatz": true,
+    "art": "nachricht",
+    "kicker": "Gesellschaft · Wehrdienst",
+    "titel": "Fast fünfmal so viele Kriegsdienstverweigerer wie 2025.",
+    "rot": "Fast fünfmal so viele",
+    "text": "18.189 Anträge bis Ende November, im ganzen Jahr 2025 waren es 3.879. Im Karussell mit Quellen und Einordnung. Link in der Bio.",
+    "quelle": "tagesschau.de (epd), 9.12.2026",
+    "theme": "dark",
+    "bild": {
+     "url": "bild-kriegsdienstverweigerung-2026-12-09.jpg",
+     "fokus": 0.5,
+     "hinweis": "Illustration, KI-generiert, kein Foto"
+    }
+   },
+   {
+    "zusatz": true,
+    "art": "nachricht",
+    "kicker": "Wirtschaft · Insolvenzen",
+    "titel": "So viele Firmenpleiten wie seit 14 Jahren nicht.",
+    "rot": "seit 14 Jahren nicht.",
+    "text": "26.200 Insolvenzanträge 2026, neun Prozent mehr als 2025, laut Creditreform. Im Karussell mit Quellen und Einordnung. Link in der Bio.",
+    "quelle": "tagesschau.de, Börsen-Zeitung, 8.12.2026",
+    "theme": "dark",
+    "bild": {
+     "url": "bild-firmenpleiten-2026-12-09.jpg",
+     "fokus": 0.5,
+     "hinweis": "Illustration, KI-generiert, kein Foto"
+    }
    }
   ]
  },
