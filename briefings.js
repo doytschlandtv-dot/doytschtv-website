@@ -1,5 +1,63 @@
 window.BRIEFINGS = [
  {
+  "datum": "2026-12-10",
+  "morgen": {
+   "titel": "Morning Briefing",
+   "audio": null,
+   "dauer": null,
+   "themen": [
+    "Ministerpräsidentenkonferenz: Laut tagesschau.de kommt Ulrich Siegmund (AfD) heute erstmals zur Runde in Berlin, Söder und Lies kündigen Höflichkeit, aber keine politische Zusammenarbeit an",
+    "Organspende: Der Bundestag beschließt die Widerspruchslösung mit 355 zu 211 Stimmen, laut Ärzteblatt soll sie ab 2030 gelten",
+    "Israel: Laut tagesschau.de kommt Eisenkots Bündnis auf 54 von 120 Sitzen, die Vertrauensabstimmung in der Knesset ist heute am späten Nachmittag",
+    "Digitaler Euro: Laut tagesschau.de einigen sich EU-Unterhändler vorläufig auf den Rechtsrahmen, die EZB peilt 2029 an",
+    "Heute: Ministerpräsidentenkonferenz, Bundesfinanzhof zur Grundsteuer, Putins Jahrespressekonferenz, Knesset-Abstimmung; Freitag Deutsch-Französischer Wirtschaftstag"
+   ],
+   "text": [
+    "Guten Morgen. Hier ist dein Morning Briefing von DoytschlandTv für Donnerstag, den 10. Dezember.",
+    "Ministerpräsidentenkonferenz: Die Länderchefs treffen sich heute in Berlin zur letzten Sitzung des Jahres, erstmals mit Ulrich Siegmund (AfD) aus Sachsen-Anhalt, nur zwei Tage nach seiner Wahl. Zum Abschluss kommt die Runde im Kanzleramt mit Bundeskanzler Friedrich Merz zusammen. Bayerns Ministerpräsident Markus Söder sagte laut tagesschau.de, für ihn gälten „mitteleuropäische Umgangsformen“, eine ausgestreckte Hand ziehe er nicht zurück. Niedersachsens Ministerpräsident Olaf Lies sagte, man müsse klarmachen, dass politische Zusammenarbeit nicht möglich sei. Die Konferenz ist kein Verfassungsorgan und kann keine rechtlich bindenden Beschlüsse fassen. Auf der Agenda stehen unter anderem Staatsmodernisierung, Bund-Länder-Finanzen, zivile Unterstützung der Ukraine und Energiepolitik. Der Landesverband der AfD in Sachsen-Anhalt wird vom Verfassungsschutz als gesichert rechtsextremistisch eingestuft (tagesschau.de, 10.12.2026).",
+    "Organspende: Der Bundestag hat am Mittwoch nach einer emotionalen Debatte in namentlicher Abstimmung die Widerspruchslösung beschlossen. Künftig kommen auch Menschen als Spender infrage, die einer Entnahme nicht ausdrücklich widersprochen haben. Es gab 355 Ja-Stimmen, 211 Nein-Stimmen und 14 Enthaltungen. Die Neuregelung soll ab 2030 gelten. Ein erster Anlauf war Anfang 2020 gescheitert. Laut tagesschau.de warten in Deutschland etwa 8.000 schwerkranke Menschen auf ein Spenderorgan; auf eine Million Einwohner kommen jährlich zwölf Spender nach ihrem Tod. Der Tübinger Transplantationsmediziner Silvio Nadalin hält die Neuregelung für einen wichtigen Schritt, sie reiche aber allein nicht aus, auch Strukturen und Abläufe müssten verbessert werden (Ärzteblatt, 9.12.2026; tagesschau.de, 9.12.2026).",
+    "Israel: Heute Nachmittag stimmt die Knesset über die von Oppositionsführer Gadi Eisenkot geplante Minderheitsregierung ab. Laut tagesschau.de schloss sich die ultraorthodoxe Partei „Vereinigtes Thora-Judentum“ kurz vor der Abstimmung seinem Lager an; damit kommt das Bündnis auf 54 der 120 Sitze, eine eigene Mehrheit ist es weiterhin nicht. Die Partei verlangt Ausnahmen von der Wehrpflicht für Thora-Studenten; Eisenkot versprach ein neues Wehrdienstgesetz binnen 90 Tagen und eine staatliche Untersuchungskommission zum 7. Oktober 2023. Stimmen mehr Abgeordnete dafür als dagegen, wäre die Regierungszeit von Benjamin Netanjahu beendet. Netanjahu rief seine Anhänger zu Protesten vor der Knesset auf. Am Mittwoch hatte das Parlament bereits Teile von Netanjahus Justizreform rückgängig gemacht (tagesschau.de, 10.12.2026).",
+    "Digitaler Euro: Unterhändler der EU-Staaten und des Europaparlaments haben sich in Brüssel laut irischer Ratspräsidentschaft vorläufig auf einen Rechtsrahmen für den digitalen Euro verständigt. Die Europäische Zentralbank peilt den Start für 2029 an. Er soll Bargeld ergänzen, nicht ersetzen, für Verbraucher grundsätzlich kostenfrei sein; Händler sollen ihn akzeptieren müssen, für Kleinstunternehmen soll es unter Umständen Ausnahmen geben. Offen ist unter anderem, wie viel Geld im digitalen Portemonnaie liegen darf; die EZB soll EU-weite Obergrenzen festlegen. Rat und Parlament müssen noch formell zustimmen, und die EZB muss die Ausgabe selbst beschließen (tagesschau.de, 10.12.2026).",
+    "Zinsen: Die US-Notenbank Fed hat den Leitzins am Mittwochabend einstimmig um 0,25 Prozentpunkte auf 4,00 bis 4,25 Prozent angehoben, es ist laut tagesschau.de die zweite Erhöhung in diesem Jahr. Der Preisindex PCE lag im Oktober 3,8 Prozent über dem Vorjahr. Der EZB-Rat tagt am 17. Dezember zum letzten Mal in diesem Jahr; Volkswirte halten laut tagesschau.de auch dort eine Erhöhung für denkbar (tagesschau.de, 9.12.2026).",
+    "Heute: Der Bundesfinanzhof verkündet um 10 Uhr Entscheidungen zu den Grundsteuer-Landesgesetzen von Hamburg und Hessen. Um 10 Uhr hält Russlands Präsident Wladimir Putin seine Jahrespressekonferenz ab, um 9.30 Uhr urteilt der EuGH zur Auskunftspflicht im Kartellverfahren gegen Facebook. Das Statistische Bundesamt meldet um 8 Uhr die endgültigen Verbraucherpreise für November, um 14.30 Uhr folgen die US-Verbraucherpreise. In Brüssel treffen sich die EU-Energieminister und die Euro-Gruppe (dpa-AFX, 9.12.2026).",
+    "Diese Woche: Am Freitag findet um 9 Uhr der 12. Deutsch-Französische Wirtschaftstag mit Bundeswirtschaftsministerin Katherina Reiche statt, außerdem melden die Statistiker um 8 Uhr die Insolvenzzahlen für September. Am Montag beginnt laut dpa-AFX der G20-Gipfel unter US-Präsidentschaft; am 17. Dezember tagt der EZB-Rat, am 18. Dezember befasst sich der Bundesrat mit dem Antrag auf eine Bund-Länder-Arbeitsgruppe zu einem AfD-Verbotsverfahren (dpa-AFX, 9.12.2026; tagesschau.de, 10.12.2026).",
+    "Zahl des Tages: 355. So viele Abgeordnete stimmten im Bundestag für die Widerspruchslösung bei der Organspende, 211 stimmten dagegen, 14 enthielten sich (Ärzteblatt, 9.12.2026).",
+    "Das Briefing gibt es auch als Story auf Instagram."
+   ]
+  },
+  "abend": null,
+  "karussells": [],
+  "storys": [
+   {
+    "zusatz": true,
+    "art": "nachricht",
+    "typ": "betrifft",
+    "band": "Briefing",
+    "label": "Gestern und zuletzt",
+    "titel": "Was am Mittwoch wichtig war",
+    "punkte": [
+     {
+      "kopf": "Siegmund bei der MPK",
+      "text": "Heute erste MPK mit Siegmund (AfD); laut Tagesschau höflich im Ton, aber ohne politische Zusammenarbeit."
+     },
+     {
+      "kopf": "Organspende",
+      "text": "Bundestag beschließt Widerspruchslösung mit 355 zu 211 Stimmen; sie soll ab 2030 gelten, laut Ärzteblatt."
+     },
+     {
+      "kopf": "Knesset-Abstimmung",
+      "text": "Eisenkots Bündnis hat laut Tagesschau 54 von 120 Sitzen; Vertrauensabstimmung heute am späten Nachmittag."
+     },
+     {
+      "kopf": "Digitaler Euro",
+      "text": "EU-Unterhändler einigen sich vorläufig auf den Rechtsrahmen; die EZB peilt 2029 an, laut Tagesschau."
+     }
+    ],
+    "quelle": "tagesschau.de, Ärzteblatt, 9./10.12.2026"
+   }
+  ]
+ },
+ {
   "datum": "2026-12-09",
   "morgen": {
    "titel": "Morning Briefing",
