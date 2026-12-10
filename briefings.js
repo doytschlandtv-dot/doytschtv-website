@@ -25,7 +25,49 @@ window.BRIEFINGS = [
     "Das Briefing gibt es auch als Story auf Instagram."
    ]
   },
-  "abend": null,
+  "abend": {
+   "titel": "Tagesrückblick",
+   "audio": null,
+   "dauer": null,
+   "themen": [
+    "Ministerpräsidentenkonferenz: Siegmund (AfD) erstmals dabei, Dissens bei der Ukraine-Hilfe",
+    "Israel: Eisenkot gewinnt laut Channel 12 die Vertrauensabstimmung, Netanjahu abgelöst",
+    "Grundsteuer: Bundesfinanzhof hält Landesmodelle in Hessen und Hamburg für verfassungsgemäß",
+    "Putin: Jahrespressekonferenz mit Aussagen zu Donezk und Kaliningrad"
+   ],
+   "text": [
+    "Guten Abend. Hier ist dein Tagesrückblick von DoytschlandTv, Donnerstag, 10. Dezember.",
+    "Erstens: Ministerpräsidentenkonferenz. Wie im Morning Briefing angekündigt, nahm erstmals Ulrich Siegmund (AfD) aus Sachsen-Anhalt an der Runde in Berlin teil. Bundeskanzler Friedrich Merz nannte das Treffen laut Yahoo Nachrichten „nicht normal“, aber professionell. Laut dem Bericht gab es nur bei der Ukraine-Hilfe einen Dissens: Siegmund hatte dazu eine andere Sicht als die übrigen Länderchefs und der Kanzler, der Austausch dauerte wenige Minuten. Konkrete Beschlüsse nannte die Quelle nicht. Unsere Einordnung: Über eine Sachfrage wie die Ukraine-Hilfe lässt sich offen streiten; es zählen Argumente und Abstimmungsverhalten, nicht die Person (Yahoo Nachrichten, 10.12.2026; ZDFheute, 10.12.2026).",
+    "Zweitens: Israel. Am Nachmittag und Abend stimmte die Knesset über die Regierung von Gadi Eisenkot ab. Laut t-online unter Berufung auf Reuters und den Sender Channel 12 gewann Eisenkot die Vertrauensabstimmung und löst Benjamin Netanjahu als Ministerpräsidenten ab. Das Morning Briefing nannte noch 54 von 120 Sitzen für sein Bündnis; das Ergebnis der Abstimmung nannte die gelesene Quelle nicht. Netanjahu sagte laut dem Portal Tilt in einer Abschiedsrede, er sei sicher, an die Macht zurückzukehren, und kündigte eine kraftvolle Opposition an. Das ist seine Eigenangabe (t-online, 10.12.2026; Tilt, 10.12.2026).",
+    "Drittens: Grundsteuer. Der Bundesfinanzhof hat in zwei Urteilen vom 10. Dezember die Landesmodelle in Hessen (Az. II R 12/25) und Hamburg (Az. II R 15/25) gebilligt. Beide Klägerinnen blieben erfolglos, das Bundesverfassungsgericht rief der Senat nicht an. Laut Gericht schreibt das Grundgesetz keine wertabhängige Grundsteuer vor; die Länder dürfen sich an der Fläche und dem Nutzen kommunaler Infrastruktur orientieren, in Hamburg mit nach Wohnlage gestaffelten Steuermesszahlen (beck-aktuell, 10.12.2026).",
+    "Viertens: Russland. Wladimir Putin hielt seine Jahrespressekonferenz. Laut AP sagte er, Russlands Truppen hätten die „strategische Initiative“ in der Ukraine und die Einnahme der noch ukrainisch kontrollierten Teile Donezks sei unausweichlich. Er kündigte eine Verstärkung der Streitkräfte in Kaliningrad an und wiederholte das Angebot, Präsident Selenskyj in Moskau zu treffen. Das sind Angaben der russischen Seite, sie sind nicht unabhängig bestätigt. Unsere Einordnung: Russlands Krieg gegen die Ukraine ist ein völkerrechtswidriger Angriffskrieg (AP über Iowa Public Radio, 10.12.2026).",
+    "Morgen: Am Freitag stimmt der Bundestag ab 9 Uhr über die geplante Pflegereform ab, ab 11.20 Uhr über den Spritpreisdeckel. Um 9 Uhr findet der 12. Deutsch-Französische Wirtschaftstag mit Wirtschaftsministerin Katherina Reiche statt, um 8 Uhr melden die Statistiker die Insolvenzzahlen für September. In den USA endet die Laufzeit des Übergangshaushalts, danach droht ein Shutdown (dpa-AFX Tagesvorschau, 10.12.2026).",
+    "Das war der Tagesrückblick. Zu jedem Thema gibt es ein Karussell auf Instagram und TikTok und die ausführliche Fassung auf unserer Website. Einen guten Abend wünscht dir DoytschlandTv."
+   ],
+   "quellen": [
+    {
+     "titel": "Yahoo Nachrichten, 10.12.2026"
+    },
+    {
+     "titel": "ZDFheute, 10.12.2026"
+    },
+    {
+     "titel": "t-online (Reuters), 10.12.2026"
+    },
+    {
+     "titel": "Tilt, 10.12.2026"
+    },
+    {
+     "titel": "beck-aktuell, 10.12.2026"
+    },
+    {
+     "titel": "AP über Iowa Public Radio, 10.12.2026"
+    },
+    {
+     "titel": "dpa-AFX Tagesvorschau über finanzen.net, 10.12.2026"
+    }
+   ]
+  },
   "karussells": [],
   "storys": [
    {
