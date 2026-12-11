@@ -1,5 +1,62 @@
 window.BRIEFINGS = [
  {
+  "datum": "2026-12-11",
+  "morgen": {
+   "titel": "Morning Briefing",
+   "audio": null,
+   "dauer": null,
+   "themen": [
+    "Israel: Laut tagesschau.de gewinnt Gadi Eisenkot die Vertrauensabstimmung in der Knesset mit 58 zu 50 Stimmen und löst Benjamin Netanjahu als Premierminister ab",
+    "Pflegereform: Der Bundestag stimmt heute über das Pflegeneuordnungsgesetz ab, laut tagesschau.de sollen Kinderlose künftig 4,5 statt 4,2 Prozent ihres Bruttoeinkommens zahlen",
+    "Wirecard: Laut tagesschau.de fordert die Staatsanwaltschaft 13 Jahre Haft für Ex-Konzernchef Markus Braun, das Urteil wird am 14. Januar erwartet",
+    "EU-Haushalt: Laut tagesschau.de verschiebt die EU die Entscheidung über den Finanzrahmen 2028 bis 2034 auf Januar",
+    "Heute: Pflegereform und Spritpreisdeckel im Bundestag, Deutsch-Französischer Wirtschaftstag, Insolvenzzahlen; nächste Woche G20-Gipfel und Landtag in Magdeburg zu den Medienstaatsverträgen"
+   ],
+   "text": [
+    "Guten Morgen. Hier ist dein Morning Briefing von DoytschlandTv für Freitag, den 11. Dezember.",
+    "Israel: Gadi Eisenkot ist neuer Premierminister. Laut tagesschau.de stimmten 58 der 120 Knesset-Abgeordneten in der Vertrauensabstimmung für seine Minderheitsregierung, 50 stimmten dagegen. Er legte direkt im Anschluss den Amtseid ab, Benjamin Netanjahu ist nun Oppositionsführer. Die Regierung ist bei Abstimmungen auf Unterstützung oder Enthaltung anderer Abgeordneter angewiesen. Eisenkot kündigte laut tagesschau.de an, binnen fünf Monaten eine neue Sicherheitsstrategie zu verabschieden und eine staatliche Untersuchungskommission zum Hamas-Überfall vom Oktober 2023 einzurichten. Netanjahu nannte die Regierung eine „Regierung des Betrugs und der Lügen“ und stellte seine Rückkehr in Aussicht. Bundeskanzler Friedrich Merz gratulierte (tagesschau.de, 11.12.2026).",
+    "Pflegereform: Der Bundestag soll heute das Pflegeneuordnungsgesetz verabschieden, den ersten Teil der Pflegereform. Laut tagesschau.de fehlen der Pflegeversicherung im kommenden Jahr mindestens 7,6 Milliarden Euro. Der allgemeine Beitragssatz liegt bei 3,6 Prozent, Kinderlose zahlen derzeit 4,2 Prozent und sollen künftig 4,5 Prozent zahlen. Die Beitragsbemessungsgrenze steigt um 300 Euro, Arbeitgeber von Minijobbern werden erstmals zu Beiträgen verpflichtet. Die kostenlose Mitversicherung für Ehepartner soll ab 2028 entfallen, mit Ausnahmen etwa bei Kindern unter sieben Jahren im Haushalt. Der zweite Teil mit Strukturveränderungen soll im kommenden Jahr folgen (tagesschau.de, 11.12.2026).",
+    "Wirecard: Im Prozess vor dem Landgericht München I hat die Staatsanwaltschaft am 300. Verhandlungstag 13 Jahre Haft für den früheren Konzernchef Markus Braun gefordert. Laut tagesschau.de wirft sie ihm unter anderem Marktmanipulation, Untreue und gewerbsmäßigen Bandenbetrug vor. Für den früheren Chefbuchhalter fordert sie neuneinhalb Jahre, für den geständigen Mitangeklagten Oliver B. sechs Jahre. Braun und der Chefbuchhalter bestreiten die Vorwürfe, es gilt die Unschuldsvermutung bis zum Urteil, das am 14. Januar erwartet wird (tagesschau.de, 10.12.2026).",
+    "EU-Haushalt: Die EU verschiebt die Entscheidung über den Finanzrahmen für die Jahre 2028 bis 2034 auf das kommende Jahr. Laut tagesschau.de hat der geschäftsführende spanische Regierungschef Pedro Sánchez mitgeteilt, als Übergangsregierung nicht verbindlich über den Etat verhandeln zu können. Es geht um bis zu zwei Billionen Euro. Ein weiteres Gipfeltreffen ist für die zweite Januarhälfte geplant, der EU-Gipfel nächste Woche findet dennoch statt (tagesschau.de, 10.12.2026).",
+    "Heute: Im Bundestag stehen um 9 Uhr Debatte und Abstimmung zur Pflegereform an, um 11.20 Uhr folgen Debatte und Abstimmung zum Spritpreisdeckel; außerdem geht es um die Neuordnung des Wohngelds. Um 9 Uhr beginnt der 12. Deutsch-Französische Wirtschaftstag mit Wirtschaftsministerin Katherina Reiche, um 8 Uhr melden die Statistiker die Insolvenzzahlen für September. In den USA läuft der Übergangshaushalt aus, danach droht ein Shutdown (dpa-AFX, 10.12.2026).",
+    "Diese Woche: Am Montag beginnt laut dpa-AFX der G20-Gipfel unter US-Präsidentschaft; Donald Trump will dort laut tagesschau.de mit Xi Jinping über eine Verlängerung der Zollpause sprechen, die am 10. Januar ausläuft. In der kommenden Woche befasst sich der Landtag in Magdeburg mit dem AfD-Antrag zur Kündigung der Medienstaatsverträge (tagesschau.de, 10.12.2026). Am Dienstag um 12 Uhr entscheidet der Bundesgerichtshof im Streit um Corona-Masken-Lieferungen, am Donnerstag tagt der EZB-Rat (dpa-AFX, 10.12.2026).",
+    "Zahl des Tages: 7,6 Milliarden Euro. So viel fehlt der Pflegeversicherung laut tagesschau.de im kommenden Jahr mindestens (tagesschau.de, 11.12.2026).",
+    "Das Briefing gibt es auch als Story auf Instagram."
+   ]
+  },
+  "abend": null,
+  "karussells": [],
+  "storys": [
+   {
+    "zusatz": true,
+    "art": "nachricht",
+    "typ": "betrifft",
+    "band": "Briefing",
+    "label": "Gestern und zuletzt",
+    "titel": "Was am Donnerstag wichtig war",
+    "punkte": [
+     {
+      "kopf": "Israel",
+      "text": "Eisenkot siegt laut Tagesschau mit 58 zu 50 Stimmen und löst Netanjahu ab."
+     },
+     {
+      "kopf": "Pflegereform",
+      "text": "Bundestag stimmt heute ab; Kinderlose sollen laut Tagesschau 4,5 statt 4,2 Prozent zahlen."
+     },
+     {
+      "kopf": "Wirecard-Prozess",
+      "text": "Staatsanwaltschaft fordert 13 Jahre für Ex-Chef Braun; Urteil laut Tagesschau am 14. Januar."
+     },
+     {
+      "kopf": "EU-Haushalt",
+      "text": "Entscheidung über den Etat 2028 bis 2034 wird laut Tagesschau auf Januar verschoben."
+     }
+    ],
+    "quelle": "tagesschau.de, 10./11.12.2026"
+   }
+  ]
+ },
+ {
   "datum": "2026-12-10",
   "morgen": {
    "titel": "Morning Briefing",
