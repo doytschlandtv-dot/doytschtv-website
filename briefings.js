@@ -24,7 +24,46 @@ window.BRIEFINGS = [
     "Das Briefing gibt es auch als Story auf Instagram."
    ]
   },
-  "abend": null,
+  "abend": {
+   "titel": "Tagesrückblick",
+   "audio": null,
+   "dauer": null,
+   "themen": [
+    "Pflegereform: Bundestag beschließt das Pflegeneuordnungsgesetz mit 305 zu 269 Stimmen",
+    "Spritpreisdeckel: Bundestag beschließt Deckel und Abschaffung der Zwölf-Uhr-Regel, der Bundesrat muss noch zustimmen",
+    "Israel: Eisenkot ruft zur Einheit auf, Netanjahu zu Protesten",
+    "Insolvenzen: Laut Statistischem Bundesamt 7,3 Prozent mehr Firmenpleiten in den ersten drei Quartalen"
+   ],
+   "text": [
+    "Guten Abend. Hier ist dein Tagesrückblick von DoytschlandTv, Freitag, 11. Dezember.",
+    "Erstens: Pflegereform. Wie im Morning Briefing angekündigt, hat der Bundestag das Pflegeneuordnungsgesetz verabschiedet. Laut Bundestag stimmten 305 Abgeordnete dafür, 269 dagegen, eine Person enthielt sich. Laut Handelsblatt soll das Gesetz eine erwartete Milliardenlücke in der Pflegeversicherung weitgehend schließen und den allgemeinen Beitrag im neuen Jahr stabil halten. Mehr zahlen sollen Gutverdiener und Menschen ohne Kinder; vorgesehene Einschnitte für Pflegebedürftige und Angehörige wurden auf den letzten Metern teilweise entschärft. Der Entlastungsbetrag von 131 Euro für Pflegegrad 1 bleibt laut Bundestag bis Ende Juni 2028 erhalten, sofern 2026 ein Anspruch bestand. Wesentliche Teile sollen zum 1. Januar greifen, eine umfassendere Reform soll im neuen Jahr folgen (Bundestag, 11.12.2026; Handelsblatt, 11.12.2026).",
+    "Zweitens: Spritpreisdeckel. Ebenfalls am Freitag beschloss der Bundestag laut AFP mit den Stimmen der Koalition den Spritpreisdeckel und die Abschaffung der Zwölf-Uhr-Regel für Tankstellen, die im April eingeführt worden war. Der Höchstpreis soll ab dem 4. Januar täglich neu berechnet werden; das Bundeskartellamt soll ihn vorbehaltlich der Zustimmung des Bundesrats erstmals am 5. Januar veröffentlichen. Die Verordnung gilt zunächst vier Monate. Der Bundesverband Energiemittelstand forderte die Länder auf, den Deckel im Bundesrat abzulehnen, Unionsfraktionsvize Sepp Müller verlangte direkte Zahlungen an Verbraucher. Laut AFP soll der Deckel starke Preisanstiege begrenzen, aber keine echte Entlastung bringen (Yahoo Finanzen/AFP, 11.12.2026).",
+    "Drittens: Israel. Einen Tag nach der Vertrauensabstimmung rief der neue Ministerpräsident Gadi Eisenkot laut dpa-AFX zur Einheit auf und kündigte an, den Gaza-Plan des von den USA geführten Friedensrats umzusetzen, sofern die Hamas entwaffnet wird. Der abgelöste Benjamin Netanjahu rief zu Protesten gegen die neue Regierung auf; für Samstag um 20.30 Uhr Ortszeit ist eine Demonstration in Tel Aviv geplant. Das sind Angaben der beiden Politiker. Unsere Einordnung: Friedlicher Protest und Regierungswechsel gehören zur Demokratie; entscheidend sind die Sachfragen und das Abstimmungsverhalten, nicht die Person (dpa-AFX über ariva.de, 11.12.2026).",
+    "Viertens: Insolvenzen. Wie im Morning Briefing angekündigt, meldete das Statistische Bundesamt neue Zahlen. Laut dpa-AFX stieg die Zahl der Unternehmensinsolvenzen in den ersten drei Quartalen um 7,3 Prozent auf 19.452; allein im September lag sie rund 13 Prozent über dem Vorjahresmonat. Experten erwarten laut dem Bericht auch 2027 keine Trendwende, unter anderem wegen höherer Zinsen. Zudem nennt die Bundesnetzagentur die Gasversorgung stabil; die Speicher waren am Donnerstagmorgen zu 45,6 Prozent gefüllt, vor einem Jahr waren es 64,3 Prozent (dpa-AFX, 11.12.2026).",
+    "Morgen: Laut dpa-AFX-Wochenvorschau stehen für Samstag und Sonntag keine Termine an. Am Montag beginnt der G20-Gipfel unter US-Präsidentschaft, in Brüssel treffen sich die EU-Außenminister, um 10.30 Uhr veröffentlicht das Ifo-Institut eine Konjunkturprognose, und um 17.30 Uhr stellt die EZB mit Präsidentin Christine Lagarde das Design neuer Euro-Banknoten vor (dpa-AFX Wochenvorschau, 11.12.2026).",
+    "Das war der Tagesrückblick. Zu jedem Thema gibt es ein Karussell auf Instagram und TikTok und die ausführliche Fassung auf unserer Website. Einen guten Abend wünscht dir DoytschlandTv."
+   ],
+   "quellen": [
+    {
+     "titel": "Bundestag, 11.12.2026"
+    },
+    {
+     "titel": "Handelsblatt, 11.12.2026"
+    },
+    {
+     "titel": "Yahoo Finanzen (AFP), 11.12.2026"
+    },
+    {
+     "titel": "dpa-AFX über ariva.de, 11.12.2026"
+    },
+    {
+     "titel": "dpa-AFX Konjunktur-Überblick über finanzen.net, 11.12.2026"
+    },
+    {
+     "titel": "dpa-AFX Wochenvorschau über onvista, 11.12.2026"
+    }
+   ]
+  },
   "karussells": [],
   "storys": [
    {

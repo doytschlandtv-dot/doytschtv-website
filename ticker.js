@@ -2,37 +2,25 @@
    Format: {z: Zeitpunkt der Quelle (ISO), t: Meldung in einem Satz, q: Quelle, u: Link}.
    Meldungen, die älter als 24 Stunden sind, blendet die Startseite von selbst aus. stand = letzte Durchsicht. */
 window.TICKER = {
- "stand": "2026-12-11T06:00:00+01:00",
+ "stand": "2026-12-11T21:40:00+01:00",
  "items": [
   {
-   "z": "2026-12-10T15:26:00+01:00",
-   "t": "Die EU verschiebt die Entscheidung über den Haushalt 2028 bis 2034 auf Januar, weil Spaniens geschäftsführender Regierungschef Sánchez laut Brief an Costa nicht verbindlich verhandeln kann",
-   "q": "tagesschau.de",
-   "u": "https://www.tagesschau.de/ausland/europa/eu-gipfel-verschoben-100.html"
+   "z": "2026-12-11T12:28:00+01:00",
+   "t": "Der Bundestag beschließt das Pflegeneuordnungsgesetz, laut Handelsblatt sollen Gutverdiener und Menschen ohne Kinder stärker belastet werden",
+   "q": "Handelsblatt",
+   "u": "https://www.handelsblatt.com/politik/deutschland/bundespolitik-bundestag-beschliesst-pflegereform/100137034.html"
   },
   {
-   "z": "2026-12-10T17:29:00+01:00",
-   "t": "Im Wirecard-Prozess fordert die Staatsanwaltschaft laut tagesschau.de 13 Jahre Haft für Ex-Chef Markus Braun, das Urteil wird am 14. Januar erwartet",
-   "q": "tagesschau.de",
-   "u": "https://www.tagesschau.de/wirtschaft/unternehmen/wirecard-braun-112.html"
+   "z": "2026-12-11T14:55:00+01:00",
+   "t": "Israels neuer Ministerpräsident Eisenkot ruft laut dpa-AFX zur Einheit auf, Vorgänger Netanjahu laut dpa-AFX zu Protesten gegen die Regierung",
+   "q": "dpa-AFX über ariva.de",
+   "u": "https://www.ariva.de/news/roundup-eisenkot-ruft-zur-einheit-auf-und-netanjahu-zu-12238716"
   },
   {
-   "z": "2026-12-10T21:43:00+01:00",
-   "t": "Ursula von der Leyen sagt laut tagesschau.de, sie stehe für eine dritte Amtszeit als EU-Kommissionspräsidentin nicht zur Verfügung",
-   "q": "tagesschau.de",
-   "u": "https://www.tagesschau.de/ausland/europa/eu-kommission-von-der-leyen-amtszeit-100.html"
-  },
-  {
-   "z": "2026-12-11T01:12:00+01:00",
-   "t": "Gadi Eisenkot gewinnt die Vertrauensabstimmung in der Knesset mit 58 zu 50 Stimmen, legt den Amtseid ab und löst Netanjahu als Premierminister ab",
-   "q": "tagesschau.de",
-   "u": "https://www.tagesschau.de/ausland/asien/eisenkot-wird-premier-in-israel-100.html"
-  },
-  {
-   "z": "2026-12-11T05:15:00+01:00",
-   "t": "Der Bundestag soll heute das Pflegeneuordnungsgesetz verabschieden, laut tagesschau.de fehlen der Pflegeversicherung 2027 mindestens 7,6 Milliarden Euro",
-   "q": "tagesschau.de",
-   "u": "https://www.tagesschau.de/inland/innenpolitik/was-sich-bei-der-pflege-aendert-bundestag-100.html"
+   "z": "2026-12-11T17:10:00+01:00",
+   "t": "Die Zahl der Unternehmensinsolvenzen steigt laut Statistischem Bundesamt in den ersten drei Quartalen um 7,3 Prozent auf 19.452 (dpa-AFX)",
+   "q": "dpa-AFX über finanzen.net",
+   "u": "https://finanzen.net/nachricht/aktien/dpa-afx-ueberblick-konjunktur-vom-11-12-2026-17-00-uhr-16114412"
   }
  ]
 };
