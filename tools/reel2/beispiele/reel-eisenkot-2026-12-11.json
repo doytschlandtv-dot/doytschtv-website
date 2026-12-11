@@ -1,0 +1,113 @@
+{
+ "te": 62.0,
+ "endsm": "Was erwartest du von der neuen Regierung in Israel?",
+ "scenes": [
+  {
+   "typ": "fotozahl",
+   "t0": 0.2,
+   "t1": 8.2,
+   "label": "ISRAEL · 10. DEZEMBER",
+   "img": "/tmp/ek/ph/eisenkot.jpg",
+   "v1": 58,
+   "v2": 58,
+   "text1": "Ja-Stimmen für die Regierung von Gadi Eisenkot",
+   "text2": "50 dagegen. Netanjahu ist abgelöst.",
+   "credit": "Foto: Abir Sultan",
+   "sw": 4.6,
+   "c0": 0.6,
+   "c1": 3.0
+  },
+  {
+   "typ": "chat",
+   "t0": 8.2,
+   "t1": 16.2,
+   "label": "WIE ES DAZU KAM",
+   "msgs": [
+    {"w": "me", "t": "Wie kam es dazu?", "at": 0.3},
+    {"w": "us", "t": "Die Wahl im Oktober ging ohne klare Mehrheit aus.", "at": 1.3},
+    {"w": "me", "t": "Und jetzt reichte es?", "at": 3.0},
+    {"w": "us", "t": "Bei einem Vertrauensvotum zählt: mehr Ja als Nein – nicht 61 Stimmen.", "at": 3.8, "fs": 42}
+   ],
+   "foto": {
+    "src": "/tmp/ek/ph/bibi_ende.jpg",
+    "top": 1330,
+    "h": 470,
+    "pos": "40% 30%",
+    "credit": "Foto: Abir Sultan"
+   }
+  },
+  {
+   "typ": "kacheln",
+   "t0": 16.2,
+   "t1": 24.0,
+   "label": "DER ABLAUF",
+   "titel": "Drei Termine",
+   "rot": "",
+   "fs": 96,
+   "kacheln": [
+    {"kopf": "27. Okt.", "text": "Wahl: kein Lager hat eine Mehrheit"},
+    {"kopf": "6. Dez.", "text": "Eisenkot meldet dem Präsidenten: Regierung steht"},
+    {"kopf": "10. Dez.", "text": "Vertrauensvotum 58 zu 50, direkt danach Amtseid"}
+   ],
+   "kt": [0.4, 2.4, 4.4]
+  },
+  {
+   "typ": "fotovoll",
+   "t0": 24.0,
+   "t1": 31.5,
+   "label": "DIE VERLIERER",
+   "img": "/tmp/ek/ph/bibi_bengvir.jpg",
+   "titel": "Netanjahu geht in die Opposition",
+   "rot": "Opposition",
+   "fs": 100,
+   "text": "Auch Smotrich und Ben-Gvir verlieren ihre Ministerämter. Netanjahu kündigt eine „kämpferische Opposition“ an.",
+   "credit": "Foto: Oren Ben Hakoon / Reuters"
+  },
+  {
+   "typ": "akte",
+   "t0": 31.5,
+   "t1": 39.5,
+   "label": "DAS PASSIERT JETZT",
+   "chip": "NEUE REGIERUNG",
+   "titel": "Minderheitsregierung mit 25 Ministern",
+   "rot": "Minderheitsregierung",
+   "text": "Ohne eigene Mehrheit: Eisenkot ist auf arabische Parteien angewiesen. Ra’am stimmte dafür.",
+   "text2": "Er will das Versagen am 7. Oktober untersuchen lassen.",
+   "t2": 4.2
+  },
+  {
+   "typ": "kacheln",
+   "t0": 39.5,
+   "t1": 49.5,
+   "label": "DIE RECHTSFRAGE",
+   "titel": "Drohen jetzt Verfahren?",
+   "rot": "Verfahren",
+   "fs": 88,
+   "kacheln": [
+    {"kopf": "Prozess", "text": "Läuft seit 2020 – Richter zweifelten zuletzt an einer Verurteilung"},
+    {"kopf": "IStGH", "text": "Haftbefehle gegen Netanjahu und Galant bleiben bestehen"},
+    {"kopf": "Smotrich", "kfs": 70, "text": "Haftbefehl laut Smotrich beantragt – IStGH bestätigt nichts"}
+   ],
+   "kt": [0.4, 3.2, 6.0]
+  },
+  {
+   "typ": "akte",
+   "t0": 49.5,
+   "t1": 57.5,
+   "label": "DIE EINORDNUNG",
+   "chip": "WAS REALISTISCH IST",
+   "titel": "Festnahme droht vor allem im Ausland",
+   "rot": "im Ausland",
+   "text": "Israel gehört nicht zum IStGH. Gefährlich werden Reisen in dessen Vertragsstaaten. Eine Amtsimmunität sieht das Gericht nicht.",
+   "text2": "Bis zu einem Urteil gilt die Unschuldsvermutung.",
+   "t2": 4.6
+  },
+  {
+   "typ": "cta",
+   "t0": 57.5,
+   "t1": 62.0,
+   "kopf": "Neustart in Israel?",
+   "text": "Was erwartest du? Schreib es in die Kommentare."
+  }
+ ]
+}
