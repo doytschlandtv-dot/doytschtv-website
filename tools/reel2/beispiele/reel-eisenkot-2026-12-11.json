@@ -1,11 +1,11 @@
 {
- "te": 78.0,
+ "te": 79.5,
  "endsm": "Was erwartest du von der neuen Regierung in Israel?",
  "scenes": [
   {
    "typ": "fotozahl",
    "t0": 0.2,
-   "t1": 9.7,
+   "t1": 10.2,
    "label": "ISRAEL · 10. DEZEMBER",
    "img": "/tmp/ek/ph/eisenkot.jpg",
    "v1": 58,
@@ -19,8 +19,8 @@
   },
   {
    "typ": "chat",
-   "t0": 9.7,
-   "t1": 18.7,
+   "t0": 10.2,
+   "t1": 18.96,
    "label": "WIE ES DAZU KAM",
    "msgs": [
     {
@@ -55,8 +55,8 @@
   },
   {
    "typ": "kacheln",
-   "t0": 18.7,
-   "t1": 32.0,
+   "t0": 18.96,
+   "t1": 32.32,
    "label": "DIE NEUE REGIERUNG",
    "titel": "Kleines Land, große Runde",
    "rot": "große Runde",
@@ -86,8 +86,8 @@
   },
   {
    "typ": "fotovoll",
-   "t0": 32.0,
-   "t1": 41.1,
+   "t0": 32.32,
+   "t1": 41.04,
    "label": "DIE VERLIERER",
    "img": "/tmp/ek/ph/bibi_bengvir.jpg",
    "titel": "Netanjahu geht in die Opposition",
@@ -98,8 +98,8 @@
   },
   {
    "typ": "akte",
-   "t0": 41.1,
-   "t1": 48.1,
+   "t0": 41.04,
+   "t1": 47.92,
    "label": "DAS PASSIERT JETZT",
    "chip": "NEUE REGIERUNG",
    "titel": "Regieren ohne Mehrheit",
@@ -110,8 +110,8 @@
   },
   {
    "typ": "kacheln",
-   "t0": 48.1,
-   "t1": 64.9,
+   "t0": 47.92,
+   "t1": 65.05,
    "label": "DIE RECHTSFRAGE",
    "titel": "Drohen jetzt Verfahren?",
    "rot": "Verfahren",
@@ -139,8 +139,8 @@
   },
   {
    "typ": "akte",
-   "t0": 64.9,
-   "t1": 74.3,
+   "t0": 65.05,
+   "t1": 74.01,
    "label": "DIE EINORDNUNG",
    "chip": "WAS REALISTISCH IST",
    "titel": "Festnahme droht vor allem im Ausland",
@@ -151,8 +151,8 @@
   },
   {
    "typ": "cta",
-   "t0": 74.3,
-   "t1": 78.0,
+   "t0": 74.01,
+   "t1": 79.5,
    "kopf": "Neustart in Israel?",
    "text": "Was erwartest du? Schreib es in die Kommentare."
   }
