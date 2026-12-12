@@ -1,5 +1,62 @@
 window.BRIEFINGS = [
  {
+  "datum": "2026-12-12",
+  "morgen": {
+   "titel": "Morning Briefing",
+   "audio": null,
+   "dauer": null,
+   "themen": [
+    "Milwaukee: Laut tagesschau.de tötet ein 19-Jähriger mit Hakenkreuz-Weste vor einer Moschee eine Person, die Polizei spricht von einem gezielten Angriff auf Muslime",
+    "Ukraine: Laut Trump stimmt Putin zwei Feuerpausen zu (31. Dezember bis 2. Januar, 6. bis 8. Januar), Selenskyj unterstützt den Vorschlag",
+    "SPD: Laut tagesschau.de tritt Lars Klingbeil im Januar nicht erneut als Parteichef an, Schwesig und Heil haben ihre Kandidatur erklärt",
+    "Wohngeld: Der Bundestag setzt laut tagesschau.de die Erhöhung 2027 einmalig aus, der Bundesrat entscheidet am 18. Dezember",
+    "Heute: Wochenende ohne große Termine; Montag Ifo-Konjunkturprognose, Donnerstag EZB-Zinsentscheid"
+   ],
+   "text": [
+    "Guten Morgen. Hier ist dein Morning Briefing von DoytschlandTv für Samstag, den 12. Dezember.",
+    "Milwaukee: In den USA hat ein Bewaffneter mit einer Hakenkreuz-Weste vor dem Milwaukee Islamic Dawah Center eine Person getötet und eine weitere verletzt. Laut Polizeichef Jeffrey Norman war der Täter 19 Jahre alt; die Polizei spricht von einem gezielten Angriff auf die muslimische Gemeinde. Ein bewaffneter Passant schoss auf den Angreifer, der später im Krankenhaus starb. Die Tat wurde offenbar per Livestream übertragen, das FBI ist beteiligt. Die Bürgerrechtsorganisation CAIR dokumentierte nach eigenen Angaben in diesem Jahr 70 Vorfälle gegen islamische Gotteshäuser, 2025 waren es 33 (tagesschau.de, 12.12.2026; spiegel.de, 12.12.2026).",
+    "Ukraine: US-Präsident Donald Trump erklärte nach einem Telefonat mit Wladimir Putin, beide hätten sich auf Feuerpausen vom 31. Dezember bis 2. Januar und vom 6. bis 8. Januar verständigt; eine Waffenruhe für den 24. bis 26. Dezember werde von beiden Seiten erwogen. Der Kreml bestätigte das 45-minütige Gespräch. Präsident Selenskyj erklärte auf Telegram, die Ukraine unterstütze den Vorschlag für alle drei Zeiträume. Zudem soll laut Trump ein Gefangenenaustausch von 3.404 Personen stattfinden. Die letzte flächendeckende Waffenruhe im Mai war laut tagesschau.de von gegenseitigen Verstößen überschattet (tagesschau.de, 11.12.2026).",
+    "SPD: Lars Klingbeil kandidiert auf dem Parteitag im Januar nicht erneut für den Vorsitz. Das sagte der Vizekanzler laut tagesschau.de in einem Instagram-Video; er bleibe Vizekanzler und Finanzminister. Zuvor hatten Ex-Arbeitsminister Hubertus Heil und Mecklenburg-Vorpommerns Regierungschefin Manuela Schwesig ihre Kandidaturen öffentlich gemacht, Schwesig will Teil einer Doppelspitze sein. Der Parteitag findet in Bremen statt (tagesschau.de, 11.12.2026).",
+    "Wohngeld: Der Bundestag hat mit den Stimmen von Union und SPD beschlossen, die turnusmäßige Wohngelderhöhung zum 1. Januar 2027 einmalig auszusetzen. Laut Bauministerium spart der Staat dadurch 331 Millionen Euro. Geplante Kürzungen von bis zu 1,5 Milliarden Euro jährlich waren nach Protesten der Sozialverbände bereits zurückgenommen worden. Nach Angaben des Statistischen Bundesamtes bezogen Ende 2025 rund 1,3 Millionen Haushalte Wohngeld, im Schnitt 296 Euro im Monat. Der Bundesrat muss noch zustimmen und tagt am 18. Dezember zum letzten Mal in diesem Jahr (tagesschau.de, 11.12.2026).",
+    "Heute: Laut dpa-AFX-Vorschau stehen für Samstag und Sonntag keine größeren Termine an.",
+    "Diese Woche: Am Montag um 10.30 Uhr veröffentlicht das Ifo-Institut seine Konjunkturprognose, parallel läuft der G20-Gipfel unter US-Präsidentschaft. Am Dienstag entscheidet um 12 Uhr der Bundesgerichtshof zu Corona-Masken-Lieferungen. Am Donnerstag folgen um 9.30 Uhr das Urteil im Prozess gegen Ex-Verkehrsminister Andreas Scheuer zur gescheiterten Pkw-Maut und um 14.15 Uhr der Zinsentscheid der EZB (dpa-AFX, 11.12.2026).",
+    "Zahl des Tages: 70. So viele Vorfälle gegen islamische Gotteshäuser in den USA hat die Organisation CAIR nach eigenen Angaben in diesem Jahr dokumentiert, 2025 waren es 33 (tagesschau.de, 12.12.2026).",
+    "Das Briefing gibt es auch als Story auf Instagram."
+   ]
+  },
+  "abend": null,
+  "karussells": [],
+  "storys": [
+   {
+    "zusatz": true,
+    "art": "nachricht",
+    "typ": "betrifft",
+    "band": "Briefing",
+    "label": "Gestern und zuletzt",
+    "titel": "Was am Freitag wichtig war",
+    "punkte": [
+     {
+      "kopf": "Moschee-Angriff",
+      "text": "Laut Polizei tötet ein 19-Jähriger vor einer Moschee in Milwaukee eine Person, gezielter Angriff auf Muslime."
+     },
+     {
+      "kopf": "Ukraine",
+      "text": "Putin sagt laut Trump Feuerpausen zu (31.12. bis 2.1., 6. bis 8.1.); Selenskyj stimmt zu."
+     },
+     {
+      "kopf": "SPD-Spitze",
+      "text": "Klingbeil tritt laut Tagesschau im Januar nicht erneut an; Schwesig und Heil kandidieren."
+     },
+     {
+      "kopf": "Wohngeld",
+      "text": "Bundestag setzt Erhöhung 2027 aus, spart laut Bauministerium 331 Mio. Euro; Bundesrat am 18.12."
+     }
+    ],
+    "quelle": "tagesschau.de, spiegel.de, 11./12.12.2026"
+   }
+  ]
+ },
+ {
   "datum": "2026-12-11",
   "morgen": {
    "titel": "Morning Briefing",
