@@ -2,20 +2,8 @@
    Format: {z: Zeitpunkt der Quelle (ISO), t: Meldung in einem Satz, q: Quelle, u: Link}.
    Meldungen, die älter als 24 Stunden sind, blendet die Startseite von selbst aus. stand = letzte Durchsicht. */
 window.TICKER = {
- "stand": "2026-12-12T05:54:00+01:00",
+ "stand": "2026-12-12T21:27:00+01:00",
  "items": [
-  {
-   "z": "2026-12-11T14:47:00+01:00",
-   "t": "Der Bundestag setzt die Wohngelderhöhung zum 1. Januar 2027 einmalig aus, laut Bauministerium spart der Staat 331 Millionen Euro",
-   "q": "tagesschau.de",
-   "u": "https://www.tagesschau.de/inland/wohngeld-reform-bundestag-100.html"
-  },
-  {
-   "z": "2026-12-11T19:45:00+01:00",
-   "t": "SPD-Chef Lars Klingbeil kandidiert auf dem Parteitag im Januar nicht erneut für den Vorsitz",
-   "q": "tagesschau.de",
-   "u": "https://www.tagesschau.de/inland/klingbeil-spd-vorsitz-100.html"
-  },
   {
    "z": "2026-12-11T22:31:00+01:00",
    "t": "Putin stimmt laut Trump zwei befristeten Feuerpausen zu, Selenskyj unterstützt den Vorschlag",
@@ -29,10 +17,16 @@ window.TICKER = {
    "u": "https://www.tagesschau.de/ausland/amerika/milwaukee-islamisches-zentrum-schuesse-100.html"
   },
   {
-   "z": "2026-12-12T05:00:00+01:00",
-   "t": "Bei Cyberangriffen auf Ryanair, Wizz Air und Jet2 werden laut Firmenangaben und Medienbericht Daten von mehr als 575.000 Passagieren gestohlen",
-   "q": "tagesschau.de",
-   "u": "https://www.tagesschau.de/wirtschaft/unternehmen/ryanair-wizzair-cyberangriff-100.html"
+   "z": "2026-12-12T08:50:00+01:00",
+   "t": "Laut Kreml-Berater Uschakow fand das Telefonat Putins mit Trump auf russische Initiative statt; geplant ist ein Gefangenenaustausch von 3.404 Personen",
+   "q": "dpa-AFX via finanzen.at",
+   "u": "https://www.finanzen.at/nachrichten/aktien/roundup-ukraine-krieg-feuerpausen-ueber-die-feiertage-1036838875"
+  },
+  {
+   "z": "2026-12-12T19:34:00+01:00",
+   "t": "Laut Campact demonstrieren bundesweit rund 130.000 Menschen gegen die Wahl des ersten AfD-Ministerpräsidenten in Sachsen-Anhalt, die Polizei nennt in Hamburg mehr als 20.000",
+   "q": "dpa-AFX via ARIVA.DE",
+   "u": "https://ariva.de/news/roundup-zehntausende-protestieren-gegen-afd-regierung-12239481"
   }
  ]
 };

@@ -24,7 +24,36 @@ window.BRIEFINGS = [
     "Das Briefing gibt es auch als Story auf Instagram."
    ]
   },
-  "abend": null,
+  "abend": {
+   "titel": "Tagesrückblick",
+   "audio": null,
+   "dauer": null,
+   "themen": [
+    "Sachsen-Anhalt: Bundesweit Proteste gegen den ersten AfD-Ministerpräsidenten, Merz verweist auf das laufende Gerichtsverfahren",
+    "Ukraine: Feuerpausen und Gefangenenaustausch, der Kreml schildert den Anstoß anders als Trump"
+   ],
+   "text": [
+    "Guten Abend. Hier ist dein Tagesrückblick von DoytschlandTv, Samstag, 12. Dezember.",
+    "Sachsen-Anhalt: In mehreren deutschen Städten sind am Samstag Menschen gegen die Wahl von Ulrich Siegmund (AfD) zum Ministerpräsidenten von Sachsen-Anhalt auf die Straße gegangen. Siegmund war am Dienstag gewählt worden und ist damit der erste AfD-Ministerpräsident in Deutschland. Er erhielt 44 Stimmen, fünf mehr, als die AfD Sitze hat; wer die zusätzlichen Stimmen abgab, ist wegen der geheimen Wahl unbekannt. Der Landesverfassungsschutz stuft die AfD in Sachsen-Anhalt als gesichert rechtsextremistisch ein. Das Kampagnennetzwerk Campact sprach von bundesweit rund 130.000 Teilnehmern. In Hamburg zählte die Polizei mehr als 20.000 Menschen, in München 5.000 bis 6.000. In Berlin nannte die Polizei höchstens etwa 8.000, Campact etwa 30.000. Campact fordert, dass Bundesregierung, Bundestag und Bundesrat die Prüfung eines AfD-Verbots auf den Weg bringen. Kanzler und CDU-Chef Friedrich Merz verweist auf ein laufendes Verfahren am Verwaltungsgericht Köln, die mündliche Verhandlung ist am 10. März; bis dahin werde die Regierung keine weiteren Schritte zu einem Verbotsverfahren unternehmen. Unsere Einordnung: Dass eine Partei, die ein Landesverfassungsschutz als gesichert rechtsextremistisch einstuft, nun einen Regierungschef stellt, ist ein Einschnitt; friedlicher Protest und die gerichtliche Klärung sind dafür die richtigen Wege (dpa-AFX, 12.12.2026).",
+    "Ukraine: Zum Morning Briefing gibt es neue Angaben. US-Präsident Donald Trump hatte nach Telefonaten mit Wladimir Putin und Wolodymyr Selenskyj Feuerpausen vom 31. Dezember bis 2. Januar und vom 6. bis 8. Januar verkündet. Laut Putins außenpolitischem Berater Juri Uschakow dauerte das Gespräch etwa 45 Minuten und fand auf russische Initiative statt; Putin habe Waffenruhen zu Neujahr und zum orthodoxen Weihnachtsfest vorgeschlagen. Selenskyj nannte darüber hinaus den 24. bis 26. Dezember als diskutierten Zeitraum, insgesamt neun Tage. Geplant ist ein Gefangenenaustausch von 3.404 Personen, je 1.702 von jeder Seite; Selenskyj sprach vom größten Austausch des Krieges. Laut Uschakow schlug Putin Dienstag und Mittwoch dafür vor, der US-Sondergesandte Steve Witkoff nannte auf X die kommende Woche. Es sind Ankündigungen und Vorschläge der Beteiligten; umgesetzt ist bislang nichts (dpa-AFX, 12.12.2026, 8.50 Uhr).",
+    "Morgen: Am Sonntag sind laut dpa-AFX-Wochenvorschau keine größeren Termine angesetzt. Am Montag veröffentlicht das Ifo-Institut um 10.30 Uhr seine Konjunkturprognose, die EZB stellt um 17.30 Uhr mit Präsidentin Christine Lagarde das Design neuer Euro-Banknoten vor. Zudem beginnt der G20-Gipfel unter US-Präsidentschaft, und in Brüssel treffen sich die EU-Außenminister (dpa-AFX, 11.12.2026).",
+    "Das war der Tagesrückblick. Zu jedem Thema gibt es ein Karussell auf Instagram und TikTok und die ausführliche Fassung auf unserer Website. Einen guten Abend wünscht dir DoytschlandTv."
+   ],
+   "quellen": [
+    {
+     "titel": "dpa-AFX via ARIVA.DE, 12.12.2026"
+    },
+    {
+     "titel": "dpa-AFX via finanzen.at, 12.12.2026"
+    },
+    {
+     "titel": "ORF.at, 8.12.2026"
+    },
+    {
+     "titel": "dpa-AFX Tagesvorschau und Wochenvorschau, 11.12.2026"
+    }
+   ]
+  },
   "karussells": [],
   "storys": [
    {
