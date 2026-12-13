@@ -1,5 +1,62 @@
 window.BRIEFINGS = [
  {
+  "datum": "2026-12-13",
+  "morgen": {
+   "titel": "Morning Briefing",
+   "audio": null,
+   "dauer": null,
+   "themen": [
+    "Serbien: Laut Regierung sterben bei Explosionen in einer Munitionsfabrik bei Belgrad mindestens elf Menschen, fast 1.800 werden verletzt; die Ursache ist unklar",
+    "Belgien: Die Regierung von Premier De Wever tritt nach gescheiterten Haushaltsverhandlungen zurück, König Philippe nimmt den Rücktritt an",
+    "AfD-Proteste: Laut Campact demonstrieren bundesweit rund 130.000 Menschen nach der Wahl von Ulrich Siegmund zum Ministerpräsidenten in Sachsen-Anhalt",
+    "Cyberangriffe: Laut Ryanair und Medienberichten sind Daten von mehr als 575.000 Fluggästen von Ryanair, Wizz Air und Jet2 erbeutet worden",
+    "Heute: Sitzung des serbischen Sicherheitsrats; Montag Ifo-Konjunkturprognose und G20-Gipfel, Donnerstag EZB-Zinsentscheid"
+   ],
+   "text": [
+    "Guten Morgen. Hier ist dein Morning Briefing von DoytschlandTv für Sonntag, den 13. Dezember.",
+    "Serbien: Bei einer Serie schwerer Explosionen in der Sprengstofffabrik Prva Iskra nahe Belgrad sind laut Regierung mindestens elf Menschen getötet worden, fast 1.800 wurden verletzt. Die erste Explosion ereignete sich am Samstag kurz nach 3 Uhr in einer Anlage zum Trocknen von Sprengstoff; der Ort Baric ist laut Katastrophenschutz größtenteils zerstört. Die Ursache ist unklar. Verteidigungsminister Bratislav Gasic schließt Sabotage nicht aus, Präsident Aleksandar Cupic bat darum, von Spekulationen abzusehen. Seit heute gilt eine dreitägige Staatstrauer, die Sonderstaatsanwaltschaft für organisiertes Verbrechen ermittelt (tagesschau.de, 12./13.12.2026).",
+    "Belgien: Die Regierung von Premier Bart De Wever ist nach gescheiterten Haushaltsverhandlungen zurückgetreten. König Philippe nahm das Rücktrittsangebot an, die Regierung bleibt geschäftsführend im Amt. Die Fünf-Parteien-Koalition konnte sich nicht auf den Haushalt 2027 einigen; im Kern ging es um ein Sparpaket von rund zehn Milliarden Euro bis 2029, De Wever nannte zuletzt wegen steigender Zinsen und Inflation 13 Milliarden Euro. Ob es Neuwahlen gibt, ist offen; nach einer Auflösung des Parlaments müsste innerhalb von 40 Tagen gewählt werden (tagesschau.de, 12.12.2026).",
+    "AfD-Proteste: Nach der Wahl von Ulrich Siegmund zum ersten AfD-Ministerpräsidenten in Sachsen-Anhalt haben bundesweit Zehntausende demonstriert. Die Kampagnenorganisation Campact nannte rund 130.000 Teilnehmende in 40 Städten. Aufgerufen hatte die Initiative PRÜF, die sich für die Prüfung eines möglichen Verbotsverfahrens beim Bundesverfassungsgericht einsetzt. In Hamburg zählte die Polizei etwa 25.000 Menschen, in Berlin etwa 8.000; die Veranstalter nennen deutlich höhere Zahlen. Die Proteste blieben laut tagesschau.de meist friedlich (tagesschau.de, 12.12.2026).",
+    "Cyberangriffe: Laut Firmenangaben und einem Medienbericht wurden persönliche Daten von mehr als 575.000 Passagieren von Ryanair, Wizz Air und Jet2 gestohlen. Bei Ryanair und Jet2 war laut Ryanair der Zahlungsdienstleister Apexx betroffen; erbeutet wurden Namen, Kontaktdaten und Buchungsnummern, nach Angaben von Ryanair keine Zahlungsinformationen. Wizz Air meldete unbefugte Zugriffe auf Kundenkonten und rät zum Passwortwechsel. Wer hinter den Angriffen steckt, ist unklar (tagesschau.de, 12.12.2026).",
+    "Heute: Laut Präsident Cupic tagt in Serbien der Nationale Sicherheitsrat; in Deutschland stehen laut dpa-AFX-Vorschau keine größeren Termine an.",
+    "Diese Woche: Am Montag um 10.30 Uhr veröffentlicht das Ifo-Institut seine Konjunkturprognose, die EU-Außenminister treffen sich in Brüssel, und der G20-Gipfel unter US-Präsidentschaft beginnt (14./15. Dezember). Am Donnerstag folgen der Zinsentscheid der EZB mit neuen Projektionen und das Ifo-Geschäftsklima; am Donnerstag und Freitag tagt der EU-Gipfel (dpa-AFX, 11.12.2026; LBBW, 12.12.2026).",
+    "Zahl des Tages: 575.000. So viele Fluggäste von Ryanair, Wizz Air und Jet2 sind laut Firmenangaben und einem Medienbericht von Datendiebstählen betroffen (tagesschau.de, 12.12.2026).",
+    "Das Briefing gibt es auch als Story auf Instagram."
+   ]
+  },
+  "abend": null,
+  "karussells": [],
+  "storys": [
+   {
+    "zusatz": true,
+    "art": "nachricht",
+    "typ": "betrifft",
+    "band": "Briefing",
+    "label": "Gestern und zuletzt",
+    "titel": "Was am Samstag wichtig war",
+    "punkte": [
+     {
+      "kopf": "Serbien",
+      "text": "Laut Regierung mindestens elf Tote, fast 1.800 Verletzte; Ursache unklar, drei Tage Staatstrauer."
+     },
+     {
+      "kopf": "Belgien",
+      "text": "Regierung De Wever tritt nach gescheitertem Sparpaket zurück; König Philippe nimmt an."
+     },
+     {
+      "kopf": "AfD-Proteste",
+      "text": "Laut Campact rund 130.000 Menschen in 40 Städten; Polizei zählt in Hamburg etwa 25.000."
+     },
+     {
+      "kopf": "Airline-Daten",
+      "text": "Laut Firmen und Bericht Daten von über 575.000 Fluggästen von Ryanair, Wizz Air, Jet2 gestohlen."
+     }
+    ],
+    "quelle": "tagesschau.de, 12./13.12.2026"
+   }
+  ]
+ },
+ {
   "datum": "2026-12-12",
   "morgen": {
    "titel": "Morning Briefing",
