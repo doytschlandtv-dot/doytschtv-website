@@ -24,7 +24,46 @@ window.BRIEFINGS = [
     "Das Briefing gibt es auch als Story auf Instagram."
    ]
   },
-  "abend": null,
+  "abend": {
+   "titel": "Tagesrückblick",
+   "audio": null,
+   "dauer": null,
+   "themen": [
+    "Serbien: Zahl der Toten nach den Explosionen in der Munitionsfabrik steigt laut ORF auf 13, die Ursache bleibt unklar",
+    "Sachsen-Anhalt: Bundesministerin Prien nennt die Wahl des AfD-Ministerpräsidenten Siegmund bei einem Besuch in Auschwitz laut epd eine Schande",
+    "G20: Laut Trump soll Putin dem Gipfel in Miami per Video zugeschaltet werden, Moskau bestätigte das zunächst nicht",
+    "Gasspeicher: Laut Bericht nur rund 45 Prozent gefüllt, die Grünen-Chefin Brantner kritisiert die Bundesregierung"
+   ],
+   "text": [
+    "Guten Abend. Hier ist dein Tagesrückblick von DoytschlandTv, Sonntag, 13. Dezember.",
+    "Serbien: Nach den Explosionen in der Munitionsfabrik Prva Iskra bei Belgrad ist die Zahl der Todesopfer auf 13 gestiegen, mehr als 1.800 Menschen wurden verletzt. Im Morning Briefing hatten wir noch von mindestens elf Toten berichtet; die Zahl hat sich damit geändert. Präsident Aleksandar Cupic kündigte nach einer Sitzung des obersten Sicherheitsrats an, die Sicherheitsvorkehrungen an allen Militär- und Rüstungsanlagen zu verstärken. Es gilt eine dreitägige Staatstrauer. Die Ursache ist weiterhin unklar, Sabotage wird laut ORF nicht ausgeschlossen; belegt ist das bislang nicht (ORF, 13.12.2026; ZDFheute, 13.12.2026).",
+    "Sachsen-Anhalt: Bundesfamilienministerin Karin Prien von der CDU hat die Wahl von Ulrich Siegmund von der AfD zum Ministerpräsidenten bei einem Besuch in Auschwitz scharf verurteilt. Laut epd sagte sie der Süddeutschen Zeitung, die Wahl sei eine Schande für unser Land. Zugleich nannte sie es zynisch, dass AfD-Chefin Alice Weidel die AfD als letzte Schutzmacht jüdischen Lebens bezeichnet hat. Der Landesverband wird laut epd vom Verfassungsschutz als gesichert rechtsextrem eingestuft. Gestern hatten laut Campact bundesweit rund 130.000 Menschen gegen die Wahl demonstriert. Unsere Einordnung: Der Streit über Erinnerungspolitik sollte an belegten Positionen und am Abstimmungsverhalten der AfD geführt werden, nicht an Personen (epd, 13.12.2026).",
+    "G20: Am Montag und Dienstag treffen sich in Miami Staats- und Regierungschefs und hochrangige Vertreter aus 35 Ländern, darunter laut Keystone-SDA Chinas Staatschef Xi Jinping, Bundeskanzler Friedrich Merz und Frankreichs Präsident Emmanuel Macron. Präsident Trump sagte, Wladimir Putin werde per Zoom zugeschaltet, Außenminister Sergej Lawrow sei vor Ort. Aus Moskau gab es zunächst keine Bestätigung. Die Ukraine ist nicht eingeladen, Südafrika wurde laut Bericht von Trump ausgeschlossen (nau.ch/Keystone-SDA, 13.12.2026).",
+    "Gasspeicher: Die deutschen Speicher sind laut dts-Meldung rund 45 Prozent gefüllt, der NDR nennt 46 Prozent. Die Grünen-Vorsitzende Franziska Brantner sagte dem Kölner Stadt-Anzeiger, die Speicher seien so leer wie noch nie um diese Jahreszeit, und machte Wirtschaftsministerin Katherina Reiche dafür verantwortlich. Die Bundesnetzagentur bewertet die Versorgung laut der Meldung als stabil. Eine Stellungnahme der Regierung lag in den gelesenen Quellen nicht vor (dts, 13.12.2026).",
+    "Morgen: Am Montag, 14. Dezember, beginnt der G20-Gipfel in Miami, die EU-Außenminister treffen sich in Brüssel, das Ifo-Institut veröffentlicht um 10.30 Uhr seine Konjunkturprognose, und um 17.30 Uhr stellt die EZB mit Präsidentin Christine Lagarde das Design neuer Euro-Banknoten vor (dpa-AFX Tagesvorschau, 11.12.2026).",
+    "Das war der Tagesrückblick. Zu jedem Thema gibt es ein Karussell auf Instagram und TikTok und die ausführliche Fassung auf unserer Website. Einen guten Abend wünscht dir DoytschlandTv."
+   ],
+   "quellen": [
+    {
+     "titel": "ORF, 13.12.2026"
+    },
+    {
+     "titel": "ZDFheute, 13.12.2026"
+    },
+    {
+     "titel": "epd, 13.12.2026"
+    },
+    {
+     "titel": "nau.ch/Keystone-SDA, 13.12.2026"
+    },
+    {
+     "titel": "dts über ad-hoc-news.de, 13.12.2026"
+    },
+    {
+     "titel": "dpa-AFX Tagesvorschau, 11.12.2026"
+    }
+   ]
+  },
   "karussells": [],
   "storys": [
    {
