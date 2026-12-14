@@ -1,5 +1,62 @@
 window.BRIEFINGS = [
  {
+  "datum": "2026-12-14",
+  "morgen": {
+   "titel": "Morning Briefing",
+   "audio": null,
+   "dauer": null,
+   "themen": [
+    "G20 Miami: Laut dpa beginnt der Gipfel in Trumps Resort Doral; Merz ist angereist, Putin wird per Video zugeschaltet, Selenskyj ist nicht eingeladen",
+    "SPD: Laut dpa nominiert der Arbeitnehmerflügel AfA einstimmig Hubertus Heil als Co-Vorsitzenden neben Manuela Schwesig; Parteitag im Januar",
+    "China: Laut Xinhua sterben bei einem Erdbeben der Stärke 5,8 in Gansu und Ningxia mindestens 39 Menschen, 88 werden verletzt",
+    "Sachsen-Anhalt: Laut Handelsblatt hält Unternehmer Theo Müller nach dem Treffen mit Ministerpräsident Siegmund an der Schließung des Werks Rogätz mit 160 Stellen fest",
+    "Heute: Ifo-Konjunkturprognose um 10.30 Uhr, G20-Gipfel in Miami, EU-Außenminister in Brüssel; Donnerstag EZB-Zinsentscheid"
+   ],
+   "text": [
+    "Guten Morgen. Hier ist dein Morning Briefing von DoytschlandTv für Montag, den 14. Dezember.",
+    "G20 in Miami: Der Gipfel läuft am Montag und Dienstag im Trump National Doral Miami; das Galadinner ist laut dpa in Mar-a-Lago. Bundeskanzler Friedrich Merz ist am Sonntag angekommen, ebenso von der Leyen, Costa, Macron und der britische Premier Andy Burnham. Wladimir Putin wird laut dpa per Video zugeschaltet, vor Ort vertritt ihn Außenminister Lawrow; Wolodymyr Selenskyj wurde von Trump nicht eingeladen. Schwerpunkte sind Wachstum, Deregulierung, Energie und Technologie, die Abschlusserklärung dürfte laut dpa dünn ausfallen. Der US-chinesische Handelsfrieden läuft am 10. Januar aus (dpa/Handelsblatt, 14.12.2026).",
+    "SPD: Der Arbeitnehmerflügel AfA hat laut dpa den früheren Arbeitsminister Hubertus Heil einstimmig als Co-Vorsitzenden neben Manuela Schwesig nominiert. Schwesig war am Samstag einstimmig vom Präsidium und Parteivorstand für eine Doppelspitze nominiert worden. Widerstand gegen Heil gibt es laut mehreren Medien vor allem im Landesverband NRW; einige Oberbürgermeister unterstützen Burkhard Jung, der sich nicht offiziell erklärt hat. Der Parteitag ist im Januar 2027 (dpa/ad-hoc-news, 14.12.2026).",
+    "China: Bei einem Erdbeben im Nordwesten Chinas sind laut Xinhua unter Berufung auf örtliche Behörden mindestens 39 Menschen gestorben, 37 in Gansu und 2 in Ningxia. Laut CCTV wurden allein in Gansu 88 Menschen verletzt. Die chinesische Erdbebenwarte gibt die Stärke mit 5,8 an, der US Geological Survey mit 5,4; das Epizentrum lag im Kreis Huining in zehn Kilometern Tiefe (ZDFheute, Al Jazeera, 14.12.2026).",
+    "Sachsen-Anhalt: Ministerpräsident Ulrich Siegmund (AfD) hat Unternehmer Theo Müller am Sonntag nicht umstimmen können. Das Werk der Unternehmensgruppe in Rogätz mit 160 Arbeitsplätzen schließt laut Handelsblatt im September 2027; Müller will gemeinsam mit dem Wirtschaftsministerium einen Investor suchen. Die Gruppe nennt laut dpa eine nicht wettbewerbsfähige Kostenstruktur und hohen Investitionsbedarf (Handelsblatt, 13.12.2026).",
+    "Heute: Das Ifo-Institut veröffentlicht um 10.30 Uhr seine Konjunkturprognose, um 17.30 Uhr stellt die EZB das Design neuer Euro-Banknoten vor, die EU-Außenminister treffen sich in Brüssel, und der G20-Gipfel geht weiter (dpa-AFX, 11.12.2026).",
+    "Diese Woche: Am Dienstag erwartet das ZEW die Konjunkturerwartungen (11 Uhr), der BGH entscheidet um 12 Uhr zu Corona-Masken-Lieferungen. Der EU-Gipfel wurde laut dpa-AFX auf einen Abendtermin am Mittwoch verkürzt. Am Donnerstag folgen die Ifo-Geschäftsklima-Zahlen um 10 Uhr, das geplante Urteil im Prozess gegen Andreas Scheuer (Pkw-Maut) um 9.30 Uhr und der EZB-Zinsentscheid um 14.15 Uhr (dpa-AFX, 11.12.2026).",
+    "Zahl des Tages: 85 Prozent. So viel der weltweiten Wirtschaftskraft stehen laut dpa für die G20-Staaten, die in Miami zusammenkommen (dpa/Handelsblatt, 14.12.2026).",
+    "Das Briefing gibt es auch als Story auf Instagram."
+   ]
+  },
+  "abend": null,
+  "karussells": [],
+  "storys": [
+   {
+    "zusatz": true,
+    "art": "nachricht",
+    "typ": "betrifft",
+    "band": "Briefing",
+    "label": "Gestern und zuletzt",
+    "titel": "Was am Sonntag wichtig war",
+    "punkte": [
+     {
+      "kopf": "G20 Miami",
+      "text": "Merz ist da, Putin kommt laut dpa per Video; Selenskyj wurde nicht eingeladen."
+     },
+     {
+      "kopf": "SPD-Spitze",
+      "text": "Arbeitnehmerflügel nominiert Heil neben Schwesig; Parteitag im Januar."
+     },
+     {
+      "kopf": "Erdbeben China",
+      "text": "Laut Xinhua mindestens 39 Tote in Gansu und Ningxia, Stärke 5,8."
+     },
+     {
+      "kopf": "Werk Rogätz",
+      "text": "Müller hält trotz Siegmund an Schließung fest; 160 Stellen betroffen."
+     }
+    ],
+    "quelle": "dpa, Handelsblatt, ZDFheute, 13./14.12.2026"
+   }
+  ]
+ },
+ {
   "datum": "2026-12-13",
   "morgen": {
    "titel": "Morning Briefing",
