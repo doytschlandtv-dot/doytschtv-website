@@ -2,37 +2,31 @@
    Format: {z: Zeitpunkt der Quelle (ISO), t: Meldung in einem Satz, q: Quelle, u: Link}.
    Meldungen, die älter als 24 Stunden sind, blendet die Startseite von selbst aus. stand = letzte Durchsicht. */
 window.TICKER = {
- "stand": "2026-12-14T05:49:00+01:00",
+ "stand": "2026-12-14T21:55:00+01:00",
  "items": [
   {
-   "z": "2026-12-13T20:42:00+01:00",
-   "t": "Unternehmer Theo Müller hält nach dem Treffen mit Ministerpräsident Siegmund an der Schließung des Werks Rogätz mit 160 Stellen fest und will einen Investor suchen",
-   "q": "Handelsblatt",
-   "u": "https://www.handelsblatt.com/politik/deutschland/afd-siegmund-scheitert-mit-rettungsversuch-fuer-muellermilch-werk/100277412.html"
-  },
-  {
-   "z": "2026-12-14T04:45:00+01:00",
-   "t": "Der G20-Gipfel beginnt laut dpa am Montag im Trump National Doral Miami; Schwerpunkte sind Wachstum, Deregulierung, Energie und Technologie",
+   "z": "2026-12-14T12:41:00+01:00",
+   "t": "Das Ifo-Institut senkt laut dpa seine Wachstumsprognose für 2026 auf 1,2 Prozent und erwartet für 2027 eine Inflation von 3,3 Prozent",
    "q": "dpa/ad-hoc-news.de",
-   "u": "https://www.ad-hoc-news.de/ausland/g20-gipfel-trump-empfaengt-staatschefs-im-eigenen-luxusresort/70669886"
+   "u": "https://www.ad-hoc-news.de/wirtschaft/ifo-senkt-wachstum-2026-auf-1-2-prozent/70670723"
   },
   {
-   "z": "2026-12-14T05:03:00+01:00",
-   "t": "Laut dpa wird Putin dem G20-Gipfel per Video zugeschaltet, Selenskyj wurde von Trump nicht eingeladen; Merz ist in Miami angekommen",
+   "z": "2026-12-14T13:59:00+01:00",
+   "t": "Die Mietrechtskommission empfiehlt laut Handelsblatt/dpa ein leichter durchsetzbares Bußgeld bei Mietwucher; bei der Mietpreisbremse gab es keine Einigung",
    "q": "Handelsblatt/dpa",
-   "u": "https://www.handelsblatt.com/politik/international/zu-gast-bei-trump-in-florida-europaeer-wollen-putin-bei-g20-gipfel-die-stirn-bieten/100277461.html"
+   "u": "https://www.handelsblatt.com/politik/deutschland/abschlussbericht-der-experten-mietwucher-bussgeld-soll-bald-leichter-durchzusetzen-sein/100277561.html"
   },
   {
-   "z": "2026-12-14T05:30:00+01:00",
-   "t": "Der SPD-Arbeitnehmerflügel AfA nominiert laut dpa einstimmig Hubertus Heil als Co-Vorsitzenden neben Manuela Schwesig",
-   "q": "dpa/ad-hoc-news.de",
-   "u": "https://www.ad-hoc-news.de/wirtschaft/spd-arbeitnehmerfluegel-will-heil-als-co-parteichef/70669959"
+   "z": "2026-12-14T17:40:00+01:00",
+   "t": "Beim G20-Gipfel in Miami schaltet sich Putin laut dpa-AFX per Video zu; Selenskyj wurde nicht eingeladen",
+   "q": "dpa-AFX/ARIVA.DE",
+   "u": "https://www.ariva.de/news/gesamt-roundup-europaeer-gegen-putin-bei-trumps-g20-gipfel-12240855"
   },
   {
-   "z": "2026-12-14T05:34:00+01:00",
-   "t": "Bei einem Erdbeben im Nordwesten Chinas sterben laut Xinhua mindestens 39 Menschen, laut CCTV werden 88 verletzt",
-   "q": "ZDFheute",
-   "u": "https://www.zdfheute.de/panorama/china-erdbeben-tote-nordwesten-100.html"
+   "z": "2026-12-14T20:33:00+01:00",
+   "t": "Merz sagt laut dpa, Putin spiele beim G20-Gipfel auf Zeit und blockiere mit neuen Vorwänden die Verhandlungen mit der Ukraine",
+   "q": "dpa/Yahoo News",
+   "u": "https://www.yahoo.com/news/world/articles/germanys-merz-criticizes-putins-brief-193339845.html"
   }
  ]
 };

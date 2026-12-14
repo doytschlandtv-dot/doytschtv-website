@@ -24,7 +24,44 @@ window.BRIEFINGS = [
     "Das Briefing gibt es auch als Story auf Instagram."
    ]
   },
-  "abend": null,
+  "abend": {
+   "titel": "Tagesrückblick",
+   "audio": null,
+   "dauer": null,
+   "themen": [
+    "G20 in Miami: Putin spricht per Video, Merz wirft ihm laut dpa Verzögerungstaktik vor, Selenskyj ist nicht eingeladen",
+    "Ifo senkt Wachstumsprognose 2026 auf 1,2 Prozent, für 2027 werden 3,3 Prozent Inflation erwartet",
+    "Mietrechtskommission legt Abschlussbericht vor: Bußgeld bei Mietwucher soll leichter durchsetzbar werden, bei der Mietpreisbremse gibt es keine Einigung"
+   ],
+   "text": [
+    "Guten Abend. Hier ist dein Tagesrückblick von DoytschlandTv, Montag, 14. Dezember.",
+    "G20 in Miami: Am ersten Gipfeltag fand laut dpa-AFX am Vormittag Ortszeit die erste Arbeitssitzung mit Bundeskanzler Friedrich Merz und rund 30 weiteren Staats- und Regierungschefs statt, Thema war Wachstum und Deregulierung. Wladimir Putin schaltete sich per Video zu. Kremlsprecher Dmitri Peskow sagte laut dpa-AFX, eine Teilnahme an der Diskussion sei nicht vorgesehen. Merz sagte laut dpa, Putin spiele auf Zeit und habe neue Vorwände vorgebracht, die Verhandlungen mit der Ukraine blockierten; man warte darauf, dass Russland an den Tisch komme. Das sind Aussagen des Kanzlers, keine unabhängig geprüften Feststellungen. Wolodymyr Selenskyj wurde von Gastgeber Donald Trump nicht eingeladen, was laut dpa-AFX die Europäer verärgerte. Am Vorabend hatte Merz laut Bundesregierung Chinas Staatschef Xi Jinping auf die Aussichtslosigkeit des Krieges hingewiesen. Unsere Einordnung: Über einen Krieg zu beraten, ohne den angegriffenen Staat einzuladen, ist mit dem Gedanken der Selbstbestimmung schwer vereinbar. Der Gipfel endet am Dienstag (dpa-AFX, 14.12.2026; dpa/Yahoo News, 14.12.2026).",
+    "Konjunktur: Das Ifo-Institut hat seine Prognose gesenkt. Für 2026 erwartet es laut dpa ein Wirtschaftswachstum von 1,2 Prozent, 0,2 Punkte weniger als im Herbst. Für 2027 sind es 1,1 Prozent, für 2028 0,7 Prozent. Die Inflation soll 2027 auf 3,3 Prozent steigen und 2028 bei 2,6 Prozent liegen. Als Gründe nennt das Institut hohe Energiepreise, die den privaten Konsum schwach halten, sowie Niedrigwasser auf Wasserstraßen wie dem Rhein. Die Zahl der Erwerbstätigen soll 2026 um 210.000 und 2027 um 90.000 sinken; eine Besserung am Arbeitsmarkt erwartet das Ifo erst 2028 (dpa/ad-hoc-news, 14.12.2026).",
+    "Mietrecht: Die Mietrechtskommission hat Justizministerin Stefanie Hubig (SPD) ihren Abschlussbericht übergeben. Laut Handelsblatt/dpa soll ein Bußgeld wegen Mietwucher künftig ohne den Nachweis möglich sein, dass der Vermieter eine Notlage ausnutzt; zugleich steigt die Schwelle von mehr als 20 auf mehr als 30 Prozent über der ortsüblichen Vergleichsmiete, die Höchstsumme von 50.000 Euro bleibt. Beim Eigenbedarf soll die Wohnung Lebensmittelpunkt des Vermieters werden. Bei der Mietpreisbremse konnte sich die Kommission nicht auf zusätzliche Bußgelder einigen. Mieterverbände, DGB und VdK fordern sie, Vermieterverbände lehnen sie ab. Hubig hätte sich laut Bericht schärfere Regeln gewünscht und will Anfang 2027 einen Gesetzentwurf vorlegen. Die Linke nennt die 30-Prozent-Schwelle laut t-online inakzeptabel. Unsere Einordnung: Mit der offenen Frage der Mietpreisbremse bleibt ein zentraler Punkt des Mieterschutzes ungeklärt (Handelsblatt/dpa, 14.12.2026; t-online, 14.12.2026).",
+    "Morgen: Um 11 Uhr erwartet das ZEW die Konjunkturerwartungen, um 12 Uhr entscheidet der Bundesgerichtshof im Streit um Corona-Masken-Lieferungen, um 13.30 Uhr beginnt in Zwickau die zweite Tarifrunde bei Volkswagen. In Brüssel tagt der EU-Rat für Allgemeine Angelegenheiten, in Miami geht der G20-Gipfel zu Ende (dpa-AFX Tagesvorschau, 14.12.2026).",
+    "Das war der Tagesrückblick. Zu jedem Thema gibt es ein Karussell auf Instagram und TikTok und die ausführliche Fassung auf unserer Website. Einen guten Abend wünscht dir DoytschlandTv."
+   ],
+   "quellen": [
+    {
+     "titel": "dpa-AFX/ARIVA, 14.12.2026"
+    },
+    {
+     "titel": "dpa/Yahoo News, 14.12.2026"
+    },
+    {
+     "titel": "dpa/ad-hoc-news, 14.12.2026"
+    },
+    {
+     "titel": "Handelsblatt/dpa, 14.12.2026"
+    },
+    {
+     "titel": "t-online, 14.12.2026"
+    },
+    {
+     "titel": "dpa-AFX Tagesvorschau (ARIVA), 14.12.2026"
+    }
+   ]
+  },
   "karussells": [],
   "storys": [
    {
