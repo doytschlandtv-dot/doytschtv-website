@@ -2,31 +2,31 @@
    Format: {z: Zeitpunkt der Quelle (ISO), t: Meldung in einem Satz, q: Quelle, u: Link}.
    Meldungen, die älter als 24 Stunden sind, blendet die Startseite von selbst aus. stand = letzte Durchsicht. */
 window.TICKER = {
- "stand": "2026-12-14T21:55:00+01:00",
+ "stand": "2026-12-15T05:49:00+01:00",
  "items": [
   {
-   "z": "2026-12-14T12:41:00+01:00",
-   "t": "Das Ifo-Institut senkt laut dpa seine Wachstumsprognose für 2026 auf 1,2 Prozent und erwartet für 2027 eine Inflation von 3,3 Prozent",
+   "z": "2026-12-14T16:37:00+01:00",
+   "t": "Das russische Verteidigungsministerium kündigt laut dpa Feuerpausen um Weihnachten, Neujahr und das orthodoxe Weihnachtsfest an; eine unabhängige Bestätigung nennt die Meldung nicht",
    "q": "dpa/ad-hoc-news.de",
-   "u": "https://www.ad-hoc-news.de/wirtschaft/ifo-senkt-wachstum-2026-auf-1-2-prozent/70670723"
+   "u": "https://www.ad-hoc-news.de/ausland/ukraine-krieg-russland-kuendigt-drei-feuerpausen-an/70671489"
   },
   {
-   "z": "2026-12-14T13:59:00+01:00",
-   "t": "Die Mietrechtskommission empfiehlt laut Handelsblatt/dpa ein leichter durchsetzbares Bußgeld bei Mietwucher; bei der Mietpreisbremse gab es keine Einigung",
-   "q": "Handelsblatt/dpa",
-   "u": "https://www.handelsblatt.com/politik/deutschland/abschlussbericht-der-experten-mietwucher-bussgeld-soll-bald-leichter-durchzusetzen-sein/100277561.html"
+   "z": "2026-12-15T02:54:00+01:00",
+   "t": "Die USA unterzeichnen in Miami laut AFP ein Handelsabkommen mit Indien; Indien will nach Angaben von Handelsbeauftragtem Greer in fünf Jahren Waren im Wert von 500 Milliarden Dollar kaufen",
+   "q": "AFP/Yahoo Finanzen",
+   "u": "https://de.finance.yahoo.com/nachrichten/usa-indien-unterzeichnen-miami-milliardenschweres-233117542.html"
   },
   {
-   "z": "2026-12-14T17:40:00+01:00",
-   "t": "Beim G20-Gipfel in Miami schaltet sich Putin laut dpa-AFX per Video zu; Selenskyj wurde nicht eingeladen",
-   "q": "dpa-AFX/ARIVA.DE",
-   "u": "https://www.ariva.de/news/gesamt-roundup-europaeer-gegen-putin-bei-trumps-g20-gipfel-12240855"
+   "z": "2026-12-15T03:30:00+01:00",
+   "t": "In Stockholm beginnt laut dpa der Prozess gegen einen 36-Jährigen, der an Anschlagsplänen auf Synagogen in Köln und Malmö beteiligt gewesen sein soll",
+   "q": "dpa/t-online",
+   "u": "https://www.t-online.de/nachrichten/panorama/kriminalitaet/id_101576970/terrorplaene-gegen-koelner-synagoge-prozess-in-schweden.html"
   },
   {
-   "z": "2026-12-14T20:33:00+01:00",
-   "t": "Merz sagt laut dpa, Putin spiele beim G20-Gipfel auf Zeit und blockiere mit neuen Vorwänden die Verhandlungen mit der Ukraine",
-   "q": "dpa/Yahoo News",
-   "u": "https://www.yahoo.com/news/world/articles/germanys-merz-criticizes-putins-brief-193339845.html"
+   "z": "2026-12-15T04:45:00+01:00",
+   "t": "Merz fordert beim G20-Gipfel laut dpa einen dauerhaften Waffenstillstand und bietet Russland eine Rückkehr in eine europäische Friedensordnung an",
+   "q": "dpa/Rhein-Zeitung",
+   "u": "https://www.rhein-zeitung.de/deutschland-welt/politik/merz-attackiert-russland-aber-streckt-auch-die-hand-aus_arid-4177764.html"
   }
  ]
 };

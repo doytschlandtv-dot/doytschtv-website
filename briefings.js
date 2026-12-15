@@ -1,5 +1,62 @@
 window.BRIEFINGS = [
  {
+  "datum": "2026-12-15",
+  "morgen": {
+   "titel": "Morning Briefing",
+   "audio": null,
+   "dauer": null,
+   "themen": [
+    "G20 Miami: Laut dpa fordert Merz eine dauerhafte Waffenruhe; Putin spricht per Video, Russland kündigt laut eigenem Verteidigungsministerium drei Feuerpausen an",
+    "Synagogen: Laut dpa beginnt in Stockholm der Prozess gegen einen 36-Jährigen wegen geplanter Anschläge auf Synagogen in Köln und Malmö",
+    "Handel: Laut AFP unterzeichnen die USA in Miami ein Handelsabkommen mit Indien; Indien will Waren im Wert von 500 Milliarden Dollar kaufen",
+    "China: Laut Xinhua sterben bei dem Erdbeben in Gansu und Ningxia mindestens 61 Menschen, 121 werden verletzt",
+    "Heute: ZEW-Konjunkturerwartungen um 11 Uhr, BGH zu Corona-Masken um 12 Uhr, VW-Tarifrunde in Zwickau; Donnerstag EZB-Zinsentscheid"
+   ],
+   "text": [
+    "Guten Morgen. Hier ist dein Morning Briefing von DoytschlandTv für Dienstag, den 15. Dezember.",
+    "G20 in Miami: Bundeskanzler Friedrich Merz hat laut dpa in einer Rede an den russischen Außenminister Sergej Lawrow, der Wladimir Putin vor Ort vertrat, einen dauerhaften Waffenstillstand und ernsthafte Verhandlungen gefordert. Er bot Russland an, als Teil einer europäischen Friedensordnung zurückzukehren. Putin war per Video zugeschaltet und zeigte sich verhandlungsbereit, machte einen Friedensplan aber davon abhängig, dass die Ukraine wählt und ein Referendum abhält. Wolodymyr Selenskyj war nicht eingeladen. Das russische Verteidigungsministerium kündigte nach eigenen Angaben Feuerpausen für den 24. und 25. Dezember, vom 31. Dezember bis 2. Januar und vom 6. bis 8. Januar an, sofern sich die Ukraine ebenfalls daran hält; eine unabhängige Bestätigung nennt die Meldung nicht (dpa, 15.12.2026; dpa/ad-hoc-news, 14.12.2026).",
+    "Synagogen: In Stockholm beginnt am Dienstag der Prozess gegen einen 36-jährigen Iraker mit Wohnsitz in Belgien. Laut der schwedischen Staatsanwaltschaft soll er an der Vorbereitung von Terroranschlägen auf Synagogen in Köln und Malmö beteiligt gewesen sein, die im Namen der Gruppe HAYI verübt werden sollten, die laut Bericht mit dem iranischen Regime in Verbindung gebracht wird. Der Prozess ist auf eine Woche angesetzt; es gilt die Unschuldsvermutung (dpa/t-online, 15.12.2026).",
+    "Handel: Die USA haben beim G20-Gipfel laut AFP ein Handelsabkommen mit Indien und eines mit Vietnam unterzeichnet. Nach Angaben des US-Handelsbeauftragten Jamieson Greer will Indien in fünf Jahren US-Energieprodukte, Flugzeuge, Technologieprodukte und Kohle im Wert von 500 Milliarden Dollar kaufen und Zölle auf US-Industriegüter senken oder abschaffen. Weitere Details nannten Trump und das Weiße Haus zunächst nicht (AFP, 14.12.2026).",
+    "China: Bei dem Erdbeben der Stärke 5,8 im Nordwesten des Landes sind laut Xinhua mindestens 61 Menschen gestorben, 59 in Gansu und 2 in Ningxia; mindestens 121 wurden verletzt. Schnee und vereiste Straßen erschwerten die Rettungsarbeiten (Tagesspiegel/dpa, 14.12.2026).",
+    "Heute: Das ZEW veröffentlicht um 11 Uhr die Konjunkturerwartungen, der Bundesgerichtshof entscheidet um 12 Uhr im Streit um Corona-Masken-Lieferungen, um 13.30 Uhr geht die Tarifrunde bei Volkswagen in Zwickau weiter, und der G20-Gipfel in Miami endet (dpa-AFX, 14.12.2026).",
+    "Diese Woche: Am Mittwoch findet der auf einen Abendtermin verkürzte EU-Gipfel statt. Am Donnerstag entscheidet der BGH um 8.45 Uhr zu KI-Trainingsdaten und Cookie-Haftung, um 9.30 Uhr ist das Urteil im Prozess gegen Andreas Scheuer zur Pkw-Maut geplant, der Ifo-Geschäftsklima-Index folgt um 10 Uhr und der EZB-Zinsentscheid um 14.15 Uhr. Am Freitag beginnt die erste Verhandlungsrunde für die nordwestdeutsche Stahlindustrie (dpa-AFX, 14.12.2026).",
+    "Zahl des Tages: 500 Milliarden Dollar. So viel will Indien laut dem US-Handelsbeauftragten in fünf Jahren in den USA einkaufen (AFP, 14.12.2026).",
+    "Das Briefing gibt es auch als Story auf Instagram."
+   ]
+  },
+  "abend": null,
+  "karussells": [],
+  "storys": [
+   {
+    "zusatz": true,
+    "art": "nachricht",
+    "typ": "betrifft",
+    "band": "Briefing",
+    "label": "Gestern und zuletzt",
+    "titel": "Was am Montag wichtig war",
+    "punkte": [
+     {
+      "kopf": "G20 Miami",
+      "text": "Merz fordert laut dpa dauerhafte Waffenruhe; Putin sprach per Video, Selenskyj war nicht eingeladen."
+     },
+     {
+      "kopf": "Synagogen-Prozess",
+      "text": "In Stockholm beginnt der Prozess um geplante Anschläge auf Synagogen in Köln und Malmö."
+     },
+     {
+      "kopf": "Handel USA-Indien",
+      "text": "Laut Trump Abkommen mit Indien; Indien will Waren für 500 Mrd. Dollar kaufen (AFP)."
+     },
+     {
+      "kopf": "Erdbeben China",
+      "text": "Laut Xinhua mindestens 61 Tote und 121 Verletzte in Gansu und Ningxia."
+     }
+    ],
+    "quelle": "dpa, AFP, t-online, Tagesspiegel, 14./15.12.2026"
+   }
+  ]
+ },
+ {
   "datum": "2026-12-14",
   "morgen": {
    "titel": "Morning Briefing",
