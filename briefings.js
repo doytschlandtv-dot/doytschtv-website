@@ -24,7 +24,46 @@ window.BRIEFINGS = [
     "Das Briefing gibt es auch als Story auf Instagram."
    ]
   },
-  "abend": null,
+  "abend": {
+   "titel": "Tagesrückblick",
+   "audio": null,
+   "dauer": null,
+   "themen": [
+    "Corona-Masken: BGH hebt Urteile gegen den Bund auf, entschieden ist noch nicht",
+    "ZEW-Konjunkturerwartungen sinken im Dezember auf 24,0 Punkte",
+    "G20 in Miami: Merz spricht Lawrow direkt an, keine konkreten Beschlüsse",
+    "VW: Zweite Tarifrunde in Zwickau endet ohne Einigung"
+   ],
+   "text": [
+    "Guten Abend. Hier ist dein Tagesrückblick von DoytschlandTv, Dienstag, 15. Dezember.",
+    "Corona-Masken: Der Bundesgerichtshof hat am Dienstag Urteile aufgehoben, mit denen der Bund zur Zahlung bestellter, aber verspätet gelieferter Schutzmasken verurteilt worden war. Laut ZDFheute sah der Vorsitzende Richter Ralph Bünger die Voraussetzungen eines relativen Fixgeschäfts erfüllt, anders als das Oberlandesgericht Köln. Die Fälle gehen dorthin zurück, das weitere Feststellungen treffen muss; fünf weitere Verfahren sind beim BGH anhängig. Laut ZDFheute gab es über 700 Zuschläge mit einem Volumen von mehr als 6,4 Milliarden Euro, der Bundesrechnungshof bemängelte später eine massive Überbeschaffung. Eine endgültige Entscheidung über Zahlungen ist damit nicht gefallen (ZDFheute, 15.12.2026).",
+    "Konjunktur: Die ZEW-Konjunkturerwartungen sind im Dezember auf 24,0 Punkte gefallen, nach 35,6 Punkten im November, ein Minus von 11,6 Punkten. Analysten hatten laut einer Reuters-Umfrage 30,8 Punkte erwartet. Die Lagebeurteilung sank um 4,9 Punkte auf minus 38,1 (ms-aktuell, 15.12.2026).",
+    "G20 in Miami: Zur Meldung aus dem Morning Briefing: Putin sprach laut Euronews bereits am Montag per Video. Bundeskanzler Merz warf ihm vor, auf Zeit zu spielen, und fragte Außenminister Lawrow im Plenum, wie viele weitere Soldaten Russland für den Krieg opfern wolle. Laut taz gab es keine konkreten Beschlüsse; die Abschlusserklärung lag zum Redaktionsschluss noch nicht vor. Selenskyj war weder eingeladen noch zugeschaltet. Die russischen Feuerpausen sind Eigenangaben des russischen Verteidigungsministeriums (Euronews, 15.12.2026; taz, 15.12.2026).",
+    "VW: Die zweite Tarifrunde in Zwickau endete laut Goldesel.de nach rund drei Stunden ohne Einigung. Laut IG-Metall-Verhandlungsführer Thorsten Gröger will VW auch über einen Weiterbetrieb der Werke Zwickau, Emden und Hannover sprechen, knüpft das aber an Bedingungen. Nach Angaben des Berichts fordert VW Nullrunden für 2027 und 2028 und Einschnitte bei Zulagen, die IG Metall verlangt 5 Prozent mehr Entgelt. Die Friedenspflicht endet am 31. Dezember, die nächste Runde ist für den 7. Januar angesetzt. Die Quelle weist aus, teilweise KI-gestützt erstellt zu sein; die Überschrift deckt sich mit der Freien Presse (Goldesel.de, 15.12.2026).",
+    "Morgen: Am Abend findet der auf ein Treffen verkürzte EU-Gipfel statt, weil die Haushaltsberatungen vertagt wurden. Um 9.30 Uhr folgen die ersten Einkaufsmanagerindizes für Deutschland, um 10 Uhr tagt der Aufsichtsrat der Deutschen Bahn, und um 12 Uhr veröffentlicht die Bundesbank einen Aufsatz zu einer Kapitalrente nach schwedischem Vorbild (dpa-AFX, 15.12.2026).",
+    "Das war der Tagesrückblick. Zu jedem Thema gibt es ein Karussell auf Instagram und TikTok und die ausführliche Fassung auf unserer Website. Einen guten Abend wünscht dir DoytschlandTv."
+   ],
+   "quellen": [
+    {
+     "titel": "ZDFheute, 15.12.2026"
+    },
+    {
+     "titel": "ms-aktuell, 15.12.2026"
+    },
+    {
+     "titel": "Euronews, 15.12.2026"
+    },
+    {
+     "titel": "taz, 15.12.2026"
+    },
+    {
+     "titel": "Goldesel.de, 15.12.2026"
+    },
+    {
+     "titel": "dpa-AFX Tagesvorschau, 15.12.2026"
+    }
+   ]
+  },
   "karussells": [],
   "storys": [
    {
