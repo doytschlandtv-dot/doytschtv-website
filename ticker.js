@@ -2,31 +2,31 @@
    Format: {z: Zeitpunkt der Quelle (ISO), t: Meldung in einem Satz, q: Quelle, u: Link}.
    Meldungen, die älter als 24 Stunden sind, blendet die Startseite von selbst aus. stand = letzte Durchsicht. */
 window.TICKER = {
- "stand": "2026-12-15T21:50:00+01:00",
+ "stand": "2026-12-16T05:58:00+01:00",
  "items": [
   {
-   "z": "2026-12-15T07:03:00+01:00",
-   "t": "Merz wirft Putin beim G20-Gipfel laut Euronews vor, auf Zeit zu spielen, und fragt Außenminister Lawrow im Plenum, wie viele Soldaten Russland noch opfern wolle",
-   "q": "Euronews",
-   "u": "https://de.euronews.com/2026/12/15/g20-in-miami-merz-kontert-putin-und-bietet-verhandlungen-an"
+   "z": "2026-12-15T10:00:00+01:00",
+   "t": "Die Einkommensteuerreform und die Lockerung des Arbeitsrechts kommen laut Spiegel in diesem Jahr nicht mehr in den Bundestag; Grund ist laut Koalitionskreisen Streit zwischen Union und SPD",
+   "q": "aktiencheck.de",
+   "u": "https://aktiencheck.de/artikel/einkommensteuerreform-vertagt-koalition-schiebt-steuer-und-arbeitsrecht-auf-2027"
   },
   {
-   "z": "2026-12-15T12:46:00+01:00",
-   "t": "Der BGH hebt laut ZDFheute Urteile auf, die den Bund zur Zahlung verspätet gelieferter Corona-Masken verurteilt hatten; die Fälle gehen an das OLG Köln zurück",
-   "q": "ZDFheute",
-   "u": "https://www.zdfheute.de/politik/deutschland/corona-masken-haendler-bund-urteil-bgh-100.html"
-  },
-  {
-   "z": "2026-12-15T13:30:00+01:00",
-   "t": "Die ZEW-Konjunkturerwartungen sinken im Dezember laut ms-aktuell auf 24,0 Punkte nach 35,6 im November",
+   "z": "2026-12-15T13:29:00+01:00",
+   "t": "Ministerpräsident Siegmund kündigt in seiner ersten Regierungserklärung in Sachsen-Anhalt laut ms-aktuell ein Verbot von Gendersprache in der Verwaltung an; die Linke lehnt seine Gesprächseinladung ab",
    "q": "ms-aktuell",
-   "u": "https://ms-aktuell.de/welt/zew-konjunkturerwartungen-15-12-2026/"
+   "u": "https://ms-aktuell.de/welt/landtag-sachsen-anhalt-15-12-2026/"
   },
   {
-   "z": "2026-12-15T19:28:00+01:00",
-   "t": "Die zweite VW-Tarifrunde in Zwickau endet laut Goldesel.de ohne Einigung; die nächste Runde ist für den 7. Januar angesetzt",
-   "q": "Goldesel.de",
-   "u": "https://goldesel.de/aktien/news/vw-aktie-tarifrunde-endet-ohne-einigung-werkserhalt-bleibt-an-bedingungen-geknupft"
+   "z": "2026-12-15T22:07:00+01:00",
+   "t": "Die G20-Abschlusserklärung von Miami enthält laut ZDFheute erstmals keinen Verweis auf den Klimawandel und erwähnt den Krieg gegen die Ukraine nicht ausdrücklich",
+   "q": "ZDFheute",
+   "u": "https://www.zdfheute.de/politik/ausland/klima-g20-miami-erklaerung-klimawandel-100.html"
+  },
+  {
+   "z": "2026-12-15T22:15:00+01:00",
+   "t": "Selenskyj will laut Reuters-Interview bei einem Kriegsende nicht mehr zur Wahl antreten; bei einem russischen Raketenangriff auf Kiew sterben laut Bürgermeister Klitschko vier Menschen",
+   "q": "Handelsblatt",
+   "u": "https://www.handelsblatt.com/politik/international/ukraine-selenskyj-bietet-rueckzug-bei-kriegsende-an/27982126.html"
   }
  ]
 };

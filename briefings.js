@@ -1,5 +1,62 @@
 window.BRIEFINGS = [
  {
+  "datum": "2026-12-16",
+  "morgen": {
+   "titel": "Morning Briefing",
+   "audio": null,
+   "dauer": null,
+   "themen": [
+    "Sachsen-Anhalt: Laut ms-aktuell will Ministerpräsident Siegmund in seiner ersten Regierungserklärung Gendersprache in der Verwaltung verbieten und Fördermittel prüfen; die Linke lehnt seine Gesprächseinladung ab",
+    "Ukraine: Laut Reuters-Interview will Selenskyj bei einem Kriegsende nicht mehr antreten; bei einem russischen Raketenangriff auf Kiew sterben laut Bürgermeister Klitschko vier Menschen",
+    "G20: Laut ZDFheute nennt die Abschlusserklärung von Miami erstmals weder den Klimawandel noch den Krieg gegen die Ukraine",
+    "Koalition: Laut Spiegel kommen Einkommensteuerreform und Lockerung des Arbeitsrechts dieses Jahr nicht mehr in den Bundestag",
+    "Heute: Einkaufsmanagerindex um 9.30 Uhr, Ifo Dresden um 11 Uhr, EU-Gipfel am Abend; Donnerstag EZB-Zinsentscheid"
+   ],
+   "text": [
+    "Guten Morgen. Hier ist dein Morning Briefing von DoytschlandTv für Mittwoch, den 16. Dezember.",
+    "Sachsen-Anhalt: Ministerpräsident Ulrich Siegmund (AfD) hat am Dienstag im Landtag in Magdeburg seine erste Regierungserklärung abgegeben. Laut ms-aktuell kündigte er an, noch in dieser Woche die Vorsitzenden aller Fraktionen zu Gesprächen einzuladen, landeseigene Gesellschaften zu überprüfen, die Finanzierung bestimmter Nichtregierungsorganisationen und parteinaher Stiftungen zu beenden und Gendersprache im Verwaltungshandeln zu untersagen. Die Zahl der Medizinstudienplätze soll mit dem Doppelhaushalt 2028/2029 um 20 Prozent steigen. In der Staatskanzlei soll eine Koordinierungsstelle für das entstehen, was die AfD „Remigration“ nennt. Die Linke-Fraktionschefin Eva von Angern lehnte die Einladung ab, CDU-Fraktionschef Sven Schulze zeigte sich gesprächsbereit, kritisierte aber die Abwertung der Proteste; die SPD warnt vor Folgen für Vereine und soziale Einrichtungen. Die AfD hat 39 der 83 Sitze und ist auf andere Fraktionen angewiesen. Am Mittwoch stimmt der Landtag über einen AfD-Antrag zur Kündigung der Medienstaatsverträge ab, den das BSW unterstützt (ms-aktuell, 15.12.2026).",
+    "Ukraine: Wolodymyr Selenskyj hat laut Handelsblatt in einem Interview mit Reuters erklärt, er sei bereit, sein Amt abzugeben und bei künftigen Wahlen nicht mehr anzutreten, falls Russland den Krieg beendet. Putins Behauptung, die Regierung in Kiew sei illegitim, nannte er einen Vorwand Moskaus. Eine Reise nach Moskau schloss er aus, für Verhandlungen an einem neutralen Ort zeigte er sich offen. Am Dienstagabend traf ein russischer Raketenangriff Kiew: Laut Bürgermeister Witali Klitschko (Telegram) wurden vier Menschen getötet und drei verletzt, ein Infrastrukturobjekt wurde getroffen (Handelsblatt, 15.12.2026).",
+    "G20: Die Abschlusserklärung des Gipfels in Miami enthält laut ZDFheute erstmals in der Geschichte der G20-Gipfel keinen Verweis auf den Klimawandel und erwähnt auch den russischen Angriffskrieg gegen die Ukraine nicht ausdrücklich. Im Mittelpunkt stehen eine günstige und verlässliche Energieversorgung und das Recht jedes Mitglieds, seinen Energiemix selbst zu wählen; bestehende internationale Klimaverpflichtungen werden nicht aufgehoben. Allgemein heißt es, die Beilegung von Kriegen sei für dauerhaftes Wachstum unerlässlich (ZDFheute, 15.12.2026).",
+    "Koalition: Die Einkommensteuerreform und die Lockerung des Arbeitsrechts kommen laut Spiegel (über dts) in diesem Jahr nicht mehr in den Bundestag. Nach Angaben aus Koalitionskreisen streiten Union und SPD über eine höhere Reichensteuer und längere Befristungen; die Union will beides gemeinsam beschließen, die SPD fürchtet, dass die Reichensteuer fällt. Ein Treffen der Fraktionsspitzen am Montag blieb ohne Ergebnis (aktiencheck.de, 15.12.2026).",
+    "Heute: Um 9.30 Uhr erscheint der Einkaufsmanagerindex für Deutschland, um 11 Uhr äußert sich das Ifo Institut Dresden zur Konjunktur in Ostdeutschland, um 12 Uhr veröffentlicht die Bundesbank einen Aufsatz zur Kapitalrente nach schwedischem Vorbild, und am Abend findet der auf ein Treffen verkürzte EU-Gipfel statt (dpa-AFX, 15.12.2026).",
+    "Diese Woche: Am Donnerstag folgen um 10 Uhr der Ifo-Geschäftsklimaindex und um 14.15 Uhr der EZB-Zinsentscheid, außerdem entscheidet der Bundesgerichtshof zu KI-Trainingsdaten und Cookie-Haftung. Am Freitag beginnen die Tarifgespräche in der Stahlindustrie, und der Bundesrat entscheidet über die vom Bundestag beschlossene Aussetzung der Wohngeld-Erhöhung 2027 (dpa-AFX, 15.12.2026; tagesschau.de, 12.12.2026).",
+    "Zahl des Tages: 39 von 83. So viele Sitze hat die AfD im Landtag von Sachsen-Anhalt; für eine Mehrheit braucht die Regierung weitere Fraktionen (ms-aktuell, 15.12.2026).",
+    "Das Briefing gibt es auch als Story auf Instagram."
+   ]
+  },
+  "abend": null,
+  "karussells": [],
+  "storys": [
+   {
+    "zusatz": true,
+    "art": "nachricht",
+    "typ": "betrifft",
+    "band": "Briefing",
+    "label": "Gestern und zuletzt",
+    "titel": "Was am Dienstag wichtig war",
+    "punkte": [
+     {
+      "kopf": "Sachsen-Anhalt",
+      "text": "Siegmund kündigt Gendersprache-Verbot an; die Linke lehnt Gespräche ab."
+     },
+     {
+      "kopf": "Ukraine",
+      "text": "Selenskyj will laut Reuters bei Kriegsende nicht mehr antreten; vier Tote bei Angriff auf Kiew."
+     },
+     {
+      "kopf": "G20 Miami",
+      "text": "Abschlusserklärung nennt erstmals weder Klimawandel noch den Ukraine-Krieg."
+     },
+     {
+      "kopf": "Steuerreform",
+      "text": "Einkommensteuer und Arbeitsrecht kommen laut Spiegel dieses Jahr nicht mehr in den Bundestag."
+     }
+    ],
+    "quelle": "ms-aktuell, Handelsblatt, ZDFheute, aktiencheck.de, 15.12.2026"
+   }
+  ]
+ },
+ {
   "datum": "2026-12-15",
   "morgen": {
    "titel": "Morning Briefing",
