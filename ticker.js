@@ -2,31 +2,31 @@
    Format: {z: Zeitpunkt der Quelle (ISO), t: Meldung in einem Satz, q: Quelle, u: Link}.
    Meldungen, die älter als 24 Stunden sind, blendet die Startseite von selbst aus. stand = letzte Durchsicht. */
 window.TICKER = {
- "stand": "2026-12-16T05:58:00+01:00",
+ "stand": "2026-12-16T21:27:00+01:00",
  "items": [
   {
-   "z": "2026-12-15T10:00:00+01:00",
-   "t": "Die Einkommensteuerreform und die Lockerung des Arbeitsrechts kommen laut Spiegel in diesem Jahr nicht mehr in den Bundestag; Grund ist laut Koalitionskreisen Streit zwischen Union und SPD",
-   "q": "aktiencheck.de",
-   "u": "https://aktiencheck.de/artikel/einkommensteuerreform-vertagt-koalition-schiebt-steuer-und-arbeitsrecht-auf-2027"
-  },
-  {
-   "z": "2026-12-15T13:29:00+01:00",
-   "t": "Ministerpräsident Siegmund kündigt in seiner ersten Regierungserklärung in Sachsen-Anhalt laut ms-aktuell ein Verbot von Gendersprache in der Verwaltung an; die Linke lehnt seine Gesprächseinladung ab",
-   "q": "ms-aktuell",
-   "u": "https://ms-aktuell.de/welt/landtag-sachsen-anhalt-15-12-2026/"
-  },
-  {
-   "z": "2026-12-15T22:07:00+01:00",
-   "t": "Die G20-Abschlusserklärung von Miami enthält laut ZDFheute erstmals keinen Verweis auf den Klimawandel und erwähnt den Krieg gegen die Ukraine nicht ausdrücklich",
+   "z": "2026-12-16T16:27:00+01:00",
+   "t": "Der Landtag von Sachsen-Anhalt stimmt laut ZDFheute für die Kündigung der Medienstaatsverträge; AfD und BSW stimmten dafür",
    "q": "ZDFheute",
-   "u": "https://www.zdfheute.de/politik/ausland/klima-g20-miami-erklaerung-klimawandel-100.html"
+   "u": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-landtag-afd-abstimmung-medien-staatsvertraege-100.html"
   },
   {
-   "z": "2026-12-15T22:15:00+01:00",
-   "t": "Selenskyj will laut Reuters-Interview bei einem Kriegsende nicht mehr zur Wahl antreten; bei einem russischen Raketenangriff auf Kiew sterben laut Bürgermeister Klitschko vier Menschen",
-   "q": "Handelsblatt",
-   "u": "https://www.handelsblatt.com/politik/international/ukraine-selenskyj-bietet-rueckzug-bei-kriegsende-an/27982126.html"
+   "z": "2026-12-16T16:44:00+01:00",
+   "t": "Das Kabinett beschließt laut ZDFheute Eckpunkte, die eine Vergesellschaftung privater Wohnungsbestände erschweren; ein Gesetzentwurf liegt laut dpa noch nicht vor",
+   "q": "ZDFheute",
+   "u": "https://www.zdfheute.de/politik/deutschland/vergesellschaftung-wohnungen-gesetz-kabinett-100.html"
+  },
+  {
+   "z": "2026-12-16T17:01:00+01:00",
+   "t": "EU und Indien unterzeichnen laut ZDFheute ihr Freihandelsabkommen; beide Seiten müssen noch ratifizieren",
+   "q": "ZDFheute",
+   "u": "https://www.zdfheute.de/politik/ausland/handelsabkommen-indien-eu-100.html"
+  },
+  {
+   "z": "2026-12-16T17:05:00+01:00",
+   "t": "Der Spritpreisdeckel soll laut dpa-AFX erstmals am 6. Januar greifen; das Kabinett hat die Verordnung neu beschlossen",
+   "q": "dpa-AFX (ARIVA)",
+   "u": "https://www.ariva.de/news/dpa-afx-ueberblick-konjunktur-vom-16-12-2026-17-00-uhr-12243792"
   }
  ]
 };

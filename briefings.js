@@ -24,7 +24,40 @@ window.BRIEFINGS = [
     "Das Briefing gibt es auch als Story auf Instagram."
    ]
   },
-  "abend": null,
+  "abend": {
+   "titel": "Tagesrückblick",
+   "audio": null,
+   "dauer": null,
+   "themen": [
+    "Sachsen-Anhalt: Landtag stimmt für Kündigung der Medienstaatsverträge",
+    "Wohnungspolitik: Kabinett beschließt Eckpunkte gegen Vergesellschaftung",
+    "Handel: EU und Indien unterzeichnen Freihandelsabkommen",
+    "Spritpreisdeckel: Verordnung neu beschlossen, erster Einsatz am 6. Januar"
+   ],
+   "text": [
+    "Guten Abend. Hier ist dein Tagesrückblick von DoytschlandTv, Mittwoch, 16. Dezember.",
+    "Sachsen-Anhalt: Zur Meldung aus dem Morning Briefing: Der Landtag in Magdeburg hat laut ZDFheute für die Kündigung der Medienstaatsverträge gestimmt; AfD und BSW stimmten dafür. Der Antrag der AfD sieht laut ZDFheute vor, alle sieben Verträge bis Ende 2029 zu kündigen. Der Rundfunkbeitrag beträgt derzeit 18,36 Euro je Haushalt und Monat; er bliebe laut ZDFheute bis mindestens Ende 2029 bestehen. ARD, ZDF und Deutschlandradio erklärten laut ZDFheute: „Wir bleiben. Für Sachsen-Anhalt“. Der Staatsrechtler Hubertus Gersdorf sagt laut ZDFheute: „Es gibt keinen Ausstieg ohne Einstieg“. Unsere Einordnung: Über die Form des öffentlich-rechtlichen Rundfunks darf gestritten werden; entscheidend bleibt, dass eine unabhängige Grundversorgung mit Nachrichten für alle gesichert ist (ZDFheute, 14.12. und 16.12.2026).",
+    "Wohnungspolitik: Das Bundeskabinett hat laut dpa über ZDFheute Eckpunkte für ein Gesetz beschlossen, das die Vergesellschaftung privater Mietwohnungsbestände erschweren soll. Sie soll nur möglich sein, wenn der Landesgesetzgeber alle anderen Mittel ausgeschöpft hat, nur marktbeherrschende Wohnungsunternehmen träfe und eine erhebliche Unterversorgung mit Wohnraum voraussetzt. Entschädigt werden soll nach dem Verkehrswert. Ein Gesetzentwurf liegt laut dpa noch nicht vor. Bauministerin Verena Hubertz (SPD) betont laut dpa, die Möglichkeit stehe weiter im Grundgesetz. Linken-Chefin Ines Schwerdtner kündigte laut dpa an, notfalls zu klagen, weil sich Artikel 15 des Grundgesetzes nicht per Bundesgesetz aushebeln lasse. Unsere Einordnung: Ob ein einfaches Bundesgesetz Artikel 15 einschränken darf, ist rechtlich offen und dürfte am Ende das Bundesverfassungsgericht klären (ZDFheute/dpa, 16.12.2026).",
+    "Handel: EU-Handelskommissar Maros Sefcovic und Indiens Handelsminister Piyush Goyal haben laut ZDFheute das Freihandelsabkommen unterzeichnet. Die Zölle auf Autos, die bisher bei 66 und 110 Prozent liegen, sollen für ein Kontingent von jährlich 250.000 Fahrzeugen schrittweise auf 10 Prozent sinken. Die Zölle auf Wein fallen von bis zu 150 Prozent auf 20 bis 30 Prozent. Rindfleisch, Reis und Zucker sind nicht Teil des Abkommens. Beide Seiten müssen noch ratifizieren, einen Termin nennt der Artikel nicht (ZDFheute, 16.12.2026).",
+    "Spritpreisdeckel: Der Spritpreisdeckel soll laut dpa-AFX erstmals am 6. Januar greifen. Das Kabinett hat die Verordnung neu beschlossen, weil sich die gesetzliche Grundlage noch geändert hatte (dpa-AFX, 16.12.2026).",
+    "Morgen: Um 8.45 Uhr entscheidet der Bundesgerichtshof zum Urheberrecht bei KI-Trainingsdaten und zur Haftung von Drittanbietern für Cookies. Um 9.30 Uhr ist im Prozess gegen Ex-Verkehrsminister Andreas Scheuer zur gescheiterten Pkw-Maut ein Urteil geplant. Um 10 Uhr folgt der Ifo-Geschäftsklimaindex, um 14.15 Uhr der Zinsentscheid der EZB. Im Bundestag sind laut ZDFheute Abstimmungen vorgesehen, unter anderem zur Speicherung von IP-Adressen (dpa-AFX, 16.12.2026; ZDFheute, 16.12.2026).",
+    "Das war der Tagesrückblick. Zu jedem Thema gibt es ein Karussell auf Instagram und TikTok und die ausführliche Fassung auf unserer Website. Einen guten Abend wünscht dir DoytschlandTv."
+   ],
+   "quellen": [
+    {
+     "titel": "ZDFheute, 14.12.2026"
+    },
+    {
+     "titel": "ZDFheute, 16.12.2026"
+    },
+    {
+     "titel": "ZDFheute/dpa, 16.12.2026"
+    },
+    {
+     "titel": "dpa-AFX, 16.12.2026"
+    }
+   ]
+  },
   "karussells": [],
   "storys": [
    {
