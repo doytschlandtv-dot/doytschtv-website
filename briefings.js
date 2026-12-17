@@ -1,5 +1,62 @@
 window.BRIEFINGS = [
  {
+  "datum": "2026-12-17",
+  "morgen": {
+   "titel": "Morning Briefing",
+   "audio": null,
+   "dauer": null,
+   "themen": [
+    "EU-Gipfel: Laut tagesschau.de ernennen die Staats- und Regierungschefs Pablo Hernández de Cos zum nächsten EZB-Präsidenten; die Ukraine-Beitrittsgespräche sollen bis Jahresende vorankommen",
+    "Syrien: Laut UN sterben bei israelischem Beschuss auf eine UNDOF-Einrichtung auf den Golanhöhen vier nepalesische Blauhelme; Israels Armee spricht von einem unbeabsichtigten Treffer",
+    "Migration: Laut BAMF-Sprecher soll der Schutzstatus syrischer Frauen und Familien künftig überprüft werden",
+    "Sachsen-Anhalt: Der Landtag stimmt laut tagesschau.de mit 43 zu 39 Stimmen für die Kündigung der Medienstaatsverträge zum 31. Dezember 2029",
+    "Heute: Bundestag zum Mieterschutz um 9 Uhr, Urteil im Maut-Prozess gegen Scheuer um 9.30 Uhr, ifo-Geschäftsklima um 10 Uhr, EZB-Zinsentscheid um 14.15 Uhr"
+   ],
+   "text": [
+    "Guten Morgen. Hier ist dein Morning Briefing von DoytschlandTv für Donnerstag, den 17. Dezember.",
+    "EU-Gipfel: Die Staats- und Regierungschefs der EU haben in Brüssel Pablo Hernández de Cos offiziell zum nächsten Präsidenten der Europäischen Zentralbank ernannt. Der 55-jährige Spanier folgt auf Christine Lagarde, die zum 7. Februar vorzeitig abtritt; er soll am 8. Februar übernehmen. Zudem wird der deutsche Ökonom Markus Brunnermeier zum 1. Juni 2027 Chefvolkswirt. Beim Thema Ukraine heißt es in den Gipfel-Schlussfolgerungen, die verbleibenden Verhandlungsblöcke mit der Ukraine und Moldau sollten bis Jahresende eröffnet werden; zwei Themenbereiche, darunter Agrar- und Umweltpolitik, noch in den kommenden zwei Wochen. Die Ukraine will die Verhandlungen Ende 2028 abschließen (tagesschau.de, 17.12.2026).",
+    "Syrien: Bei einem israelischen Artillerieangriff im Süden Syriens sind laut UN-Angaben vier nepalesische Blauhelmsoldaten getötet und zwölf weitere verletzt worden. Ein Geschoss traf eine Einrichtung der UN-Beobachtermission UNDOF auf den Golanhöhen. Das israelische Militär sprach laut tagesschau.de von einem versehentlichen Treffer, Premier Gadi Eisenkot ordnete eine Untersuchung an. Syrien nannte den Vorfall einen Bruch des Völkerrechts (tagesschau.de, 17.12.2026).",
+    "Migration: Das Bundesamt für Migration und Flüchtlinge will laut seinem Sprecher gegenüber dem WDR künftig auch den Schutzstatus von syrischen Frauen und Familien überprüfen, die Sozialhilfe beziehen. Der Beginn steht noch nicht fest; jeder Fall werde einzeln geprüft, die Betroffenen können Stellung nehmen. Von Dezember 2025 bis September 2026 wurden sieben Syrer abgeschoben, bis Ende Oktober kehrten 5.468 freiwillig zurück (tagesschau.de, 17.12.2026).",
+    "Sachsen-Anhalt: Der Landtag hat mit den Stimmen von AfD und BSW einen Antrag der AfD-Fraktion zur Kündigung der Rundfunk- und Medienstaatsverträge zum Ablauf des 31. Dezember 2029 angenommen, 43 Abgeordnete stimmten dafür, 39 dagegen. Eine formale Kündigung ist laut tagesschau.de wohl erst 2027 möglich; der Rundfunkbeitrag bleibt bis zum Ablauf der Frist bestehen (tagesschau.de, 16.12.2026).",
+    "Zahl des Tages: 3,7 Prozent. So hoch lag die Inflation im Euroraum im November laut tagesschau.de, fast doppelt so hoch wie das Ziel der EZB von zwei Prozent.",
+    "Heute: Um 9 Uhr will der Bundestag laut dpa ein Reformpaket zum Mieterschutz beschließen. Um 9.30 Uhr verkündet das Landgericht Berlin das Urteil im Prozess gegen Ex-Verkehrsminister Andreas Scheuer. Um 10 Uhr folgt das ifo-Geschäftsklima, um 14.15 Uhr der EZB-Zinsentscheid; Ökonomen erwarten laut news.de eine Anhebung des Einlagenzinses auf 2,75 Prozent. Der Bundesgerichtshof verhandelt um 8.45 Uhr zum Urheberrecht beim KI-Training (dpa-AFX, news.de, 17.12.2026).",
+    "Diese Woche: Selenskyj trifft heute in Brüssel Ratspräsident Costa und Kommissionspräsidentin von der Leyen. Das Bundestagspolizeigesetz wird heute erstmals im Bundestag beraten. Die SPD wählt auf einem Parteitag Mitte Januar in Bremen ihre neue Spitze, vorgeschlagen sind Manuela Schwesig und Hubertus Heil (news.de, tagesschau.de).",
+    "Das Briefing gibt es auch als Story auf Instagram."
+   ]
+  },
+  "abend": null,
+  "karussells": [],
+  "storys": [
+   {
+    "zusatz": true,
+    "art": "nachricht",
+    "typ": "betrifft",
+    "band": "Briefing",
+    "label": "Gestern und zuletzt",
+    "titel": "Was am Mittwoch wichtig war",
+    "punkte": [
+     {
+      "kopf": "EU-Gipfel",
+      "text": "Hernández de Cos zum EZB-Chef ernannt; Ukraine-Gespräche sollen bis Jahresende voran."
+     },
+     {
+      "kopf": "Blauhelme Golan",
+      "text": "Laut UN vier Blauhelme bei israelischem Beschuss getötet; Armee nennt es ein Versehen."
+     },
+     {
+      "kopf": "Syrer in Deutschland",
+      "text": "Laut BAMF soll der Schutzstatus auch bei Frauen und Familien geprüft werden."
+     },
+     {
+      "kopf": "Medienverträge",
+      "text": "Landtag Sachsen-Anhalt stimmt 43 zu 39 für Kündigung zum Jahr 2029."
+     }
+    ],
+    "quelle": "tagesschau.de, 16./17.12.2026"
+   }
+  ]
+ },
+ {
   "datum": "2026-12-16",
   "morgen": {
    "titel": "Morning Briefing",

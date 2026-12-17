@@ -2,31 +2,37 @@
    Format: {z: Zeitpunkt der Quelle (ISO), t: Meldung in einem Satz, q: Quelle, u: Link}.
    Meldungen, die älter als 24 Stunden sind, blendet die Startseite von selbst aus. stand = letzte Durchsicht. */
 window.TICKER = {
- "stand": "2026-12-16T21:27:00+01:00",
+ "stand": "2026-12-17T05:53:00+01:00",
  "items": [
   {
-   "z": "2026-12-16T16:27:00+01:00",
-   "t": "Der Landtag von Sachsen-Anhalt stimmt laut ZDFheute für die Kündigung der Medienstaatsverträge; AfD und BSW stimmten dafür",
-   "q": "ZDFheute",
-   "u": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-landtag-afd-abstimmung-medien-staatsvertraege-100.html"
+   "z": "2026-12-16T17:04:00+01:00",
+   "t": "Der Landtag von Sachsen-Anhalt stimmt mit 43 zu 39 Stimmen für den AfD-Antrag zur Kündigung der Medienstaatsverträge zum 31. Dezember 2029",
+   "q": "tagesschau.de",
+   "u": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-medienstaatsvertraege-kuendigung-100.html"
   },
   {
-   "z": "2026-12-16T16:44:00+01:00",
-   "t": "Das Kabinett beschließt laut ZDFheute Eckpunkte, die eine Vergesellschaftung privater Wohnungsbestände erschweren; ein Gesetzentwurf liegt laut dpa noch nicht vor",
-   "q": "ZDFheute",
-   "u": "https://www.zdfheute.de/politik/deutschland/vergesellschaftung-wohnungen-gesetz-kabinett-100.html"
+   "z": "2026-12-17T00:08:00+01:00",
+   "t": "Bei israelischem Beschuss auf eine UN-Einrichtung auf den Golanhöhen sterben laut UN vier nepalesische Blauhelme; Israels Armee spricht von einem unbeabsichtigten Treffer",
+   "q": "tagesschau.de",
+   "u": "https://www.tagesschau.de/ausland/asien/syrien-israel-tote-un-blauhelme-100.html"
   },
   {
-   "z": "2026-12-16T17:01:00+01:00",
-   "t": "EU und Indien unterzeichnen laut ZDFheute ihr Freihandelsabkommen; beide Seiten müssen noch ratifizieren",
-   "q": "ZDFheute",
-   "u": "https://www.zdfheute.de/politik/ausland/handelsabkommen-indien-eu-100.html"
+   "z": "2026-12-17T00:29:00+01:00",
+   "t": "Die EU-Staats- und Regierungschefs ernennen Pablo Hernández de Cos offiziell zum nächsten EZB-Präsidenten; er soll am 8. Februar übernehmen",
+   "q": "tagesschau.de",
+   "u": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/ezb-chef-100.html"
   },
   {
-   "z": "2026-12-16T17:05:00+01:00",
-   "t": "Der Spritpreisdeckel soll laut dpa-AFX erstmals am 6. Januar greifen; das Kabinett hat die Verordnung neu beschlossen",
-   "q": "dpa-AFX (ARIVA)",
-   "u": "https://www.ariva.de/news/dpa-afx-ueberblick-konjunktur-vom-16-12-2026-17-00-uhr-12243792"
+   "z": "2026-12-17T05:05:00+01:00",
+   "t": "Das BAMF will laut seinem Sprecher künftig auch den Schutzstatus syrischer Frauen und Familien überprüfen; ein Starttermin steht laut Bundesamt nicht fest",
+   "q": "tagesschau.de",
+   "u": "https://www.tagesschau.de/inland/gesellschaft/schutz-syrer-abschaffung-100.html"
+  },
+  {
+   "z": "2026-12-17T05:41:00+01:00",
+   "t": "Laut Gipfel-Schlussfolgerungen sollen die verbleibenden Verhandlungsblöcke mit der Ukraine und Moldau bis Jahresende eröffnet werden",
+   "q": "tagesschau.de",
+   "u": "https://www.tagesschau.de/ausland/europa/eu-ukraine-beitritt-100.html"
   }
  ]
 };
