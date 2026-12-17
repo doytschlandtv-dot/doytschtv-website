@@ -24,7 +24,41 @@ window.BRIEFINGS = [
     "Das Briefing gibt es auch als Story auf Instagram."
    ]
   },
-  "abend": null,
+  "abend": {
+   "titel": "Tagesrückblick",
+   "audio": null,
+   "dauer": null,
+   "themen": [
+    "Maut-Prozess: Ex-Verkehrsminister Scheuer wegen uneidlicher Falschaussage zu sechs Monaten auf Bewährung verurteilt, Urteil nicht rechtskräftig",
+    "Mietrecht: Bundestag beschließt strengere Regeln für möblierte Wohnungen, Kurzzeit- und Indexmieten",
+    "EZB: Leitzins steigt, Einlagensatz jetzt 2,75 Prozent"
+   ],
+   "text": [
+    "Guten Abend. Hier ist dein Tagesrückblick von DoytschlandTv, Donnerstag, 17. Dezember.",
+    "Erstens: Maut-Prozess. Das Landgericht Berlin I hat den früheren Bundesverkehrsminister Andreas Scheuer (CSU) wegen uneidlicher Falschaussage vor dem Maut-Untersuchungsausschuss des Bundestags zu sechs Monaten Freiheitsstrafe auf Bewährung verurteilt. Der frühere Staatssekretär Gerhard Schulz erhielt die gleiche Strafe. Laut ZDFheute sah das Gericht es als erwiesen an, dass beide ein Angebot der Maut-Betreiber, die Vertragsunterzeichnung bis zu einem Urteil des Europäischen Gerichtshofs zu verschieben, bestritten oder sich nicht daran erinnern konnten. Das Gericht folgte den Aussagen zweier Betreiber. Die Staatsanwaltschaft hatte Geldstrafen gefordert. Die Verteidigung nennt das Urteil unrichtig und will Rechtsmittel einlegen; es ist nicht rechtskräftig, bis dahin gilt die Unschuldsvermutung. Die später gekündigten Maut-Verträge führten laut ZDFheute zu Schadensersatzforderungen von 243 Millionen Euro. Unsere Einordnung: Ob das Urteil Bestand hat, entscheidet erst der Bundesgerichtshof (ZDFheute, 17.12.2026).",
+    "Zweitens: Mietrecht. Der Bundestag hat mit den Stimmen von Union und SPD ein strengeres Mietrecht beschlossen. Laut ZDFheute müssen Vermieter bei möblierten Wohnungen den Möblierungszuschlag ausweisen; bei komplett möblierten Wohnungen kann eine Pauschale von zehn Prozent der Nettokaltmiete angesetzt werden, ohne ausgewiesenen Zuschlag gilt die Wohnung als unmöbliert. Kurzzeitmieten sollen nur noch sechs Monate zulässig sein, unter bestimmten Voraussetzungen vier weitere. Bei Indexmieten wird in angespannten Märkten oberhalb von drei Prozent Inflation nur die Hälfte der Teuerung als Mieterhöhung zugelassen. Die Regeln gelten nur für neue Mietverträge und größtenteils ab Frühjahr 2027; zum Abstimmungsergebnis in Zahlen liegt uns keine Angabe vor. Unsere Einordnung: Bestehende Mietverhältnisse entlastet das Gesetz nicht unmittelbar (ZDFheute, 17.12.2026).",
+    "Drittens: Europäische Zentralbank. Die EZB hat den Einlagensatz von 2,50 auf 2,75 Prozent angehoben, der Hauptrefinanzierungssatz steigt auf 2,9 Prozent, beides gilt ab dem 23. Dezember. Laut cash-online.de und derStandard ist es die dritte Zinserhöhung in diesem Jahr. Als Grund nennt die EZB laut cash-online.de einen Energiepreisschock seit März, der hartnäckiger sei als erwartet; die Inflation im Euroraum lag im November bei 3,7 Prozent und damit klar über dem Zwei-Prozent-Ziel. Einen Zinspfad legt sich die EZB laut AktienCheck nicht fest; die nächste Sitzung ist am 4. Februar 2027. Aus dem Morning Briefing: Lagarde verlässt das Amt laut cash-online.de am 7. Februar, ihr Nachfolger soll Pablo Hernández de Cos werden. Unsere Einordnung: Höhere Leitzinsen verteuern in der Regel Kredite (cash-online.de, derStandard, AktienCheck, jeweils 17.12.2026).",
+    "Morgen: Laut dpa-AFX Tagesvorschau stehen in Deutschland um 8 Uhr Zahlen zum Außenhandel und zu den Baugenehmigungen für Oktober sowie zu den Erzeugerpreisen für November an; in Düsseldorf beginnt die erste Verhandlungsrunde im Tarifvertrag der nordwestdeutschen Stahlindustrie. International entscheiden die Bank of Japan und die russische Zentralbank über ihre Zinsen. Termine im Bundestag oder Bundesrat sind in der Vorschau nicht verzeichnet.",
+    "Das war der Tagesrückblick. Zu jedem Thema gibt es ein Karussell auf Instagram und TikTok und die ausführliche Fassung auf unserer Website. Einen guten Abend wünscht dir DoytschlandTv."
+   ],
+   "quellen": [
+    {
+     "titel": "ZDFheute, 17.12.2026"
+    },
+    {
+     "titel": "cash-online.de, 17.12.2026"
+    },
+    {
+     "titel": "derStandard, 17.12.2026"
+    },
+    {
+     "titel": "AktienCheck, 17.12.2026"
+    },
+    {
+     "titel": "dpa-AFX Tagesvorschau, 17.12.2026"
+    }
+   ]
+  },
   "karussells": [],
   "storys": [
    {
