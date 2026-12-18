@@ -2,25 +2,25 @@
    Format: {z: Zeitpunkt der Quelle (ISO), t: Meldung in einem Satz, q: Quelle, u: Link}.
    Meldungen, die älter als 24 Stunden sind, blendet die Startseite von selbst aus. stand = letzte Durchsicht. */
 window.TICKER = {
- "stand": "2026-12-17T21:27:00+01:00",
+ "stand": "2026-12-18T05:48:00+01:00",
  "items": [
   {
-   "z": "2026-12-17T14:57:00+01:00",
-   "t": "Der Bundestag beschließt mit den Stimmen von Union und SPD strengere Regeln für möblierte Wohnungen, Kurzzeit- und Indexmieten; sie gelten laut ZDFheute nur für neue Verträge",
-   "q": "ZDFheute",
-   "u": "https://www.zdfheute.de/politik/deutschland/mieten-bundesregierung-aenderungen-100.html"
+   "z": "2026-12-17T08:00:00+01:00",
+   "t": "Die Zahl der Pflegebedürftigen steigt laut Statistischem Bundesamt auf gut 6,4 Millionen, 13 Prozent mehr als Ende 2023; 87 Prozent werden zu Hause versorgt",
+   "q": "Statistisches Bundesamt",
+   "u": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_444_224.html"
   },
   {
-   "z": "2026-12-17T15:17:00+01:00",
-   "t": "Das Landgericht Berlin I verurteilt Ex-Verkehrsminister Scheuer wegen uneidlicher Falschaussage zu sechs Monaten auf Bewährung; die Verteidigung will Rechtsmittel einlegen, das Urteil ist nicht rechtskräftig",
-   "q": "ZDFheute",
-   "u": "https://www.zdfheute.de/politik/deutschland/scheuer-urteil-maut-signal-100.html"
+   "z": "2026-12-17T20:02:00+01:00",
+   "t": "Nach dem Repräsentantenhaus überstimmt auch der US-Senat Trumps Veto gegen das Epstein-Gesetz; Justizminister Blanche kündigt laut t-online.de eine Klage gegen das Gesetz an",
+   "q": "t-online.de",
+   "u": "https://www.t-online.de/nachrichten/ausland/usa/id_101583256/niederlage-fuer-trump-auch-us-senat-ueberstimmt-sein-epstein-veto.html"
   },
   {
-   "z": "2026-12-17T15:31:00+01:00",
-   "t": "Die EZB erhöht den Einlagensatz von 2,50 auf 2,75 Prozent, laut cash-online.de die dritte Zinserhöhung des Jahres",
-   "q": "cash-online.de",
-   "u": "https://www.cash-online.de/a/ezb-erhoeht-leitzins-zum-dritten-mal-einlagenzins-steigt-auf-275-prozent-733832/"
+   "z": "2026-12-18T04:30:00+01:00",
+   "t": "Der Bundestag beschließt Pflichtübungen für Reservisten von bis zu zwölf Wochen im Jahr; bis 2033 sollen mindestens 200.000 Reservisten einsatzbereit sein",
+   "q": "ZDFheute",
+   "u": "https://www.zdfheute.de/politik/deutschland/reserve-bundeswehr-gesetz-uebungen-verstaerkung-100.html"
   }
  ]
 };

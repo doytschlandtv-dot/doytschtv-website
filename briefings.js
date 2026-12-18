@@ -1,5 +1,62 @@
 window.BRIEFINGS = [
  {
+  "datum": "2026-12-18",
+  "morgen": {
+   "titel": "Morning Briefing",
+   "audio": null,
+   "dauer": null,
+   "themen": [
+    "Epstein: Laut t-online.de und Tagesspiegel überstimmen Repräsentantenhaus (415 zu 5) und Senat (98 zu 1) Trumps Veto gegen das Epstein-Gesetz; das Justizministerium will klagen",
+    "Pflege: Laut Statistischem Bundesamt gibt es gut 6,4 Millionen Pflegebedürftige, 13 Prozent mehr als Ende 2023",
+    "Bundeswehr: Der Bundestag beschließt laut ZDFheute Pflichtübungen für Reservisten von bis zu zwölf Wochen im Jahr",
+    "AfD: Laut ZDFheute wollen zehn Länder im Bundesrat eine Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens einsetzen",
+    "Heute: Bundesrat mit AfD-Antrag, Tarifrunde Stahl in Düsseldorf, Zinsentscheid der Bank of Japan, Erzeugerpreise um 8 Uhr; Heiligabend bleibt die Börse Frankfurt geschlossen"
+   ],
+   "text": [
+    "Guten Morgen. Hier ist dein Morning Briefing von DoytschlandTv für Freitag, den 18. Dezember.",
+    "Epstein: Der US-Kongress hat das Veto von Präsident Donald Trump gegen das Epstein-Gesetz überstimmt. Im Repräsentantenhaus stimmten 415 zu 5 Abgeordnete dagegen, im Senat 98 zu 1 Senatoren; die nötige Zweidrittelmehrheit wurde jeweils erreicht. Das Gesetz erlaubt Generalstaatsanwälten der Bundesstaaten und Betroffenen, das Justizministerium auf Freigabe zurückgehaltener oder stark geschwärzter Akten zu verklagen. Trump nannte das Gesetz laut t-online.de verfassungswidrig, Justizminister Todd Blanche kündigte eine Klage des Ministeriums gegen das Gesetz an (t-online.de, Tagesspiegel, 17.12.2026).",
+    "Pflege: Ende 2025 waren in Deutschland gut 6,4 Millionen Menschen pflegebedürftig, das sind rund 740.000 oder 13 Prozent mehr als Ende 2023. Laut Statistischem Bundesamt werden 87 Prozent zu Hause versorgt, 13 Prozent vollstationär in Heimen. Die größte Gruppe hat Pflegegrad 2 mit 41 Prozent (Statistisches Bundesamt, 17.12.2026).",
+    "Bundeswehr: Der Bundestag hat am späten Abend das Reservestärkungsgesetz verabschiedet. Reservisten können damit ohne ihre Zustimmung und die ihrer Arbeitgeber zu Übungen verpflichtet werden, je nach bisheriger Dienstzeit für drei bis zwölf Wochen im Jahr. Bis 2033 sollen mindestens 200.000 Reservistinnen und Reservisten einsatzbereit sein, derzeit sind es laut ZDFheute mehr als 75.000. Der finanzielle Ausgleich für Betroffene und Arbeitgeber wird verbessert (ZDFheute, 18.12.2026).",
+    "AfD: Zehn Bundesländer wollen im Bundesrat eine Bund-Länder-Arbeitsgruppe einsetzen, die ergebnisoffen prüft, ob die Voraussetzungen für ein AfD-Verbotsverfahren vorliegen. Es geht laut ZDFheute noch nicht um einen Verbotsantrag, sondern um eine Vorprüfung; ein Bericht soll bis November 2027 vorliegen. Bundeskanzler Merz nennt die Arbeitsgruppe laut leinetal24.de das gute Recht des Bundesrates, will aber zunächst das Verfahren vor dem Verwaltungsgericht Köln abwarten. Über den Antrag soll in der Sitzung am 18. Dezember entschieden werden (ZDFheute, 8.12.2026; leinetal24.de, 9.12.2026).",
+    "Zahl des Tages: 6,4 Millionen. So viele Menschen waren Ende 2025 in Deutschland pflegebedürftig, 740.000 mehr als zwei Jahre zuvor (Statistisches Bundesamt).",
+    "Heute: Der Bundesrat entscheidet über den Antrag der zehn Länder zur AfD-Prüfung. In Düsseldorf beginnt die erste Verhandlungsrunde zum Tarifvertrag der nordwestdeutschen Stahlindustrie. Um 8 Uhr veröffentlicht das Statistische Bundesamt unter anderem Erzeugerpreise für November und Baugenehmigungen für Oktober, die Bank of Japan gibt ihren Zinsentscheid bekannt, in Frankfurt ist großer Verfallstag (dpa-AFX, 17.12.2026).",
+    "Diese Woche: Am Montag folgen das DIW-Konjunkturbarometer und der Bundesbank-Monatsbericht, am Dienstag die Pkw-Neuzulassungen der EU im November und Jahreszahlen von Baywa. An Heiligabend bleibt die Börse Frankfurt geschlossen (dpa-AFX, 17.12.2026).",
+    "Das Briefing gibt es auch als Story auf Instagram."
+   ]
+  },
+  "abend": null,
+  "karussells": [],
+  "storys": [
+   {
+    "zusatz": true,
+    "art": "nachricht",
+    "typ": "betrifft",
+    "band": "Briefing",
+    "label": "Gestern und zuletzt",
+    "titel": "Was am Donnerstag wichtig war",
+    "punkte": [
+     {
+      "kopf": "Epstein-Veto",
+      "text": "Kongress überstimmt Trumps Veto: 415 zu 5 im Repräsentantenhaus, 98 zu 1 im Senat."
+     },
+     {
+      "kopf": "Pflegebedürftige",
+      "text": "Gut 6,4 Millionen Pflegebedürftige Ende 2025, 13 Prozent mehr als 2023; 87 Prozent zu Hause."
+     },
+     {
+      "kopf": "Reservisten",
+      "text": "Bundestag beschließt Pflichtübungen bis zu zwölf Wochen im Jahr; Ziel 200.000 Reservisten bis 2033."
+     },
+     {
+      "kopf": "AfD-Prüfung",
+      "text": "Laut ZDFheute wollen zehn Länder im Bundesrat eine Arbeitsgruppe zur Prüfung eines AfD-Verbots."
+     }
+    ],
+    "quelle": "t-online.de, Tagesspiegel, Destatis, ZDFheute, 17./18.12.2026"
+   }
+  ]
+ },
+ {
   "datum": "2026-12-17",
   "morgen": {
    "titel": "Morning Briefing",
