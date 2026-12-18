@@ -24,7 +24,46 @@ window.BRIEFINGS = [
     "Das Briefing gibt es auch als Story auf Instagram."
    ]
   },
-  "abend": null,
+  "abend": {
+   "titel": "Tagesrückblick",
+   "audio": null,
+   "dauer": null,
+   "themen": [
+    "Bundesrat: Zwölf von 16 Ländern stimmen für eine Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens",
+    "Bundestag beschließt dreimonatige Speicherpflicht für IP-Adressen ohne Anfangsverdacht",
+    "SPD: Schwesig und Heil als Doppelspitze nominiert, Wahl im Januar in Bremen",
+    "Porto: Standardbrief kostet ab Januar 1,15 Euro"
+   ],
+   "text": [
+    "Guten Abend. Hier ist dein Tagesrückblick von DoytschlandTv, Freitag, 18. Dezember.",
+    "Erstens: AfD-Prüfung im Bundesrat. Der Bundesrat hat eine Bund-Länder-Arbeitsgruppe beschlossen, die ergebnisoffen prüfen soll, ob ein Verbotsverfahren gegen die AfD oder ein Ausschluss von der staatlichen Parteienfinanzierung möglich ist. Zwölf von 16 Ländern stimmten zu; laut dpa-AFX votierten Bayern und Sachsen-Anhalt dagegen, Hessen und Sachsen enthielten sich. Die Gruppe soll bis zum 1. November 2027 berichten. Es geht damit noch nicht um einen Verbotsantrag, sondern um eine Vorprüfung; nur das Bundesverfassungsgericht kann eine Partei verbieten. Bundesinnenminister Dobrindt will laut dpa-AFX zunächst das Urteil des Verwaltungsgerichts Köln zur Einstufung der AfD abwarten und hält es laut ZDFheute für wenig zweckmäßig, in einer Gruppe mit einer AfD-Landesregierung nachrichtendienstliche Informationen zu teilen. Sachsen-Anhalts Ministerpräsident Siegmund (AfD) nennt den Beschluss einen Angriff auf die Demokratie. Aus dem Morning Briefing: Dort hieß es, zehn Länder wollten den Antrag einbringen; beschlossen wurde er mit zwölf Stimmen. Unsere Einordnung: Eine Prüfung ist rechtsstaatlich der richtige Schritt, weil sie die Beweislage klärt, bevor irgendetwas beantragt wird (ZDFheute, 18.12.2026; dpa-AFX auf ariva.de, 18.12.2026).",
+    "Zweitens: IP-Adressen. Der Bundestag hat mit den Stimmen von Union und SPD beschlossen, dass Internetanbieter vergebene IP-Adressen drei Monate lang speichern müssen, ohne dass ein Anfangsverdacht besteht. Grüne, Linke und AfD stimmten dagegen. Abfragen durch Behörden sind laut ZDFheute nur bei Anfangsverdacht einer bestimmten Straftat zulässig. Justizministerin Hubig begründet das Gesetz mit der Aufklärung von Kindesmissbrauch, Cyber-Betrug und digitaler Gewalt. Der Bundesdatenschutzbeauftragte hält es laut ZDFheute für unverhältnismäßig, die Opposition warnt vor einem Überwachungsstaat. Unsere Einordnung: Eine Speicherung ohne Anlass trifft alle Nutzer, deshalb muss sie sich an der Verhältnismäßigkeit messen lassen (ZDFheute, 18.12.2026).",
+    "Drittens: SPD. Die SPD-Spitze hat Mecklenburg-Vorpommerns Ministerpräsidentin Manuela Schwesig und den früheren Arbeitsminister Hubertus Heil als Doppelspitze nominiert. Der bisherige Vorsitzende Lars Klingbeil tritt laut ZDFheute nicht erneut an. Gewählt wird laut ZDFheute auf einem Bundesparteitag im Januar in Bremen, nach news.de am 16. und 17. Januar (ZDFheute, 16.12.2026; news.de, 18.12.2026).",
+    "Viertens: Porto. Die Bundesnetzagentur hat die Portoerhöhung der Post genehmigt. Laut ZDFheute kostet ein Standardbrief oder eine Postkarte im Inland ab Januar 1,15 Euro, 20 Cent mehr als bisher (ZDFheute, 18.12.2026).",
+    "Morgen: Laut dpa-AFX Tagesvorschau sind für Samstag keine Termine verzeichnet. Laut Autobahn GmbH ist am Samstag auf den Autobahnen viel los (ZDFheute, 18.12.2026). Am Montag folgen das DIW-Konjunkturbarometer und der Bundesbank-Monatsbericht; die IG Metall berät laut dpa-AFX über mögliche Warnstreiks bei VW ab Januar.",
+    "Das war der Tagesrückblick. Zu jedem Thema gibt es ein Karussell auf Instagram und TikTok und die ausführliche Fassung auf unserer Website. Einen guten Abend wünscht dir DoytschlandTv."
+   ],
+   "quellen": [
+    {
+     "titel": "ZDFheute, 18.12.2026"
+    },
+    {
+     "titel": "dpa-AFX auf ariva.de, 18.12.2026"
+    },
+    {
+     "titel": "ZDFheute Update am Abend, 18.12.2026"
+    },
+    {
+     "titel": "ZDFheute, 16.12.2026"
+    },
+    {
+     "titel": "news.de, 18.12.2026"
+    },
+    {
+     "titel": "dpa-AFX Tagesvorschau, 18.12.2026"
+    }
+   ]
+  },
   "karussells": [],
   "storys": [
    {
