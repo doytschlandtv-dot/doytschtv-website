@@ -14,6 +14,7 @@ PAGES = {
  "erklaert": ("Erklärt – DoytschlandTv", "Hintergründe in zwei Minuten: Damit aus Schlagzeilen Verständnis wird. Verständlich erklärt, mit Quellen."),
  "ueber-uns": ("Über uns – DoytschlandTv", "DoytschlandTv ist eine digitale Medieninitiative: Politik, Wirtschaft und Gesellschaft verständlich, meinungsstark und mit Quellen, jeden Tag."),
  "grundsaetze": ("Unsere Grundsätze – DoytschlandTv", "Wofür DoytschlandTv steht: Grundgesetz, Menschenrechte, Meinungsfreiheit mit Grenzen, Trennung von Nachricht und Meinung, offener Umgang mit Fehlern."),
+ "umfrage": ("Umfrage: Ich spreche auch doytsch – DoytschlandTv", "Anonyme Umfrage zu Zugehörigkeit, Erbe und Gestaltung in Familien mit Einwanderungsgeschichte. Dauer etwa 15 Minuten, freiwillig."),
  "impressum": ("Impressum – DoytschlandTv", "Impressum und Anbieterkennzeichnung von DoytschlandTv."),
  "datenschutz": ("Datenschutz – DoytschlandTv", "Datenschutzerklärung von DoytschlandTv."),
 }

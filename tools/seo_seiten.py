@@ -117,7 +117,7 @@ for s in load("dossiers-data.js","window.DOSSIERS"):
         out.append((url, a["datum"]))
 
 # ---- Sitemap ----
-stat = [BASE+"/"]+[f"{BASE}/{n}.html" for n in ["nachrichten","briefing","meinungen","dossiers","erklaert","ueber-uns","grundsaetze","impressum","datenschutz"]]
+stat = [BASE+"/"]+[f"{BASE}/{n}.html" for n in ["nachrichten","briefing","meinungen","dossiers","erklaert","ueber-uns","grundsaetze","umfrage","impressum","datenschutz"]]
 x = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
 x += "".join(f"<url><loc>{u}</loc></url>\n" for u in stat) + "".join(f"<url><loc>{u}</loc><lastmod>{d}</lastmod></url>\n" for u, d in sorted(out, key=lambda t: t[1], reverse=True)) + "</urlset>\n"
 (ROOT/"sitemap.xml").write_text(x, encoding="utf-8")
