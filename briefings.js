@@ -32,10 +32,12 @@ window.BRIEFINGS = [
     "hashtags": "#doytschlandtv #bundesrat #gesetze #2027 #stromsteuer #pflegereform #zuckersteuer #spritpreisdeckel #nachrichten #aktuell",
     "slides": [
      {
-      "typ": "hook",
-      "kicker": "Politik · Bundesrat",
+      "typ": "cover",
       "titel": "35 Gesetze auf einmal: Was ab 2027 für dich gilt",
-      "rot": "ab 2027 für dich gilt"
+      "kicker": "Politik · Bundesrat",
+      "bild": {
+       "url": "cover-gesetze-2026-12-19.jpg"
+      }
      },
      {
       "typ": "fakten",
@@ -136,10 +138,12 @@ window.BRIEFINGS = [
     "hashtags": "#doytschlandtv #stromsteuer #strompreis #strom #verbraucher #energie #2027 #verbraucherzentrale #nachrichten #einordnung",
     "slides": [
      {
-      "typ": "hook",
-      "kicker": "Wirtschaft · Strom",
+      "typ": "cover",
       "titel": "Stromsteuer sinkt. Dein Strompreis auch?",
-      "rot": "Dein Strompreis auch?"
+      "kicker": "Wirtschaft · Strom",
+      "bild": {
+       "url": "cover-strom-2026-12-19.jpg"
+      }
      },
      {
       "typ": "zahl",
@@ -217,10 +221,12 @@ window.BRIEFINGS = [
     "hashtags": "#doytschlandtv #spritpreisdeckel #tanken #benzinpreis #dieselpreis #tankrabatt #2027 #verbraucher #nachrichten #einordnung",
     "slides": [
      {
-      "typ": "hook",
-      "kicker": "Mobilität · Tanken",
+      "typ": "cover",
       "titel": "Spritpreisdeckel: Was ab 6. Januar an der Zapfsäule gilt",
-      "rot": "ab 6. Januar"
+      "kicker": "Mobilität · Tanken",
+      "bild": {
+       "url": "cover-spritpreisdeckel-2026-12-19.jpg"
+      }
      },
      {
       "typ": "fakten",
@@ -335,7 +341,14 @@ window.BRIEFINGS = [
     "text": "Stromsteuer runter, Zuckersteuer ab 2028, Pflegebeitrag für Kinderlose, Spritpreisdeckel ab 6. Januar. Im Karussell mit Quellen. Link in der Bio.",
     "quelle": "Bundesrat, 18.12.2026",
     "theme": "dark",
-    "bild": null
+    "bild": {
+     "url": "bild-gesetze-2026-12-19.jpg",
+     "urheber": "Manfred Brückels",
+     "lizenz": "CC BY-SA 3.0",
+     "quelle": "Wikimedia Commons",
+     "seite": "https://commons.wikimedia.org/wiki/File:Bundesrat_Geb%C3%A4ude,_Berlin,_Leipziger_Strasse.jpg",
+     "fokus": 0.5
+    }
    },
    {
     "zusatz": true,
@@ -346,7 +359,14 @@ window.BRIEFINGS = [
     "text": "Laut Verivox sind rund 3,7 Millionen Haushalte von Erhöhungen betroffen. Im Beispiel mit 4.000 kWh bleiben nach der Steuersenkung etwa 35 Euro Mehrkosten. Link in der Bio.",
     "quelle": "Verivox über ms-aktuell, 24.11.2026; Verbraucherzentrale",
     "theme": "dark",
-    "bild": null
+    "bild": {
+     "url": "bild-strom-2026-12-19.jpg",
+     "urheber": "RobbieIanMorrison",
+     "lizenz": "CC BY 4.0",
+     "quelle": "Wikimedia Commons",
+     "seite": "https://commons.wikimedia.org/wiki/File:Siemens_household_electricity_meter_electromechanical_induction_type.jpg",
+     "fokus": 0.5
+    }
    },
    {
     "zusatz": true,
@@ -357,7 +377,13 @@ window.BRIEFINGS = [
     "text": "Jeden Werktag ein Höchstpreis für E5, E10 und Diesel. Der Tankrabatt von knapp 17 Cent endet zum Jahreswechsel. Im Karussell mit Quellen. Link in der Bio.",
     "quelle": "Verkehrsrundschau, ms-aktuell, 16.12.2026",
     "theme": "dark",
-    "bild": null
+    "bild": {
+     "url": "bild-spritpreisdeckel-2026-12-19.jpg",
+     "urheber": "Fantaglobe11",
+     "lizenz": "CC BY-SA 4.0",
+     "quelle": "Wikimedia Commons, Archivfoto 2022",
+     "fokus": 0.5
+    }
    }
   ]
  },
