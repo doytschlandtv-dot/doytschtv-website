@@ -24,7 +24,193 @@ window.BRIEFINGS = [
    ]
   },
   "abend": null,
-  "karussells": [],
+  "karussells": [
+   {
+    "zusatz": true,
+    "thema": "35 Gesetze im Bundesrat: Was ab 2027 für dich gilt",
+    "caption": "Der Bundesrat hat am 18. Dezember in seiner letzten Sitzung des Jahres 35 vom Bundestag beschlossene Gesetze gebilligt. Wir zeigen, was davon dich betrifft: die Stromsteuer, die Zuckergetränkesteuer ab 2028, den Pflegebeitrag für Kinderlose, den Spritpreisdeckel und mehr. Quellen auf unserer Website, Link in der Bio. Welches dieser Gesetze betrifft dich am meisten?",
+    "hashtags": "#doytschlandtv #bundesrat #gesetze #2027 #stromsteuer #pflegereform #zuckersteuer #spritpreisdeckel #nachrichten #aktuell",
+    "slides": [
+     {
+      "typ": "hook",
+      "kicker": "Politik · Bundesrat",
+      "titel": "35 Gesetze auf einmal: Was ab 2027 für dich gilt",
+      "rot": "ab 2027 für dich gilt"
+     },
+     {
+      "typ": "fakten",
+      "label": "Freitag, 18. Dezember",
+      "titel": "Der Bundesrat billigt 35 Gesetze in einer Sitzung.",
+      "text": "In der letzten Sitzung des Jahres standen 66 Tagesordnungspunkte an, darunter 35 vom Bundestag bereits beschlossene Gesetze. Wir zeigen, was davon dich betrifft.",
+      "quelle": "Bundesrat (BundesratKOMPAKT), 18.12.2026"
+     },
+     {
+      "typ": "zahl",
+      "label": "Der Haushalt 2027",
+      "zahl": "555,94 Mrd. Euro",
+      "text": "Ausgaben des Bundes im Jahr 2027. Die Gesamtneuverschuldung liegt bei rund 210 Milliarden Euro, davon rund 123 Milliarden im Kernhaushalt.",
+      "quelle": "Bundesrat (BundesratKOMPAKT), 18.12.2026"
+     },
+     {
+      "typ": "betrifft",
+      "label": "Steuern und Abgaben",
+      "titel": "Was sich beim Bezahlen ändert.",
+      "punkte": [
+       {
+        "kopf": "Stromsteuer",
+        "text": "sinkt ab 1. Januar von 2,05 auf 0,1 Cent je kWh, zunächst nur 2027."
+       },
+       {
+        "kopf": "Zuckergetränke",
+        "text": "ab 2028: 25, 30 oder 35 Cent Steuer je Liter, gestaffelt ab 5 g Zucker je 100 ml."
+       },
+       {
+        "kopf": "Spirituosen",
+        "text": "Der Steuersatz steigt um 20 Prozent. Schaumwein bleibt gleich."
+       },
+       {
+        "kopf": "Kassenbon",
+        "text": "Die Pflicht zum Papierbon entfällt ab 2028."
+       }
+      ],
+      "quelle": "Bundesrat (BundesratKOMPAKT), 18.12.2026; ahgz, 18.12.2026"
+     },
+     {
+      "typ": "betrifft",
+      "label": "Pflege und Gesundheit",
+      "titel": "Was sich bei Pflege und Organspende ändert.",
+      "punkte": [
+       {
+        "kopf": "Kinderlose",
+        "text": "zahlen ab Januar 4,5 Prozent Pflegebeitrag."
+       },
+       {
+        "kopf": "Verhinderungspflege",
+        "text": "1.100 bis 3.000 Euro im Jahr je nach Pflegegrad, bisher bis zu 3.539 Euro."
+       },
+       {
+        "kopf": "Pflegegrad 1",
+        "text": "131 Euro Entlastungsbetrag nur noch für bisherige Bezieher, bis Ende Juni 2028."
+       },
+       {
+        "kopf": "Organspende",
+        "text": "Widerspruchslösung ab 2030: Wer nicht widerspricht, gilt als Spender."
+       }
+      ],
+      "quelle": "Bundesrat (BundesratKOMPAKT), 18.12.2026; buerger-geld.org, 18.12.2026"
+     },
+     {
+      "typ": "betrifft",
+      "label": "Mobilität, Energie, Sicherheit",
+      "titel": "Außerdem beschlossen.",
+      "punkte": [
+       {
+        "kopf": "Spritpreisdeckel",
+        "text": "Höchstpreise ab 6. Januar, zunächst vier Monate. Bußgeld bis 100.000 Euro."
+       },
+       {
+        "kopf": "Solaranlagen",
+        "text": "Kleine Anlagen erhalten 7 Cent je kWh Vergütung in 2027 und 2028."
+       },
+       {
+        "kopf": "K.-o.-Tropfen",
+        "text": "Mindeststrafe bei Sexual- und Raubdelikten steigt von drei auf fünf Jahre."
+       },
+       {
+        "kopf": "Rentenzuschuss",
+        "text": "Der Bundeszuschuss 2027 wird um 3 Milliarden Euro gekürzt."
+       }
+      ],
+      "quelle": "Bundesrat (BundesratKOMPAKT), 18.12.2026; Periskopi nach tagesschau.de, 18.12.2026"
+     },
+     {
+      "typ": "cta",
+      "frage": "Welches dieser Gesetze betrifft dich am meisten?"
+     }
+    ]
+   },
+   {
+    "zusatz": true,
+    "thema": "Stromsteuer sinkt. Dein Strompreis auch?",
+    "caption": "Die Stromsteuer sinkt ab 1. Januar von 2,05 auf 0,1 Cent je Kilowattstunde, zunächst nur für 2027. Bei 4.000 kWh sind das rund 93 Euro weniger. Gleichzeitig haben laut Verivox 329 Grundversorger Erhöhungen angekündigt, im Schnitt rund 8 Prozent, hochgerechnet für etwa 3,7 Millionen Haushalte. In Verivox' Beispiel bleiben nach der Steuersenkung rund 35 Euro Mehrkosten im Jahr. Wir zeigen die Rechnung und wie du prüfst, ob die Senkung bei dir ankommt. Quellen auf unserer Website, Link in der Bio. Hat dein Anbieter die Preise erhöht?",
+    "hashtags": "#doytschlandtv #stromsteuer #strompreis #strom #verbraucher #energie #2027 #verbraucherzentrale #nachrichten #einordnung",
+    "slides": [
+     {
+      "typ": "hook",
+      "kicker": "Wirtschaft · Strom",
+      "titel": "Stromsteuer sinkt. Dein Strompreis auch?",
+      "rot": "Dein Strompreis auch?"
+     },
+     {
+      "typ": "zahl",
+      "label": "Die Entlastung",
+      "zahl": "93 Euro",
+      "text": "weniger Stromsteuer im Jahr bei 4.000 kWh, wenn dein Anbieter die Senkung voll weitergibt. Die Steuer sinkt ab 1. Januar von 2,05 auf 0,1 Cent je kWh, zunächst nur 2027.",
+      "quelle": "Bundesrat, 18.12.2026; Verbraucherzentrale, 9.12.2026; eigene Rechnung: 4.000 kWh × 2,32 Cent"
+     },
+     {
+      "typ": "fakten",
+      "label": "Die andere Seite",
+      "titel": "Viele Anbieter erhöhen trotzdem.",
+      "text": "Verivox zählte 329 angekündigte Erhöhungen der Grundversorger für Dezember bis Februar, im Schnitt rund 8 Prozent. Hochgerechnet sind rund 3,7 Millionen Haushalte betroffen.",
+      "quelle": "Verivox über Cash., 22.11.2026, und ms-aktuell, 24.11.2026"
+     },
+     {
+      "typ": "betrifft",
+      "label": "Die Rechnung",
+      "titel": "Ein Beispiel mit 4.000 kWh.",
+      "punkte": [
+       {
+        "kopf": "Mehrkosten",
+        "text": "Laut Verivox rund 128 Euro im Jahr bei einem Dreipersonenhaushalt mit angekündigter Erhöhung."
+       },
+       {
+        "kopf": "Entlastung",
+        "text": "Rund 93 Euro weniger Stromsteuer, bei voller Weitergabe."
+       },
+       {
+        "kopf": "Bleibt übrig",
+        "text": "Rund 35 Euro Mehrkosten im Jahr, etwa 2 Prozent."
+       },
+       {
+        "kopf": "Hinzu kommen Umlagen",
+        "text": "Drei Stromumlagen steigen 2027 zusammen von 2,946 auf 3,621 Cent je kWh."
+       }
+      ],
+      "quelle": "Verivox über ms-aktuell, 24.11.2026; ASEW; eigene Rechnung: 128 − 93 = 35 Euro"
+     },
+     {
+      "typ": "betrifft",
+      "label": "So prüfst du es",
+      "titel": "Kommt die Senkung bei dir an?",
+      "punkte": [
+       {
+        "kopf": "Weitergabepflicht",
+        "text": "Anbieter müssen die Senkung 2027 voll weitergeben, spätestens mit der Abrechnung. Ausnahmen: absolute Preisgarantie und Festpreise ohne Steuerklausel."
+       },
+       {
+        "kopf": "Schon angekündigte Preise",
+        "text": "Preise aus Briefen vor dem 1. Januar sinken um die Senkung, wenn sie noch nicht eingerechnet ist."
+       },
+       {
+        "kopf": "Dein Check",
+        "text": "Zählerstand am 1. Januar ablesen, Preisbrief und Vertrag prüfen, Abschlag nachrechnen."
+       }
+      ],
+      "quelle": "Verbraucherzentrale, Stand 9.12.2026 (§ 118 Abs. 55 EnWG)"
+     },
+     {
+      "typ": "meinung",
+      "text": "Die Stromsteuer sinkt. Von einer Strompreissenkung zu sprechen, führt in die Irre: Viele Anbieter erhöhen ihre Preise trotzdem, und die Entlastung ist bisher auf 2027 befristet.",
+      "handlung": "Prüfe deinen Vertrag und vergleiche Tarife."
+     },
+     {
+      "typ": "cta",
+      "frage": "Hat dein Anbieter die Preise erhöht?"
+     }
+    ]
+   }
+  ],
   "storys": [
    {
     "zusatz": true,
@@ -52,6 +238,28 @@ window.BRIEFINGS = [
      }
     ],
     "quelle": "dpa, Handelsblatt, beck-aktuell, Kyiv Independent, 18./19.12.2026"
+   },
+   {
+    "zusatz": true,
+    "art": "nachricht",
+    "kicker": "Politik · Bundesrat",
+    "titel": "35 Gesetze: Was ab 2027 gilt.",
+    "rot": "ab 2027 gilt.",
+    "text": "Stromsteuer runter, Zuckersteuer ab 2028, Pflegebeitrag für Kinderlose, Spritpreisdeckel ab 6. Januar. Im Karussell mit Quellen. Link in der Bio.",
+    "quelle": "Bundesrat, 18.12.2026",
+    "theme": "dark",
+    "bild": null
+   },
+   {
+    "zusatz": true,
+    "art": "nachricht",
+    "kicker": "Wirtschaft · Strom",
+    "titel": "Stromsteuer sinkt. Viele Preise steigen trotzdem.",
+    "rot": "Viele Preise steigen trotzdem.",
+    "text": "Laut Verivox sind rund 3,7 Millionen Haushalte von Erhöhungen betroffen. Im Beispiel mit 4.000 kWh bleiben nach der Steuersenkung etwa 35 Euro Mehrkosten. Link in der Bio.",
+    "quelle": "Verivox über ms-aktuell, 24.11.2026; Verbraucherzentrale",
+    "theme": "dark",
+    "bild": null
    }
   ]
  },
