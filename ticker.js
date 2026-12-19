@@ -2,31 +2,31 @@
    Format: {z: Zeitpunkt der Quelle (ISO), t: Meldung in einem Satz, q: Quelle, u: Link}.
    Meldungen, die älter als 24 Stunden sind, blendet die Startseite von selbst aus. stand = letzte Durchsicht. */
 window.TICKER = {
- "stand": "2026-12-18T21:40:00+01:00",
+ "stand": "2026-12-19T05:48:00+01:00",
  "items": [
   {
-   "z": "2026-12-18T04:30:00+01:00",
-   "t": "Der Bundestag beschließt Pflichtübungen für Reservisten von bis zu zwölf Wochen im Jahr; bis 2033 sollen mindestens 200.000 Reservisten einsatzbereit sein",
-   "q": "ZDFheute",
-   "u": "https://www.zdfheute.de/politik/deutschland/reserve-bundeswehr-gesetz-uebungen-verstaerkung-100.html"
+   "z": "2026-12-18T17:20:00+01:00",
+   "t": "Der Bund übernimmt 50 Prozent an der Panzerschmiede KNDS; die KfW hat den Kaufvertrag unterzeichnet, Frankreich behält seine 50 Prozent, einen Kaufpreis nennt die Meldung nicht",
+   "q": "Handelsblatt (dpa)",
+   "u": "https://www.handelsblatt.com/politik/deutschland/verteidigung-bund-steigt-mit-50-prozent-bei-panzerschmiede-knds-ein/100279065.html"
   },
   {
-   "z": "2026-12-18T12:25:00+01:00",
-   "t": "Der Bundesrat richtet mit zwölf von 16 Ländern eine Bund-Länder-Arbeitsgruppe zur ergebnisoffenen Prüfung eines AfD-Verbotsverfahrens ein",
-   "q": "ZDFheute",
-   "u": "https://www.zdfheute.de/politik/deutschland/bundesrat-afd-verbot-pruefverfahren-beschluss-100.html"
+   "z": "2026-12-18T18:00:00+01:00",
+   "t": "Der Bundesrat billigt 35 Gesetze, darunter den Spritpreisdeckel ab 6. Januar und die Senkung der Stromsteuer auf das EU-Mindestmaß ab 1. Januar",
+   "q": "beck-aktuell",
+   "u": "https://beck-aktuell.de/heute-im-recht/rechtspolitik-gesetzgebung/bundesrat-gesetze-afd-spritpreisdeckel-bundeshaushalt-stromsteuer-pflegereform-2026-12-18"
   },
   {
-   "z": "2026-12-18T13:17:00+01:00",
-   "t": "Der Bundestag beschließt eine dreimonatige Speicherpflicht für IP-Adressen ohne Anfangsverdacht; Grüne, Linke und AfD stimmen dagegen",
-   "q": "ZDFheute",
-   "u": "https://www.zdfheute.de/politik/deutschland/ip-adressen-speicherpflicht-bundestag-100.html"
+   "z": "2026-12-19T01:23:00+01:00",
+   "t": "Laut rumänischen Behörden treffen Drohnen vor der Schwarzmeerküste drei Handelsschiffe; das Außenministerium spricht von unverantwortlicher Eskalation und macht Russland verantwortlich",
+   "q": "Kyiv Independent",
+   "u": "https://kyivindependent.com/drones-strike-3-ships-off-romanias-black-sea-coast/"
   },
   {
-   "z": "2026-12-18T17:00:00+01:00",
-   "t": "Die Bundesnetzagentur genehmigt die Portoerhöhung: Ein Standardbrief kostet laut ZDFheute ab Januar 1,15 Euro, 20 Cent mehr als bisher",
-   "q": "ZDFheute",
-   "u": "https://www.zdfheute.de/briefing/bundesrat-afd-ip-adressen-verkehr-feiertage-regionalliga-zdfheute-update-100.html"
+   "z": "2026-12-19T04:06:00+01:00",
+   "t": "Zehn Jahre nach dem Anschlag am Breitscheidplatz gedenkt Berlin heute der Opfer; um 20.02 Uhr läuten die Glocken 13-mal",
+   "q": "Yahoo Nachrichten (dpa)",
+   "u": "https://de.nachrichten.yahoo.com/gedenken-weihnachtsmarktanschlag-berliner-breitscheidplatz-zehn-030651186.html"
   }
  ]
 };

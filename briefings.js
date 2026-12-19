@@ -1,5 +1,61 @@
 window.BRIEFINGS = [
  {
+  "datum": "2026-12-19",
+  "morgen": {
+   "titel": "Morning Briefing",
+   "audio": null,
+   "dauer": null,
+   "themen": [
+    "Verteidigung: Der Bund steigt laut dpa mit 50 Prozent beim Panzerbauer KNDS ein; Frankreich behält seine 50 Prozent",
+    "Bundesrat: Laut beck-aktuell billigt die Länderkammer 35 Gesetze, darunter Spritpreisdeckel ab 6. Januar, Stromsteuersenkung und höheren Pflegebeitrag für Kinderlose",
+    "Schwarzes Meer: Laut rumänischen Behörden treffen Drohnen drei Handelsschiffe vor Rumäniens Küste; das Außenministerium macht Russland verantwortlich",
+    "Gedenken: Zehn Jahre nach dem Anschlag am Breitscheidplatz erinnert Berlin heute Abend an die 13 Todesopfer",
+    "Heute: Gedenken am Breitscheidplatz, Andacht 18.30 Uhr, Glockenschläge 20.02 Uhr; am Montag Konjunkturbarometer des DIW und Verbrauchervertrauen der Eurozone"
+   ],
+   "text": [
+    "Guten Morgen. Hier ist dein Morning Briefing von DoytschlandTv für Samstag, den 19. Dezember.",
+    "Verteidigung: Der Bund übernimmt 50 Prozent an der Panzerschmiede KNDS. Die Förderbank KfW hat im Auftrag der Bundesregierung den Kaufvertrag unterzeichnet; die andere Hälfte hält weiter der französische Staat. Einen Kaufpreis nennen die Meldungen nicht. Wirtschaftsministerin Katherina Reiche sagte, die Beteiligung sichere die Verteidigungsfähigkeit strategisch; Verteidigungsminister Boris Pistorius nannte KNDS unverzichtbar für die Einsatzbereitschaft des Heeres (dpa, Handelsblatt, 18.12.2026).",
+    "Bundesrat: Die Länderkammer hat 35 Gesetze gebilligt, die der Bundestag bereits beschlossen hatte. Der Spritpreisdeckel gilt ab dem 6. Januar, der Tankrabatt läuft zum Jahresende aus. Der Zuschlag für Kinderlose in der Pflegeversicherung steigt zum 1. Januar von 0,6 auf 0,9 Punkte, der Beitrag für sie liegt dann bei 4,5 Prozent. Die Stromsteuer kann ab 1. Januar für alle Haushalte und die Wirtschaft auf das EU-Mindestmaß sinken, zunächst für ein Jahr; die Ausfälle werden mit 5 Milliarden Euro kalkuliert. Der Haushalt 2027 sieht Ausgaben von 555,94 Milliarden Euro vor (beck-aktuell, 18.12.2026).",
+    "Schwarzes Meer: Vor der rumänischen Küste sind am Freitag laut rumänischen Behörden drei Handelsschiffe in zwei getrennten Vorfällen von Drohnen getroffen worden. Betroffen sind die Oris Sofi (Flagge Panama), die GMA Sultan (Togo) und die Queen B II (Zypern). Auf der Oris Sofi brach ein Feuer aus, der Kapitän wurde verletzt gerettet. Das rumänische Außenministerium sprach von einer unverantwortlichen Eskalation und machte Russland verantwortlich; die Behörden nannten laut Kyiv Independent nicht, woher die Drohnen kamen (Kyiv Independent, 19.12.2026).",
+    "Gedenken: Am Samstag jährt sich der Anschlag auf dem Berliner Breitscheidplatz zum zehnten Mal. Zwölf Menschen starben am Abend des 19. Dezember 2016, ein weiteres Opfer starb im Oktober 2021 an den Folgen. Erwartet werden Bundespräsident Frank-Walter Steinmeier und Berlins Regierender Bürgermeister Kai Wegner (Yahoo Nachrichten/dpa, berlin.de, 19.12.2026).",
+    "Heute: Andacht in der Kaiser-Wilhelm-Gedächtniskirche um 18.30 Uhr, danach Gedenken am Mahnmal; um 20.02 Uhr, zur Tatzeit, läuten die Glocken 13-mal. Die Zahl des Tages: 555,94 Milliarden Euro Ausgaben sieht der Bundeshaushalt 2027 vor.",
+    "Diese Woche: Am Montag, 21. Dezember, folgen um 10.30 Uhr das Konjunkturbarometer des DIW, um 12 Uhr der Bundesbank-Monatsbericht und um 16 Uhr das Verbrauchervertrauen der Eurozone; bei VW berät die IG Metall über Warnstreiks ab Januar (dpa-AFX Tagesvorschau).",
+    "Das Briefing gibt es auch als Story auf Instagram."
+   ]
+  },
+  "abend": null,
+  "karussells": [],
+  "storys": [
+   {
+    "zusatz": true,
+    "art": "nachricht",
+    "typ": "betrifft",
+    "band": "Briefing",
+    "label": "Gestern und zuletzt",
+    "titel": "Was am Freitag wichtig war",
+    "punkte": [
+     {
+      "kopf": "KNDS-Einstieg",
+      "text": "Der Bund übernimmt 50 Prozent am Panzerbauer KNDS; Frankreich behält seine 50 Prozent."
+     },
+     {
+      "kopf": "Bundesrat",
+      "text": "35 Gesetze gebilligt: Spritpreisdeckel ab 6. Januar, Stromsteuer runter, Pflegebeitrag für Kinderlose 4,5 Prozent."
+     },
+     {
+      "kopf": "Schiffe vor Rumänien",
+      "text": "Laut Rumänien treffen Drohnen drei Handelsschiffe; das Außenministerium macht Russland verantwortlich."
+     },
+     {
+      "kopf": "Breitscheidplatz",
+      "text": "Zehn Jahre nach dem Anschlag gedenkt Berlin heute der 13 Todesopfer; Glocken um 20.02 Uhr."
+     }
+    ],
+    "quelle": "dpa, Handelsblatt, beck-aktuell, Kyiv Independent, 18./19.12.2026"
+   }
+  ]
+ },
+ {
   "datum": "2026-12-18",
   "morgen": {
    "titel": "Morning Briefing",
