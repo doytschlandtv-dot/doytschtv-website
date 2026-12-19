@@ -2,31 +2,31 @@
    Format: {z: Zeitpunkt der Quelle (ISO), t: Meldung in einem Satz, q: Quelle, u: Link}.
    Meldungen, die älter als 24 Stunden sind, blendet die Startseite von selbst aus. stand = letzte Durchsicht. */
 window.TICKER = {
- "stand": "2026-12-19T05:48:00+01:00",
+ "stand": "2026-12-19T21:40:00+01:00",
  "items": [
   {
-   "z": "2026-12-18T17:20:00+01:00",
-   "t": "Der Bund übernimmt 50 Prozent an der Panzerschmiede KNDS; die KfW hat den Kaufvertrag unterzeichnet, Frankreich behält seine 50 Prozent, einen Kaufpreis nennt die Meldung nicht",
-   "q": "Handelsblatt (dpa)",
-   "u": "https://www.handelsblatt.com/politik/deutschland/verteidigung-bund-steigt-mit-50-prozent-bei-panzerschmiede-knds-ein/100279065.html"
+   "z": "2026-12-19T09:21:00+01:00",
+   "t": "Laut dpa-AFX treffen Drohnen drei Handelsschiffe vor Rumäniens Küste; Rumänien macht Russland verantwortlich, Russland weist das laut dpa-AFX zurück",
+   "q": "dpa-AFX (onvista)",
+   "u": "https://www.onvista.de/news/2026/12-19-rumaenien-wirft-russland-drohnenangriffe-auf-handelsschiffe-vor-0-10-26594894"
   },
   {
-   "z": "2026-12-18T18:00:00+01:00",
-   "t": "Der Bundesrat billigt 35 Gesetze, darunter den Spritpreisdeckel ab 6. Januar und die Senkung der Stromsteuer auf das EU-Mindestmaß ab 1. Januar",
-   "q": "beck-aktuell",
-   "u": "https://beck-aktuell.de/heute-im-recht/rechtspolitik-gesetzgebung/bundesrat-gesetze-afd-spritpreisdeckel-bundeshaushalt-stromsteuer-pflegereform-2026-12-18"
+   "z": "2026-12-19T14:19:00+01:00",
+   "t": "Innenminister Dobrindt will die vom Bundesrat gebilligte Arbeitsgruppe zur AfD-Verbotsprüfung laut Bild nicht einberufen und schlägt ein Gremium aus sechs Richtern vor",
+   "q": "taz",
+   "u": "https://taz.de/Dobrindt-gegen-AG-zur-Pruefung-eines-AfD-Verbots/!6239967/"
   },
   {
-   "z": "2026-12-19T01:23:00+01:00",
-   "t": "Laut rumänischen Behörden treffen Drohnen vor der Schwarzmeerküste drei Handelsschiffe; das Außenministerium spricht von unverantwortlicher Eskalation und macht Russland verantwortlich",
-   "q": "Kyiv Independent",
-   "u": "https://kyivindependent.com/drones-strike-3-ships-off-romanias-black-sea-coast/"
+   "z": "2026-12-19T15:26:00+01:00",
+   "t": "Rumäniens Präsident Dan sieht laut Berliner Zeitung keinen Zweifel an russischer Herkunft der Drohnen; der Kapitän der Oris Sofi wird vermisst, eine unabhängige Bestätigung fehlt",
+   "q": "Berliner Zeitung",
+   "u": "https://www.berliner-zeitung.de/article/drohnenangriffe-schwarzes-meer-rumaenien-macht-russland-verantwortlich-10719130"
   },
   {
-   "z": "2026-12-19T04:06:00+01:00",
-   "t": "Zehn Jahre nach dem Anschlag am Breitscheidplatz gedenkt Berlin heute der Opfer; um 20.02 Uhr läuten die Glocken 13-mal",
-   "q": "Yahoo Nachrichten (dpa)",
-   "u": "https://de.nachrichten.yahoo.com/gedenken-weihnachtsmarktanschlag-berliner-breitscheidplatz-zehn-030651186.html"
+   "z": "2026-12-19T20:15:00+01:00",
+   "t": "Linke, Grüne und Bremer SPD kritisieren Dobrindts Haltung zur Arbeitsgruppe; ob sie zustande kommt, ist laut ZDFheute offen",
+   "q": "ZDFheute",
+   "u": "https://www.zdfheute.de/politik/deutschland/dobrindt-kritik-afd-verbot-pruefung-100.html"
   }
  ]
 };

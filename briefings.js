@@ -23,7 +23,44 @@ window.BRIEFINGS = [
     "Das Briefing gibt es auch als Story auf Instagram."
    ]
   },
-  "abend": null,
+  "abend": {
+   "titel": "Tagesrückblick",
+   "audio": null,
+   "dauer": null,
+   "themen": [
+    "AfD-Verbotsprüfung: Zwölf Länder stimmen im Bundesrat für eine Arbeitsgruppe; Innenminister Dobrindt will sie laut Bild nicht einberufen",
+    "Schwarzes Meer: Nach den Drohnenangriffen auf drei Handelsschiffe wird der Kapitän der Oris Sofi vermisst; Korrektur zum Morgen",
+    "Gedenken: Berlin erinnert zehn Jahre nach dem Anschlag am Breitscheidplatz an 13 Todesopfer"
+   ],
+   "text": [
+    "Guten Abend. Hier ist dein Tagesrückblick von DoytschlandTv, Samstag, 19. Dezember.",
+    "AfD-Verbotsprüfung: Am Freitag haben zwölf von 16 Ländern im Bundesrat für eine Bund-Länder-Arbeitsgruppe gestimmt, die prüfen soll, ob ein Verbotsantrag gegen die AfD beim Bundesverfassungsgericht Aussicht auf Erfolg hätte. Sachsen-Anhalt und Bayern stimmten dagegen, Hessen und Sachsen enthielten sich. Die Gruppe soll laut taz bis zum 1. November 2027 Ergebnisse vorlegen. Bundesinnenminister Alexander Dobrindt, CSU, will sie laut einem Bericht der Bild nicht einberufen, weil dort auch ein Vertreter Sachsen-Anhalts säße und er keine nachrichtendienstlichen Informationen teilen wolle. Stattdessen schlägt er ein Gremium aus sechs unabhängigen Richtern vor, das die Verfassungstreue von Parteien begutachten soll. Kanzleramtsministerin Nina Warken, CDU, nannte den Vorschlag laut taz konstruktiv und kündigte Gespräche mit den Ländern an; Justizministerin Stefanie Hubig, SPD, will keine neuen Verfahrensdebatten. Ob die Arbeitsgruppe zustande kommt, ist laut ZDFheute offen. Kritik kam von Linken, Grünen und der Bremer SPD; AfD-Chefin Alice Weidel sprach von einem konzentrierten Angriff auf die Opposition, das ist ihre Eigendarstellung. Unsere Einordnung: Eine Prüfung der Erfolgsaussichten ist noch kein Verbotsantrag; ob ein Verbot gerechtfertigt wäre, würde allein das Bundesverfassungsgericht entscheiden (taz, 19.12.2026; ZDFheute, 19.12.2026).",
+    "Schwarzes Meer: Eine Korrektur zu unserem Morning Briefing. Dort hieß es, der Kapitän der Oris Sofi sei verletzt gerettet worden. Nach späteren Meldungen von dpa-AFX und Berliner Zeitung wird er weiterhin vermisst; ein weiteres Besatzungsmitglied wurde verletzt. Die Oris Sofi fährt unter panamaischer Flagge und wurde am Freitag nahe Sulina getroffen. Drohnen trafen am Freitag drei Handelsschiffe vor der rumänischen Küste. Rumäniens Präsident Nicușor Dan sagte laut Berliner Zeitung, es bestehe kein Zweifel an einem russischen Ursprung der Drohnen, und stützte sich dabei auf deren Flugbahn; eine unabhängige Bestätigung lag zunächst nicht vor. Russland weist laut dpa-AFX die Verantwortung zurück. Laut Reuters wurden seit Oktober 18 Schiffe in oder nahe den Hoheitsgewässern Rumäniens und Bulgariens von Drohnen getroffen. Unsere Einordnung: Zivile Handelsschiffe sind nach dem Völkerrecht keine zulässigen militärischen Ziele, wer auch immer sie angreift (dpa-AFX, 19.12.2026; Berliner Zeitung, 19.12.2026).",
+    "Gedenken: Zehn Jahre nach dem Anschlag auf den Weihnachtsmarkt am Breitscheidplatz erinnert Berlin an die Opfer. Zwölf Menschen starben am 19. Dezember 2016, ein 13. Opfer erlag im Oktober 2021 seinen Verletzungen. Laut Programm der Berliner Senatskanzlei, Stand 9. Dezember, begann um 18.30 Uhr eine Andacht in der Gedächtniskirche, danach sollten die 13 Namen verlesen werden; um 20.02 Uhr, zur Tatzeit, sollten die Glocken 13-mal läuten. Bundespräsident Frank-Walter Steinmeier und Berlins Regierender Bürgermeister Kai Wegner sollten sprechen. Über den Verlauf und die Inhalte der Reden lag uns bis Redaktionsschluss keine gelesene Meldung vor (Senatskanzlei Berlin, 9.12.2026; dpa über Volksstimme, 20.11.2026).",
+    "Morgen: Laut dpa-AFX-Wochenvorschau, Stand 18. Dezember, sind für Sonntag keine Konjunktur-, Unternehmens- oder sonstigen Termine eingetragen. Am Montag folgen das DIW-Konjunkturbarometer, um 12 Uhr der Monatsbericht der Bundesbank und um 16 Uhr das vorläufige Verbrauchervertrauen der Eurozone.",
+    "Das war der Tagesrückblick. Zu jedem Thema gibt es ein Karussell auf Instagram und TikTok und die ausführliche Fassung auf unserer Website. Einen guten Abend wünscht dir DoytschlandTv."
+   ],
+   "quellen": [
+    {
+     "titel": "taz, 19.12.2026"
+    },
+    {
+     "titel": "ZDFheute, 19.12.2026"
+    },
+    {
+     "titel": "dpa-AFX (onvista), 19.12.2026"
+    },
+    {
+     "titel": "Berliner Zeitung, 19.12.2026"
+    },
+    {
+     "titel": "Senatskanzlei Berlin, 9.12.2026"
+    },
+    {
+     "titel": "dpa-AFX Wochenvorschau (onvista), 18.12.2026"
+    }
+   ]
+  },
   "karussells": [
    {
     "zusatz": true,
