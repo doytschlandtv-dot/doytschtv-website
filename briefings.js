@@ -209,6 +209,93 @@ window.BRIEFINGS = [
       "frage": "Hat dein Anbieter die Preise erhöht?"
      }
     ]
+   },
+   {
+    "zusatz": true,
+    "thema": "Spritpreisdeckel: Was ab 6. Januar an der Zapfsäule gilt",
+    "caption": "Ab dem 6. Januar gilt in Deutschland ein Spritpreisdeckel. Jeden Werktag berechnet die Markttransparenzstelle beim Bundeskartellamt einen Höchstpreis je Liter für Super E5, Super E10 und Diesel. Gleichzeitig laufen der Tankrabatt von knapp 17 Cent je Liter und die 12-Uhr-Regel zum Jahreswechsel aus. Wir erklären, wie der Deckel funktioniert, was wann gilt und was Fachleute dazu sagen. Quellen auf unserer Website, Link in der Bio. Was erwartest du vom Spritpreisdeckel?",
+    "hashtags": "#doytschlandtv #spritpreisdeckel #tanken #benzinpreis #dieselpreis #tankrabatt #2027 #verbraucher #nachrichten #einordnung",
+    "slides": [
+     {
+      "typ": "hook",
+      "kicker": "Mobilität · Tanken",
+      "titel": "Spritpreisdeckel: Was ab 6. Januar an der Zapfsäule gilt",
+      "rot": "ab 6. Januar"
+     },
+     {
+      "typ": "fakten",
+      "label": "Der Beschluss",
+      "titel": "Ein staatlicher Höchstpreis für Benzin und Diesel.",
+      "text": "Der Bundestag beschloss das Gesetz am 11. Dezember, der Bundesrat stimmte am 18. Dezember zu. Ziel laut Bundesregierung: missbräuchliche Preisaufschläge unterbinden. Anlass sind die wegen der Lage am Persischen Golf gestiegenen Preise.",
+      "quelle": "Bundesregierung, Stand 18.12.2026"
+     },
+     {
+      "typ": "betrifft",
+      "label": "So funktioniert er",
+      "titel": "Wer rechnet was aus?",
+      "punkte": [
+       {
+        "kopf": "Jeden Werktag",
+        "text": "Die Markttransparenzstelle beim Bundeskartellamt berechnet Montag bis Freitag einen Höchstpreis je Liter für Super E5, E10 und Diesel."
+       },
+       {
+        "kopf": "Drei Bausteine",
+        "text": "Großhandelspreis, feste Bruttomarge der Tankstelle sowie Steuern und Abgaben."
+       },
+       {
+        "kopf": "Nur nach oben begrenzt",
+        "text": "Tankstellen dürfen den Höchstpreis nicht überschreiten. Günstiger ist erlaubt."
+       },
+       {
+        "kopf": "Autobahn",
+        "text": "An Autobahntankstellen liegt die Obergrenze 35 Cent höher."
+       }
+      ],
+      "quelle": "ms-aktuell und Verkehrsrundschau, 16.12.2026; t-online; infranken.de"
+     },
+     {
+      "typ": "betrifft",
+      "label": "Der Zeitplan",
+      "titel": "Was wann gilt.",
+      "punkte": [
+       {
+        "kopf": "31. Dezember",
+        "text": "Letzter Tag mit Tankrabatt und 12-Uhr-Regel."
+       },
+       {
+        "kopf": "1. bis 5. Januar",
+        "text": "Volle Energiesteuer, noch kein Höchstpreis."
+       },
+       {
+        "kopf": "6. Januar",
+        "text": "Der Deckel gilt erstmals. Der erste Höchstpreis erscheint am 5. Januar."
+       },
+       {
+        "kopf": "Laufzeit",
+        "text": "Zunächst bis Ende April, verlängerbar. Länder dürfen abweichende Höchstpreise setzen, bis hin zu Postleitzahlgebieten."
+       }
+      ],
+      "quelle": "buerger-geld.org; Berliner Zeitung; Stuttgarter Zeitung; t-online, Dez. 2026"
+     },
+     {
+      "typ": "zahl",
+      "label": "Der Tankrabatt endet",
+      "zahl": "17 Cent",
+      "text": "Steuerentlastung je Liter, genauer knapp 17 Cent, laufen zum Jahreswechsel aus. Bei 50 Litern sind das knapp 8,50 Euro. Der Deckel ersetzt das nicht: Er begrenzt nur den Preis, den Tankstellen höchstens verlangen dürfen.",
+      "quelle": "Verkehrsrundschau, 16.12.2026; eigene Rechnung: 50 Liter × 17 Cent"
+     },
+     {
+      "typ": "einordnung",
+      "label": "Was Fachleute sagen",
+      "titel": "Ob der Deckel Preise senkt, ist umstritten.",
+      "text": "Das Kiel Institut erwartet wenig Preiseffekt, das RWI sieht ohne die 12-Uhr-Regel eine noch geringere Wirkung. Der ADAC sagt: Ein Höchstpreis kann kurzfristig vor extremen Preisspitzen schützen, garantiert aber nicht automatisch niedrigere Preise.",
+      "quelle": "t-online, 18.12.2026; ADAC über autohaus.de, 23.9.2026"
+     },
+     {
+      "typ": "cta",
+      "frage": "Was erwartest du vom Spritpreisdeckel?"
+     }
+    ]
    }
   ],
   "storys": [
@@ -258,6 +345,17 @@ window.BRIEFINGS = [
     "rot": "Viele Preise steigen trotzdem.",
     "text": "Laut Verivox sind rund 3,7 Millionen Haushalte von Erhöhungen betroffen. Im Beispiel mit 4.000 kWh bleiben nach der Steuersenkung etwa 35 Euro Mehrkosten. Link in der Bio.",
     "quelle": "Verivox über ms-aktuell, 24.11.2026; Verbraucherzentrale",
+    "theme": "dark",
+    "bild": null
+   },
+   {
+    "zusatz": true,
+    "art": "nachricht",
+    "kicker": "Mobilität · Tanken",
+    "titel": "Spritpreisdeckel: Das gilt ab 6. Januar.",
+    "rot": "ab 6. Januar.",
+    "text": "Jeden Werktag ein Höchstpreis für E5, E10 und Diesel. Der Tankrabatt von knapp 17 Cent endet zum Jahreswechsel. Im Karussell mit Quellen. Link in der Bio.",
+    "quelle": "Verkehrsrundschau, ms-aktuell, 16.12.2026",
     "theme": "dark",
     "bild": null
    }
