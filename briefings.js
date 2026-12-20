@@ -1,5 +1,62 @@
 window.BRIEFINGS = [
  {
+  "datum": "2026-12-20",
+  "morgen": {
+   "titel": "Morning Briefing",
+   "audio": null,
+   "dauer": null,
+   "themen": [
+    "Serbien: Laut New York Times machen US-Geheimdienste Russland für die Explosionen in der Sprengstofffabrik Baric verantwortlich; offiziell ist die Ursache ungeklärt",
+    "Frankreich: Laut Innenministerium demonstrieren 73.000 Menschen gegen hohe Preise und soziale Ungleichheit, 662 Festnahmen",
+    "AfD-Prüfung: Ministerpräsident Özdemir fordert von Bund und Ländern Kompromissbereitschaft bei der Arbeitsgruppe; Innenminister Dobrindt will stattdessen ein Richtergremium",
+    "Bahn: Beim Zusammenstoß eines ICE mit einem Auto an einem Bahnübergang bei Potsdam sterben zwei Menschen; die Strecke bleibt teilweise gesperrt",
+    "Heute und diese Woche: Vierter Advent; Montag DIW-Konjunkturbarometer, Bundesbank-Monatsbericht und Verbrauchervertrauen der Eurozone"
+   ],
+   "text": [
+    "Guten Morgen. Hier ist dein Morning Briefing von DoytschlandTv für Sonntag, den 20. Dezember.",
+    "Serbien: Nach den Explosionen in der Sprengstofffabrik Baric südwestlich von Belgrad vor einer Woche sind 16 Menschen gestorben, mehr als 1.700 wurden verletzt. Laut New York Times gehen die US-Geheimdienste davon aus, dass der russische Auslandsgeheimdienst GRU die Detonationen herbeigeführt hat; die Zeitung beruft sich auf Regierungsvertreter und einen Geheimdienstvertreter eines verbündeten Landes. Weder der russische Auslandsgeheimdienst noch russische oder serbische Offizielle äußerten sich dazu. Offiziell ist die Ursache nicht geklärt; Übergangspräsident Aleksandar Cupic kündigte an, die Untersuchung zu internationalisieren (tagesschau.de, 20.12.2026).",
+    "Frankreich: Am zehnten Protestsamstag gegen hohe Lebenshaltungskosten, soziale Ungleichheit und Sozialabbau gingen laut Innenministerium rund 73.000 Menschen auf die Straße, darunter 5.500 in Paris; die Studentenvereinigung nennt mehr als 100.000. Laut Innenminister Laurent Nuñez wurden bis zum Abend 662 Personen festgenommen, 70.000 Sicherheitskräfte waren im Einsatz. Vor allem in Paris kam es zu Sachbeschädigungen und versuchten Plünderungen (tagesschau.de, 19.12.2026).",
+    "AfD-Prüfung: Im Bundesrat stimmten am Freitag zwölf der 16 Länder für eine Bund-Länder-Arbeitsgruppe, die bis zum 1. November 2027 ergebnisoffen prüfen soll, ob ein AfD-Verbotsantrag Aussicht auf Erfolg hätte. Innenminister Alexander Dobrindt sieht das kritisch, weil auch ein Vertreter der AfD-geführten Landesregierung in Sachsen-Anhalt Zugang zu nachrichtendienstlichen Informationen erhalten könnte; er schlägt ein Gremium aus sechs Richtern vor. Baden-Württembergs Ministerpräsident Cem Özdemir sagte der Bild am Sonntag, er teile die Bedenken beim Geheimschutz, das müsse sich aber organisatorisch lösen lassen; es gehe nicht um das Ob, sondern um das Wie der Zusammenarbeit (tagesschau.de, 20.12.2026).",
+    "Bahn: Gegen Mitternacht erfasste der ICE 655 aus Bonn kurz vor der Potsdamer Stadtgrenze ein Auto an einem Bahnübergang; die beiden Insassen starben. Der Steuerwagen des Zuges entgleiste, laut Polizei wurde keiner der 115 Fahrgäste verletzt. Ob die Schranke geschlossen war, müssen die Ermittler klären. Die Strecke ist die Umleitungsroute für die wegen Generalsanierung gesperrte Verbindung Berlin–Hannover; ein kurzer Abschnitt bleibt gesperrt (tagesschau.de, 19.12.2026).",
+    "Heute: Vierter Advent; laut dpa-AFX-Wochenvorschau stehen für den Sonntag keine Termine an.",
+    "Diese Woche: Am Montag erscheinen das DIW-Konjunkturbarometer, um 12 Uhr der Monatsbericht der Bundesbank und um 16 Uhr das vorläufige Verbrauchervertrauen der Eurozone. Am Dienstag legen unter anderem Hornbach und Baywa Zahlen vor, am Mittwoch kommen in den USA BIP und PCE-Preisindex (dpa-AFX, onvista, 18.12.2026).",
+    "Zahl des Tages: 662 Festnahmen meldete das französische Innenministerium bis zum Samstagabend bei rund 73.000 Demonstrierenden (tagesschau.de, 19.12.2026).",
+    "Das Briefing gibt es auch als Story auf Instagram."
+   ]
+  },
+  "abend": null,
+  "karussells": [],
+  "storys": [
+   {
+    "zusatz": true,
+    "art": "nachricht",
+    "typ": "betrifft",
+    "band": "Briefing",
+    "label": "Gestern und zuletzt",
+    "titel": "Was am Samstag wichtig war",
+    "punkte": [
+     {
+      "kopf": "Serbien-Explosion",
+      "text": "Laut New York Times verdächtigen US-Geheimdienste Russland; offiziell ist die Ursache offen."
+     },
+     {
+      "kopf": "Proteste Frankreich",
+      "text": "Laut Innenministerium 73.000 Menschen auf der Straße, 662 Festnahmen."
+     },
+     {
+      "kopf": "AfD-Prüfung",
+      "text": "Özdemir fordert Kooperation; Dobrindt will statt Arbeitsgruppe ein Richtergremium."
+     },
+     {
+      "kopf": "ICE-Unfall",
+      "text": "Bei Potsdam rammt ein ICE ein Auto am Bahnübergang: zwei Tote, Fahrgäste unverletzt."
+     }
+    ],
+    "quelle": "tagesschau.de, 19./20.12.2026"
+   }
+  ]
+ },
+ {
   "datum": "2026-12-19",
   "morgen": {
    "titel": "Morning Briefing",
