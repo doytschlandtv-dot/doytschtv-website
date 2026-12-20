@@ -24,7 +24,38 @@ window.BRIEFINGS = [
     "Das Briefing gibt es auch als Story auf Instagram."
    ]
   },
-  "abend": null,
+  "abend": {
+   "titel": "Tagesrückblick",
+   "audio": null,
+   "dauer": null,
+   "themen": [
+    "AfD-Verbotsprüfung: Streit um die Bund-Länder-Arbeitsgruppe; Wüst wirbt für einen Kompromiss mit Dobrindts Richtergremium",
+    "Berlin: Islamistischer Gefährder bis 25. Dezember in Unterbindungsgewahrsam, nachdem er laut Zeit trotz Verbots Weihnachtsmärkte betrat",
+    "Libanon: Tödliche Schüsse bei Hisbollah-Großkundgebung gegen die geplante Entwaffnung"
+   ],
+   "text": [
+    "Guten Abend. Hier ist dein Tagesrückblick von DoytschlandTv, Sonntag, 20. Dezember.",
+    "AfD-Verbotsprüfung: Aus dem Morning Briefing bleibt der Streit um die Arbeitsgruppe das Thema des Tages. Am Freitag hatten zwölf von 16 Ländern im Bundesrat für eine Bund-Länder-Arbeitsgruppe gestimmt, die bis zum 1. November 2027 prüfen soll, ob ein Verbotsantrag gegen die AfD beim Bundesverfassungsgericht Aussicht auf Erfolg hätte. Bayern und Sachsen-Anhalt stimmten dagegen, Hessen und Sachsen enthielten sich. Bundesinnenminister Alexander Dobrindt, CSU, sieht die Gruppe kritisch, weil auch Sachsen-Anhalt mit einer AfD-geführten Landesregierung vertreten wäre und Zugang zu nachrichtendienstlichen Informationen erhalten könnte; er schlägt ein unabhängiges Gremium aus sechs Richtern vor. Nordrhein-Westfalens Ministerpräsident Hendrik Wüst, CDU, nannte diesen Vorschlag laut Rheinischer Post eine mögliche Brücke und hält die Differenzen für überwindbar. Baden-Württembergs Ministerpräsident Cem Özdemir, Grüne, teilt laut Bild am Sonntag die Bedenken beim Geheimschutz, hält sie aber organisatorisch für lösbar. SPD-Generalsekretär Tim Klüssendorf erwartet laut RND, dass der Bund die Arbeitsgruppe einsetzt; Grünen-Chef Felix Banaszak wirft Dobrindt laut Rheinischer Post vor, auf Zeit zu spielen. Der innenpolitische Sprecher der Unionsfraktion, Alexander Throm, CDU, nannte den Länder-Vorschlag laut Handelsblatt nicht zu Ende gedacht und verwies auf den Vorwurf einer parteipolitischen Motivation, den die AfD erhebt. Unsere Einordnung: Gestritten wird über das Verfahren, nicht über ein Verbot; eine Prüfung der Erfolgsaussichten ist noch kein Antrag, und über ein Parteiverbot würde allein das Bundesverfassungsgericht entscheiden (dpa-AFX, 20.12.2026).",
+    "Berlin: Ein 23-jähriger Deutscher aus der islamistischen Szene, den die Behörden als Gefährder führen, ist seit der Nacht auf Samstag in Gewahrsam. Laut Zeit hatte er gegen Auflagen verstoßen und trotz Verbots Weihnachtsmärkte in Berlin-Spandau und Dortmund betreten; die Polizei bestätigte diese Darstellung nicht. Eine Sprecherin der Berliner Polizei bestätigte auf Anfrage von dpa, dass ein Richter den Unterbindungsgewahrsam bestätigt hat; er gilt bis zum 25. Dezember, 23.59 Uhr. Zu den Motiven der Behörden äußerte sich die Polizei nicht. Unsere Einordnung: Der Gewahrsam ist eine Vorsorgemaßnahme gegen eine Einzelperson, kein Urteil, und sagt nichts über Musliminnen und Muslime insgesamt (dpa über Volksstimme, 20.12.2026).",
+    "Libanon: Bei einer Großkundgebung der Hisbollah in Beirut ist laut AFP mindestens ein Mensch durch Schüsse getötet worden; die Schüsse fielen auf Anhänger der Organisation. Ein Sprecher der libanesischen Armee bestätigte den Tod und die Festnahme eines mutmaßlichen Schützen, zu dessen Identität und Motiv es zunächst keine Angaben gab. Laut AFP protestierten Zehntausende gegen die geplante Entwaffnung der Miliz; die Hisbollah lehnt Gespräche mit Israel und ihre Entwaffnung ab, das ist ihre eigene Position. Eine im Juni unter US-Vermittlung vereinbarte Rahmenvereinbarung zwischen dem Libanon und Israel sieht laut AFP eine schrittweise Entwaffnung vor. Seit Anfang Dezember wurden bei Protesten im Libanon laut AFP mehr als 150 Angehörige der Sicherheitskräfte verletzt (AFP über Yahoo Nachrichten, 20.12.2026).",
+    "Morgen: Laut dpa-AFX-Tagesvorschau erscheint am Montag das DIW-Konjunkturbarometer, eine Uhrzeit nennt die Vorschau nicht. Um 12 Uhr folgt der Monatsbericht der Bundesbank, um 16 Uhr das vorläufige Verbrauchervertrauen der Eurozone. Politische Termine führt die Vorschau nicht auf.",
+    "Das war der Tagesrückblick. Zu jedem Thema gibt es ein Karussell auf Instagram und TikTok und die ausführliche Fassung auf unserer Website. Einen guten Abend wünscht dir DoytschlandTv."
+   ],
+   "quellen": [
+    {
+     "titel": "dpa-AFX (finanzen.at), 20.12.2026"
+    },
+    {
+     "titel": "dpa über Volksstimme, 20.12.2026"
+    },
+    {
+     "titel": "AFP über Yahoo Nachrichten, 20.12.2026"
+    },
+    {
+     "titel": "dpa-AFX Tagesvorschau (finanznachrichten.de), 18.12.2026"
+    }
+   ]
+  },
   "karussells": [],
   "storys": [
    {
