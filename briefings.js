@@ -1,5 +1,62 @@
 window.BRIEFINGS = [
  {
+  "datum": "2026-12-21",
+  "morgen": {
+   "titel": "Morning Briefing",
+   "audio": null,
+   "dauer": null,
+   "themen": [
+    "Steuerreform: Laut tagesschau.de kommt die Einkommensteuerreform nicht vor Weihnachten; Union und SPD streiten über die Verknüpfung mit Arbeitsmarktreformen",
+    "Israel: Laut Büro von Ministerpräsident Eisenkot beschließt die Regierung eine staatliche Untersuchungskommission zum Hamas-Angriff vom 7. Oktober 2023",
+    "Polen: Nach der Explosion in Serbien verstärkt Polen laut tagesschau.de den Schutz der Nitro-Chem-Fabrik, einem der wenigen TNT-Hersteller der NATO",
+    "Handel: Laut HDE-Umfrage sind 72 Prozent der Händler mit dem Wochenverlauf unzufrieden, 76 Prozent melden weniger Besucher als im Vorjahr",
+    "Heute und diese Woche: Montag DIW-Konjunkturbarometer, Bundesbank-Monatsbericht und Verbrauchervertrauen der Eurozone; Heiligabend bleibt die Börse Frankfurt geschlossen"
+   ],
+   "text": [
+    "Guten Morgen. Hier ist dein Morning Briefing von DoytschlandTv für Montag, den 21. Dezember.",
+    "Steuerreform: Union und SPD haben es laut tagesschau.de nicht geschafft, die Reform der Einkommensteuer so zu beschließen, dass sie zum Jahresbeginn 2027 in Kraft treten kann. Der stellvertretende Unionsfraktionschef Mathias Middelberg verweist auf die Verknüpfung mit Änderungen im Arbeitsrecht, der die SPD nicht zugestimmt habe. Die SPD-Finanzexpertin Frauke Heiligenstadt weist das zurück und sagt, die Koalition verknüpfe Dinge, die fachlich nicht zusammenhängen. SPD-Chef und Finanzminister Lars Klingbeil sagt, die Reform sei ausverhandelt und entlaste kleine und mittlere Einkommen um bis zu 600 Euro im Jahr. Kommt eine Einigung später, soll die Reform rückwirkend zum 1. Januar gelten; ob sich Union und SPD im Januar einigen, nennt der Artikel offen (tagesschau.de, 21.12.2026).",
+    "Israel: Laut dem Büro von Ministerpräsident Gadi Eisenkot hat die Regierung eine staatliche Untersuchungskommission zum Hamas-Angriff vom 7. Oktober 2023 beschlossen. Untersucht werden sollen der Angriff, seine Vorgeschichte und der anschließende Gaza-Krieg. Sein Vorgänger Benjamin Netanjahu hatte eine solche Kommission abgelehnt. Beim Angriff wurden rund 1.200 Menschen getötet und 251 in den Gazastreifen verschleppt. Laut Reuters (über Al-Monitor, 11.12.) legt die Regierung Thema und Umfang fest, die Mitglieder wählt der Präsident des Obersten Gerichts aus. Angehörige der Opfer hoffen laut tagesschau.de auf mehr Klarheit (ZDFheute, 14.12.2026; tagesschau.de, 21.12.2026).",
+    "Polen: Die Nitro-Chem im polnischen Bydgoszcz ist laut tagesschau.de einer der wenigen TNT-Hersteller der NATO; der Sprengstoff wird für Artilleriegeschosse gebraucht. Nach der Explosion in der Sprengstofffabrik in Serbien hat Polen den Schutz der Fabrik verstärkt. Verteidigungsminister Władysław Kosiniak-Kamysz sagte, jeder Betrieb, der Sprengstoffe oder Munition herstellt, müsse geschützt werden; für den staatlichen Rüstungskonzern PGZ würden neue Sicherheitsverordnungen ausgearbeitet. Die Ursache der Explosion in Serbien ist offiziell nicht geklärt (tagesschau.de, 21.12.2026; Keystone-SDA über blue News, 14.12.2026).",
+    "Handel: Laut einer Umfrage des Handelsverbands HDE unter rund 300 Einzelhändlern vom 11. bis 13. Dezember waren 72 Prozent mit dem Wochenverlauf unzufrieden, vor dem ersten Advent waren es 55 Prozent. 76 Prozent melden weniger Besucher als im Vorjahr, 61 Prozent bewerten die Aussichten negativ. Der HDE erwartet für November und Dezember einen Umsatz von 129,2 Milliarden Euro, nominal 2 Prozent mehr als 2025. Die tagesschau.de überschreibt ihre Bilanz mit: Weihnachtsgeschäft enttäuscht erneut (mobiFlip über HDE, 13.12.2026; tagesschau.de, 20.12.2026).",
+    "Heute: Das DIW-Konjunkturbarometer erscheint ohne festgelegte Uhrzeit, um 12 Uhr folgt der Monatsbericht der Bundesbank, um 16 Uhr das vorläufige Verbrauchervertrauen der Eurozone; Unternehmens- und Politiktermine sind nicht gelistet (dpa-AFX, 21.12.2026).",
+    "Diese Woche: Am Dienstag legen um 7 Uhr Hornbach Q3-Zahlen und um 14 Uhr Baywa Jahreszahlen vor. Am Mittwoch folgen um 14.30 Uhr in den USA BIP und PCE-Preisindex. An Heiligabend bleibt die Börse Frankfurt geschlossen, am 25. Dezember gibt es weltweit kaum Börsenhandel (dpa-AFX-Wochenvorschau, ariva.de).",
+    "Zahl des Tages: 72 Prozent der vom HDE befragten Händler waren mit dem Wochenverlauf unzufrieden; der Verband erwartet dennoch 129,2 Milliarden Euro Umsatz im November und Dezember, nominal 2 Prozent mehr als 2025 (HDE über mobiFlip, 13.12.2026).",
+    "Das Briefing gibt es auch als Story auf Instagram."
+   ]
+  },
+  "abend": null,
+  "karussells": [],
+  "storys": [
+   {
+    "zusatz": true,
+    "art": "nachricht",
+    "typ": "betrifft",
+    "band": "Briefing",
+    "label": "Gestern und zuletzt",
+    "titel": "Was am Sonntag wichtig war",
+    "punkte": [
+     {
+      "kopf": "Steuerreform",
+      "text": "Laut tagesschau.de kommt die Reform nicht vor Weihnachten; Union und SPD streiten über Verknüpfungen."
+     },
+     {
+      "kopf": "Kommission 7. Oktober",
+      "text": "Laut Büro von Eisenkot beschließt die Regierung eine staatliche Untersuchung des Hamas-Angriffs."
+     },
+     {
+      "kopf": "TNT-Fabrik Polen",
+      "text": "Nach der Explosion in Serbien verstärkt Polen laut tagesschau.de den Schutz der Nitro-Chem-Fabrik."
+     },
+     {
+      "kopf": "Weihnachtsgeschäft",
+      "text": "Laut HDE-Umfrage sind 72 Prozent der Händler unzufrieden, 76 Prozent melden weniger Besucher."
+     }
+    ],
+    "quelle": "tagesschau.de, 21.12.2026; ZDFheute, 14.12.2026; HDE über mobiFlip, 13.12.2026"
+   }
+  ]
+ },
+ {
   "datum": "2026-12-20",
   "morgen": {
    "titel": "Morning Briefing",

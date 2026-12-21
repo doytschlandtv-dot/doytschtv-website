@@ -2,31 +2,37 @@
    Format: {z: Zeitpunkt der Quelle (ISO), t: Meldung in einem Satz, q: Quelle, u: Link}.
    Meldungen, die älter als 24 Stunden sind, blendet die Startseite von selbst aus. stand = letzte Durchsicht. */
 window.TICKER = {
- "stand": "2026-12-20T21:45:00+01:00",
+ "stand": "2026-12-21T06:00:00+01:00",
  "items": [
   {
-   "z": "2026-12-20T02:08:00+01:00",
-   "t": "Laut New York Times machen US-Geheimdienste den russischen Auslandsgeheimdienst GRU für die Explosionen in der serbischen Sprengstofffabrik Baric verantwortlich; offiziell ist die Ursache ungeklärt",
+   "z": "2026-12-20T13:21:00+01:00",
+   "t": "Viele Händler sind laut tagesschau.de vom Weihnachtsgeschäft erneut enttäuscht, einige hoffen auf Käufe in letzter Minute",
    "q": "tagesschau.de",
-   "u": "https://www.tagesschau.de/ausland/europa/serbien-explosion-hintergrund-100.html"
+   "u": "https://www.tagesschau.de/wirtschaft/verbraucher/einzelhandel-weihnachten-geschaeft-100.html"
   },
   {
-   "z": "2026-12-20T10:57:00+01:00",
-   "t": "Ein islamistischer Gefährder bleibt in Berlin laut Polizeisprecherin per richterlich bestätigtem Unterbindungsgewahrsam bis zum 25. Dezember, 23.59 Uhr, in Gewahrsam; laut Zeit hatte er trotz Verbots Weihnachtsmärkte betreten, was die Polizei nicht bestätigte",
-   "q": "dpa über Volksstimme",
-   "u": "https://www.volksstimme.de/panorama/islamistischer-gefahrder-bis-weihnachten-in-gewahrsam-4377240"
+   "z": "2026-12-20T21:43:00+01:00",
+   "t": "Bei einer Kundgebung der Hisbollah gegen die libanesische Regierung in Beirut wird laut tagesschau.de mindestens ein Mensch getötet",
+   "q": "tagesschau.de",
+   "u": "https://www.tagesschau.de/ausland/asien/proteste-im-libanon-worum-geht-es-der-hisbollah-100.html"
   },
   {
-   "z": "2026-12-20T15:40:00+01:00",
-   "t": "Im Streit um die Arbeitsgruppe zur AfD-Verbotsprüfung wirbt NRW-Ministerpräsident Wüst laut Rheinischer Post für einen Kompromiss; Innenminister Dobrindt bleibt bei seinem Vorschlag eines Gremiums aus sechs Richtern",
-   "q": "dpa-AFX",
-   "u": "https://www.finanzen.at/nachrichten/aktien/roundup-2-wird-ein-afd-verbot-geprueft-wuest-dringt-auf-einigung-1036848225"
+   "z": "2026-12-21T02:15:00+01:00",
+   "t": "Unter Israels neuer Regierung soll eine Kommission die Hintergründe des Hamas-Angriffs vom 7. Oktober untersuchen; Angehörige der Opfer hoffen laut tagesschau.de auf mehr Klarheit",
+   "q": "tagesschau.de",
+   "u": "https://www.tagesschau.de/ausland/asien/israel-terrorangriff-hamas-aufarbeitung-100.html"
   },
   {
-   "z": "2026-12-20T16:19:00+01:00",
-   "t": "Bei einer Hisbollah-Großkundgebung in Beirut wird laut AFP mindestens ein Mensch durch Schüsse getötet; die Armee meldet die Festnahme eines mutmaßlichen Schützen",
-   "q": "AFP über Yahoo Nachrichten",
-   "u": "https://de.nachrichten.yahoo.com/mindestens-toter-sch%C3%BCsse-hisbollah-anh%C3%A4nger-151920312.html"
+   "z": "2026-12-21T03:27:00+01:00",
+   "t": "Nach der Explosion in Serbien hat Polen laut tagesschau.de den Schutz der Nitro-Chem-Fabrik in Bydgoszcz verstärkt, einem der wenigen TNT-Hersteller der NATO",
+   "q": "tagesschau.de",
+   "u": "https://www.tagesschau.de/ausland/europa/tnt-polen-nato-100.html"
+  },
+  {
+   "z": "2026-12-21T04:21:00+01:00",
+   "t": "Die schwarz-rote Koalition schafft es laut tagesschau.de nicht, die Einkommensteuerreform vor Weihnachten zu beschließen; Union und SPD streiten über die Verknüpfung mit Arbeitsmarktreformen",
+   "q": "tagesschau.de",
+   "u": "https://www.tagesschau.de/inland/innenpolitik/steuerreform-bundesregierung-100.html"
   }
  ]
 };
