@@ -102,7 +102,7 @@ window.BRIEFINGS = [
      },
      {
       "typ": "meinung",
-      "text": "Ich mache mir Sorgen. Bisher blieb es bei Steinen, Feuer und Blockaden. Aber unter Ben-Gvir wurden Waffenscheine ausgeweitet, und ich fürchte, dass aus einem Straßenprotest im Machtkampf bewaffnete Gewalt werden könnte. Dann wäre Israels Demokratie in Gefahr.",
+      "text": "Die Proteste zeigen, wie unverantwortlich Hardliner wie Ben-Gvir vorgehen. Schon die Ausweitung der Bewaffnung von Zivilisten unter seiner Verantwortung entsprach nicht der Würde der Politik. Der Ausblick zeigt jetzt, wie riskant das war.",
       "handlung": "Schau auf Fakten statt auf einzelne Videos."
      },
      {
