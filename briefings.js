@@ -149,6 +149,89 @@ window.BRIEFINGS = [
       "frage": "Wie groß ist für dich die Gefahr einer Eskalation?"
      }
     ]
+   },
+   {
+    "zusatz": true,
+    "thema": "12 von 16 Ländern wollen ein AfD-Verbot prüfen",
+    "caption": "Der Bundesrat hat am 18. Dezember mit 12 von 16 Ländern eine Bund-Länder-Arbeitsgruppe beschlossen, die ergebnisoffen prüfen soll, ob ein AfD-Verbotsverfahren möglich ist. Bis 1. November 2027 soll sie ein Ergebnis vorlegen. Innenminister Dobrindt will stattdessen ein Gremium aus sechs Richtern. Wir zeigen beide Wege mit Quellen. Schick das jemandem, der wissen will, wie es jetzt weitergeht. Ich erkläre regelmäßig, was in der Politik entschieden wird und was das für dich heißt: Folge uns dafür. Quellen auf unserer Website, Link in der Bio. Welchen Weg findest du überzeugender: Länder-Arbeitsgruppe oder Richtergremium?",
+    "hashtags": "#doytschlandtv #afd #afdverbot #bundesrat #dobrindt #bundesverfassungsgericht #parteiverbot #nachrichten #einordnung #politik",
+    "slides": [
+     {
+      "typ": "cover",
+      "titel": "12 von 16 Ländern wollen ein AfD-Verbot prüfen",
+      "kicker": "Politik · AfD",
+      "bild": {
+       "url": "cover-afd-verbotspruefung-2026-12-21.jpg"
+      }
+     },
+     {
+      "typ": "fakten",
+      "label": "Freitag, 18. Dezember",
+      "titel": "Die Länder wollen die AfD ergebnisoffen prüfen lassen.",
+      "text": "Der Bundesrat bittet die Bundesregierung, mit den Ländern eine Arbeitsgruppe einzusetzen. Sie soll prüfen, ob ein Verbotsverfahren gegen die AfD, einzelne Landesverbände oder Teile der Partei möglich ist, außerdem den Umgang mit AfD-Mitgliedern im öffentlichen Dienst und im Waffenrecht. Ergebnis bis 1. November 2027.",
+      "quelle": "Bundesrat, Drucksache 741/26, 10.12.2026; ZDFheute, 18.12.2026"
+     },
+     {
+      "typ": "zahl",
+      "label": "Die Abstimmung",
+      "zahl": "12 von 16",
+      "text": "Länder stimmten dafür: die zehn Antragsteller sowie Brandenburg und Thüringen. Bayern und Sachsen-Anhalt stimmten dagegen, Hessen und Sachsen enthielten sich.",
+      "quelle": "ZDFheute, 18.12.2026; ZDFheute (dpa), 20.12.2026"
+     },
+     {
+      "typ": "cover",
+      "titel": "Hier entscheidet am Ende Karlsruhe",
+      "kicker": "Im Bild",
+      "bild": {
+       "url": "foto-folie-afd-bvg-2026-12-21.jpg"
+      }
+     },
+     {
+      "typ": "betrifft",
+      "label": "So geht es weiter",
+      "titel": "Drei Stationen, die jetzt zählen.",
+      "punkte": [
+       {
+        "kopf": "10. März",
+        "text": "Das Verwaltungsgericht Köln soll mit der mündlichen Verhandlung zur AfD-Einstufung beginnen."
+       },
+       {
+        "kopf": "Bundesregierung",
+        "text": "Sie soll die Arbeitsgruppe einberufen. Dobrindt will das laut Bild offenbar nicht."
+       },
+       {
+        "kopf": "1. November 2027",
+        "text": "Bis dahin soll die Gruppe Material sammeln und die Erfolgsaussichten einschätzen."
+       }
+      ],
+      "quelle": "beck-aktuell, 11.12.2026; ZDFheute, 19.12.2026; Bundesrat, Drucksache 741/26"
+     },
+     {
+      "typ": "fakten",
+      "label": "Der Gegenvorschlag",
+      "titel": "Dobrindt will sechs Richter statt einer Länder-Gruppe.",
+      "text": "Sechs unabhängige Richter mit Erfahrung an obersten Gerichten sollen die Verfassungstreue einzelner Parteien begutachten, ohne Weisungen. Sein Argument: In einer Gruppe mit allen Ländern hätte auch Sachsen-Anhalt, wo die AfD regiert, Zugang zu nachrichtendienstlichen Erkenntnissen.",
+      "quelle": "dpa über Jüdische Allgemeine, 17.12.2026; ZDFheute (dpa), 20.12.2026"
+     },
+     {
+      "typ": "fakten",
+      "label": "Die Stimmen",
+      "titel": "Der Streit geht ums Verfahren.",
+      "text": "Für die Länder-Gruppe: SPD-Generalsekretär Klüssendorf nennt sie „der richtige erste Schritt“, Grünen-Chef Banaszak wirft Dobrindt vor, auf Zeit zu spielen. Skeptisch: Unionsinnenpolitiker Throm (CDU) hält sie für „nicht zu Ende gedacht“. Vermittelnd: NRW-Ministerpräsident Wüst (CDU) sieht in Dobrindts Vorschlag eine Brücke zu einem gemeinsamen Weg, Özdemir teilt Dobrindts Geheimschutz-Bedenken, hält sie aber für lösbar.",
+      "quelle": "ZDFheute (dpa), 20.12.2026"
+     },
+     {
+      "typ": "einordnung",
+      "label": "Einordnung",
+      "titel": "Eine Prüfung ist noch kein Verbotsantrag.",
+      "text": "Die Entschließung hält fest, dass sich die Verfahren nicht gegen eine Meinung als solche richten. Einen Antrag müssten Bundestag, Bundesrat oder Bundesregierung erst stellen, entscheiden würde allein das Bundesverfassungsgericht. Dobrindt hatte schon im Mai 2025 gesagt, das Gutachten des Verfassungsschutzes zur AfD reiche nicht aus.",
+      "quelle": "Bundesrat, Drucksache 741/26; beck-aktuell, 11.12.2026; Tagesspiegel, 16.9.2026"
+     },
+     {
+      "typ": "cta",
+      "frage": "Welchen Weg findest du überzeugender: Länder-Arbeitsgruppe oder Richtergremium?"
+     }
+    ]
    }
   ],
   "storys": [
@@ -193,6 +276,24 @@ window.BRIEFINGS = [
      "urheber": "Reuters",
      "lizenz": "nicht frei lizenziert",
      "quelle": "Al Jazeera, 13.12.2026",
+     "fokus": 0.5
+    }
+   },
+   {
+    "zusatz": true,
+    "art": "nachricht",
+    "kicker": "Politik · AfD",
+    "titel": "12 Länder wollen ein AfD-Verbot prüfen.",
+    "rot": "AfD-Verbot prüfen.",
+    "text": "Der Bundesrat beschließt eine Arbeitsgruppe, Dobrindt will stattdessen sechs Richter. Im Karussell mit Quellen. Link in der Bio.",
+    "quelle": "Bundesrat, Drucksache 741/26; ZDFheute, 18.12.2026",
+    "theme": "dark",
+    "bild": {
+     "url": "bild-gesetze-2026-12-19.jpg",
+     "urheber": "Manfred Brückels",
+     "lizenz": "CC BY-SA 3.0",
+     "quelle": "Wikimedia Commons",
+     "seite": "https://commons.wikimedia.org/wiki/File:Bundesrat_Geb%C3%A4ude,_Berlin,_Leipziger_Strasse.jpg",
      "fokus": 0.5
     }
    }
