@@ -25,7 +25,75 @@ window.BRIEFINGS = [
    ]
   },
   "abend": null,
-  "karussells": [],
+  "karussells": [
+   {
+    "zusatz": true,
+    "thema": "Israel: Wird die Straße zum Machtmittel?",
+    "caption": "Seit dem Machtwechsel in Israel gibt es Proteste gegen die Regierung von Gadi Eisenkot, angeführt aus dem Lager von Benjamin Netanjahu. Am Samstag, 19. Dezember, eskalierte es in Tel Aviv: 43 Polizisten wurden verletzt, 45 Menschen festgenommen. Ein Kommentar der Times of Israel warnt vor einem dritten Bürgerkrieg. Wir ordnen ein, was bekannt ist, und sagen offen, was uns daran Sorgen macht. Das ist unsere Meinung, sie ist als solche gekennzeichnet. Quellen auf unserer Website, Link in der Bio. Wie groß ist für dich die Gefahr einer Eskalation?",
+    "hashtags": "#doytschlandtv #israel #eisenkot #netanjahu #telaviv #nahost #proteste #nachrichten #einordnung #meinung",
+    "slides": [
+     {
+      "typ": "hook",
+      "kicker": "Nahost · Israel",
+      "titel": "Israel: Wird die Straße zum Machtmittel?",
+      "rot": "zum Machtmittel?"
+     },
+     {
+      "typ": "fakten",
+      "label": "Samstag, 19. Dezember",
+      "titel": "In Tel Aviv eskaliert der Protest.",
+      "text": "Zehntausende demonstrierten gegen die Regierung Eisenkot. Steine flogen, Feuer brannten, die Ayalon-Autobahn war sechs Stunden gesperrt. 43 Polizisten wurden verletzt, 45 Menschen festgenommen.",
+      "quelle": "Ynet, 20.12.2026"
+     },
+     {
+      "typ": "fakten",
+      "label": "Der Hintergrund",
+      "titel": "Netanjahu ist abgelöst und ruft zum Protest auf.",
+      "text": "Gadi Eisenkot führt seit dem 10. Dezember eine Minderheitsregierung mit 47 von 120 Sitzen. Netanjahu, jetzt Oppositionsführer, rief mehrfach zu Protesten auf. Itamar Ben-Gvir war bei den Demonstrationen dabei und kündigte an, das Land notfalls lahmzulegen.",
+      "quelle": "dpa über Yahoo, 13.12.2026; Al Jazeera, 13.12.2026"
+     },
+     {
+      "typ": "einordnung",
+      "label": "Der Kommentar",
+      "titel": "Die Times of Israel warnt vor einem dritten Bürgerkrieg.",
+      "text": "Der Analyst Shalom Yerushalmi sieht in den Krawallen ein Muster, das er aus der Zeit vor zwei früheren Krisen kennt. Netanjahu halte die Wut auf der Straße am Leben, weil er im Parlament keine Mehrheit habe. Das ist die Einschätzung eines Kommentators, keine Tatsachenmeldung.",
+      "quelle": "Times of Israel (Kommentar von Shalom Yerushalmi), 14.12.2026"
+     },
+     {
+      "typ": "betrifft",
+      "label": "Die zwei früheren Krisen",
+      "titel": "Daran erinnert der Kommentar.",
+      "punkte": [
+       {
+        "kopf": "1982 bis 1983",
+        "text": "Proteste gegen den Libanonkrieg. Der Friedensaktivist Emil Grünzweig wurde 1983 durch eine Granate getötet, Ministerpräsident Begin trat zurück."
+       },
+       {
+        "kopf": "1993 bis 1995",
+        "text": "Große Proteste der Rechten gegen die Oslo-Abkommen. Sie endeten im November 1995 mit der Ermordung von Jitzchak Rabin."
+       }
+      ],
+      "quelle": "Times of Israel (Kommentar von Shalom Yerushalmi), 14.12.2026"
+     },
+     {
+      "typ": "fakten",
+      "label": "Die Stimmen",
+      "titel": "Beide Seiten geben sich gegenseitig die Schuld.",
+      "text": "Eisenkot verurteilt die Gewalt und warnt, wer Straßen in Brand setze, riskiere Blutvergießen. Netanjahu rief laut Berichten zur Gewaltlosigkeit auf, kündigte aber an, weiterzukämpfen. Sicherheitsminister Yair Golan wirft ihm vor, Polizisten zu gefährden.",
+      "quelle": "Times of Israel; JTA, 20.12.2026; AFP über Free Malaysia Today, 20.12.2026"
+     },
+     {
+      "typ": "meinung",
+      "text": "Ich mache mir Sorgen. Bisher blieb es bei Steinen, Feuer und Blockaden. Aber unter Ben-Gvir wurden Waffenscheine ausgeweitet, und ich fürchte, dass aus einem Straßenprotest im Machtkampf bewaffnete Gewalt werden könnte. Dann wäre Israels Demokratie in Gefahr.",
+      "handlung": "Schau auf Fakten statt auf einzelne Videos."
+     },
+     {
+      "typ": "cta",
+      "frage": "Wie groß ist für dich die Gefahr einer Eskalation?"
+     }
+    ]
+   }
+  ],
   "storys": [
    {
     "zusatz": true,
@@ -53,6 +121,17 @@ window.BRIEFINGS = [
      }
     ],
     "quelle": "tagesschau.de, 21.12.2026; ZDFheute, 14.12.2026; HDE über mobiFlip, 13.12.2026"
+   },
+   {
+    "zusatz": true,
+    "art": "nachricht",
+    "kicker": "Nahost · Israel",
+    "titel": "Israel: Wird die Straße zum Machtmittel?",
+    "rot": "zum Machtmittel?",
+    "text": "43 Polizisten verletzt, 45 Festnahmen: Die Proteste gegen die Regierung Eisenkot eskalieren. Ein Kommentar der Times of Israel warnt vor einem dritten Bürgerkrieg. Im Karussell mit Quellen und unserer Sorge. Link in der Bio.",
+    "quelle": "Ynet, 20.12.2026; Times of Israel (Kommentar), 14.12.2026",
+    "theme": "dark",
+    "bild": null
    }
   ]
  },
