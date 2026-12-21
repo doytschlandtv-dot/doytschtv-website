@@ -102,7 +102,7 @@ window.BRIEFINGS = [
      },
      {
       "typ": "meinung",
-      "text": "Die Proteste zeigen, wie unverantwortlich Hardliner wie Ben-Gvir vorgehen. Schon die Ausweitung der Bewaffnung von Zivilisten unter seiner Verantwortung entsprach nicht der Würde der Politik. Der Ausblick zeigt jetzt, wie riskant das war.",
+      "text": "Die Proteste zeigen, wie unverantwortlich Hardliner wie Ben-Gvir vorgehen. Schon die Ausweitung der Bewaffnung von Zivilisten unter seiner Verantwortung entsprach nicht der Würde der Politik. Ich sorge mich, dass nach Steinen und Bränden nun auch Waffen zum Einsatz kommen könnten.",
       "handlung": "Schau auf Fakten statt auf einzelne Videos."
      },
      {
