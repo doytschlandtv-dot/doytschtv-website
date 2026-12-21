@@ -24,7 +24,46 @@ window.BRIEFINGS = [
     "Das Briefing gibt es auch als Story auf Instagram."
    ]
   },
-  "abend": null,
+  "abend": {
+   "titel": "Tagesrückblick",
+   "audio": null,
+   "dauer": null,
+   "themen": [
+    "AfD-Verbotsprüfung: Länder-Arbeitsgruppe oder Richtergremium, der Streit geht weiter",
+    "Gasspeicher: DGB warnt vor Abschaltungen, Bundesnetzagentur sieht keinen Grund zur Sorge",
+    "Israel: Bundesregierung mahnt Netanjahu, Trump empfängt morgen Eisenkot",
+    "Wirtschaft: IG Metall kündigt Warnstreiks bei Volkswagen an, Ifo-Beschäftigungsbarometer sinkt"
+   ],
+   "text": [
+    "Guten Abend. Hier ist dein Tagesrückblick von DoytschlandTv, Montag, 21. Dezember.",
+    "AfD-Verbotsprüfung: Der Bundesrat hat am Freitag, dem 18. Dezember, mit zwölf von 16 Ländern beschlossen, die Bundesregierung um eine Bund-Länder-Arbeitsgruppe zu bitten. Sie soll ergebnisoffen prüfen, ob die Voraussetzungen für ein Parteiverbot oder den Ausschluss von der staatlichen Parteienfinanzierung vorliegen; Ergebnisse sollen bis zum 1. November 2027 vorliegen (beck-aktuell, 18.12.2026). Bundesinnenminister Alexander Dobrindt schlägt stattdessen ein unabhängiges Gremium aus sechs Richtern vor, das die Verfassungstreue einzelner Parteien begutachten soll. Er hält den Austausch nachrichtendienstlicher Erkenntnisse in einem Gremium mit allen Ländern für wenig zweckmäßig (dpa über Jüdische Allgemeine, 17.12.2026). Heute stützte laut ZDFheute Hessens Ministerpräsident Boris Rhein den Vorschlag, die Grünen-Politikerin Ricarda Lang nannte ihn ein Ablenkungsmanöver (ZDFheute-Newsticker, 21.12.2026). Unsere Einordnung: Eine ergebnisoffene Prüfung gehört zur wehrhaften Demokratie; offen bleibt, welcher Weg schneller zu einem belastbaren Ergebnis führt. Ein Verbotsverfahren ist damit nicht beschlossen.",
+    "Gasspeicher: DGB-Vize Stefan Körzell warnt laut ZDFheute wegen niedriger Speicherstände von rund 45 Prozent vor Abschaltungen in der energieintensiven Industrie und macht Wirtschaftsministerin Katherina Reiche dafür verantwortlich (ZDFheute-Newsticker, 21.12.2026). Nach dpa-AFX gilt die Warnung für den Fall eines sehr kalten Winters; die Bundesnetzagentur unter Klaus Müller sieht dagegen keinen Grund zur Sorge, Gas sei auf den Weltmärkten verfügbar, aber teurer geworden (dpa-AFX, 21.12.2026). Schon am 16. Dezember lag der Füllstand laut Bundesnetzagentur bei 45 Prozent. Die Speicherbetreiber nannten für einen langen, strengen Kältezeitraum von Januar bis März eine mögliche Lücke von bis zu 6,6 Terawattstunden pro Monat (Stuttgarter Zeitung, 16.12.2026).",
+    "Israel: Nach den Ausschreitungen der vergangenen Tage mahnt die Bundesregierung laut ZDFheute: Das Auswärtige Amt fordert, demokratische Wahlergebnisse zu akzeptieren, auch von Netanjahu, der zu weiteren Protesten aufgerufen hatte. Außerdem besuchte Frankreichs Außenminister Jean-Noël Barrot laut ZDFheute den Gazastreifen, als erster ausländischer Minister seit dem 7. Oktober 2023, und forderte dauerhaften Zugang für Journalisten und Diplomaten (ZDFheute-Newsticker, 21.12.2026). Zur Lage in Tel Aviv haben wir ein eigenes Karussell.",
+    "Wirtschaft: Im Tarifstreit bei Volkswagen kündigt die IG Metall laut ZDFheute nach zwei ergebnislosen Runden Warnstreiks nach dem Jahreswechsel an; die Friedenspflicht endet am 31. Dezember, die Gewerkschaft fordert fünf Prozent mehr Lohn (ZDFheute-Newsticker, 21.12.2026). Das Ifo-Beschäftigungsbarometer sank im Dezember zum zweiten Mal in Folge auf 93,4 Punkte, nach 94,7 im November. Das im Morning Briefing angekündigte Verbrauchervertrauen der Eurozone stieg im Dezember um 0,8 Punkte auf minus 16,1; erwartet worden waren im Schnitt minus 16,6 (dpa-AFX, 21.12.2026).",
+    "Morgen: Laut dpa-AFX-Tagesvorschau stehen in Deutschland keine politischen Termine an, aber zwei Unternehmenstermine: Hornbach legt um 7 Uhr Quartalszahlen vor, Baywa um 14 Uhr die Jahreszahlen. Für 22 Uhr nennt die Vorschau in den USA den Empfang des israelischen Ministerpräsidenten Gadi Eisenkot durch Präsident Trump (dpa-AFX, 21.12.2026).",
+    "Das war der Tagesrückblick. Zu jedem Thema gibt es ein Karussell auf Instagram und TikTok und die ausführliche Fassung auf unserer Website. Einen guten Abend wünscht dir DoytschlandTv."
+   ],
+   "quellen": [
+    {
+     "titel": "beck-aktuell, 18.12.2026"
+    },
+    {
+     "titel": "dpa über Jüdische Allgemeine, 17.12.2026"
+    },
+    {
+     "titel": "ZDFheute-Newsticker, 21.12.2026"
+    },
+    {
+     "titel": "dpa-AFX Überblick Konjunktur (ariva.de), 21.12.2026"
+    },
+    {
+     "titel": "Stuttgarter Zeitung, 16.12.2026"
+    },
+    {
+     "titel": "dpa-AFX Tagesvorschau (finanzen.net), 21.12.2026"
+    }
+   ]
+  },
   "karussells": [
    {
     "zusatz": true,

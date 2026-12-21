@@ -2,37 +2,37 @@
    Format: {z: Zeitpunkt der Quelle (ISO), t: Meldung in einem Satz, q: Quelle, u: Link}.
    Meldungen, die älter als 24 Stunden sind, blendet die Startseite von selbst aus. stand = letzte Durchsicht. */
 window.TICKER = {
- "stand": "2026-12-21T06:00:00+01:00",
+ "stand": "2026-12-21T21:28:13+01:00",
  "items": [
   {
-   "z": "2026-12-20T13:21:00+01:00",
-   "t": "Viele Händler sind laut tagesschau.de vom Weihnachtsgeschäft erneut enttäuscht, einige hoffen auf Käufe in letzter Minute",
-   "q": "tagesschau.de",
-   "u": "https://www.tagesschau.de/wirtschaft/verbraucher/einzelhandel-weihnachten-geschaeft-100.html"
+   "z": "2026-12-21T14:49:00+01:00",
+   "t": "Hessens Ministerpräsident Rhein unterstützt laut ZDFheute Dobrindts Vorschlag eines unabhängigen Richtergremiums zur AfD-Prüfung statt einer Bund-Länder-Arbeitsgruppe",
+   "q": "ZDFheute",
+   "u": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
   },
   {
-   "z": "2026-12-20T21:43:00+01:00",
-   "t": "Bei einer Kundgebung der Hisbollah gegen die libanesische Regierung in Beirut wird laut tagesschau.de mindestens ein Mensch getötet",
-   "q": "tagesschau.de",
-   "u": "https://www.tagesschau.de/ausland/asien/proteste-im-libanon-worum-geht-es-der-hisbollah-100.html"
+   "z": "2026-12-21T15:37:00+01:00",
+   "t": "Im Tarifstreit bei Volkswagen kündigt die IG Metall laut ZDFheute nach zwei ergebnislosen Runden Warnstreiks nach dem Jahreswechsel an; die Friedenspflicht endet am 31. Dezember",
+   "q": "ZDFheute",
+   "u": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
   },
   {
-   "z": "2026-12-21T02:15:00+01:00",
-   "t": "Unter Israels neuer Regierung soll eine Kommission die Hintergründe des Hamas-Angriffs vom 7. Oktober untersuchen; Angehörige der Opfer hoffen laut tagesschau.de auf mehr Klarheit",
-   "q": "tagesschau.de",
-   "u": "https://www.tagesschau.de/ausland/asien/israel-terrorangriff-hamas-aufarbeitung-100.html"
+   "z": "2026-12-21T16:17:00+01:00",
+   "t": "Die Bundesregierung mahnt laut ZDFheute nach den Ausschreitungen in Israel, demokratische Wahlergebnisse zu akzeptieren, auch von Netanjahu",
+   "q": "ZDFheute",
+   "u": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
   },
   {
-   "z": "2026-12-21T03:27:00+01:00",
-   "t": "Nach der Explosion in Serbien hat Polen laut tagesschau.de den Schutz der Nitro-Chem-Fabrik in Bydgoszcz verstärkt, einem der wenigen TNT-Hersteller der NATO",
-   "q": "tagesschau.de",
-   "u": "https://www.tagesschau.de/ausland/europa/tnt-polen-nato-100.html"
+   "z": "2026-12-21T17:31:00+01:00",
+   "t": "Nach einem Messerangriff an einer Grundschule in Mühlhausen sind laut ZDFheute drei Menschen verletzt; ein 17-Jähriger wurde festgenommen",
+   "q": "ZDFheute",
+   "u": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
   },
   {
-   "z": "2026-12-21T04:21:00+01:00",
-   "t": "Die schwarz-rote Koalition schafft es laut tagesschau.de nicht, die Einkommensteuerreform vor Weihnachten zu beschließen; Union und SPD streiten über die Verknüpfung mit Arbeitsmarktreformen",
-   "q": "tagesschau.de",
-   "u": "https://www.tagesschau.de/inland/innenpolitik/steuerreform-bundesregierung-100.html"
+   "z": "2026-12-21T17:42:00+01:00",
+   "t": "DGB-Vize Körzell warnt laut ZDFheute bei Gasspeichern von rund 45 Prozent vor Abschaltungen in der Industrie; die Bundesnetzagentur sieht laut dpa-AFX keinen Grund zur Sorge",
+   "q": "ZDFheute",
+   "u": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
   }
  ]
 };
