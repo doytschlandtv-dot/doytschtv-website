@@ -48,11 +48,27 @@ window.BRIEFINGS = [
       "quelle": "Ynet, 20.12.2026"
      },
      {
+      "typ": "cover",
+      "titel": "Brennende Barrikaden in Tel Aviv",
+      "kicker": "Im Bild",
+      "bild": {
+       "url": "cover-israel-feuer-2026-12-19.jpg"
+      }
+     },
+     {
       "typ": "fakten",
       "label": "Der Hintergrund",
       "titel": "Netanjahu ist abgelöst und ruft zum Protest auf.",
       "text": "Gadi Eisenkot führt seit dem 10. Dezember eine Minderheitsregierung mit 47 von 120 Sitzen. Netanjahu, jetzt Oppositionsführer, rief mehrfach zu Protesten auf. Itamar Ben-Gvir war bei den Demonstrationen dabei und kündigte an, das Land notfalls lahmzulegen.",
       "quelle": "dpa über Yahoo, 13.12.2026; Al Jazeera, 13.12.2026"
+     },
+     {
+      "typ": "cover",
+      "titel": "Wasserwerfer gegen Blockierer",
+      "kicker": "Im Bild",
+      "bild": {
+       "url": "cover-israel-wasserwerfer-2026-12-12.jpg"
+      }
      },
      {
       "typ": "einordnung",
