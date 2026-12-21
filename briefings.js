@@ -33,10 +33,12 @@ window.BRIEFINGS = [
     "hashtags": "#doytschlandtv #israel #eisenkot #netanjahu #telaviv #nahost #proteste #nachrichten #einordnung #meinung",
     "slides": [
      {
-      "typ": "hook",
-      "kicker": "Nahost · Israel",
+      "typ": "cover",
       "titel": "Israel: Wird die Straße zum Machtmittel?",
-      "rot": "zum Machtmittel?"
+      "kicker": "Nahost · Israel",
+      "bild": {
+       "url": "cover-israel-proteste-2026-12-21.jpg"
+      }
      },
      {
       "typ": "fakten",
@@ -131,7 +133,13 @@ window.BRIEFINGS = [
     "text": "43 Polizisten verletzt, 45 Festnahmen: Die Proteste gegen die Regierung Eisenkot eskalieren. Ein Kommentar der Times of Israel warnt vor einem dritten Bürgerkrieg. Im Karussell mit Quellen und unserer Sorge. Link in der Bio.",
     "quelle": "Ynet, 20.12.2026; Times of Israel (Kommentar), 14.12.2026",
     "theme": "dark",
-    "bild": null
+    "bild": {
+     "url": "bild-israel-proteste-2026-12-21.jpg",
+     "urheber": "Reuters",
+     "lizenz": "nicht frei lizenziert",
+     "quelle": "Al Jazeera, 13.12.2026",
+     "fokus": 0.5
+    }
    }
   ]
  },
