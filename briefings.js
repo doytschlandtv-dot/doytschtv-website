@@ -96,13 +96,13 @@ window.BRIEFINGS = [
      {
       "typ": "fakten",
       "label": "Die Stimmen",
-      "titel": "Beide Seiten geben sich gegenseitig die Schuld.",
-      "text": "Eisenkot verurteilt die Gewalt und warnt, wer Straßen in Brand setze, riskiere Blutvergießen. Netanjahu rief laut Berichten zur Gewaltlosigkeit auf, kündigte aber an, weiterzukämpfen. Sicherheitsminister Yair Golan wirft ihm vor, Polizisten zu gefährden.",
+      "titel": "Beide Seiten machen sich Vorwürfe.",
+      "text": "Eisenkot verurteilt die Gewalt und warnt vor Blutvergießen. Sicherheitsminister Yair Golan wirft Netanjahu vor, Polizisten zu gefährden. Netanjahu rief laut Berichten zur Gewaltlosigkeit auf, kündigte aber an, weiterzukämpfen. Golan wolle die Polizei in eine Miliz wie die iranische Basidsch verwandeln, sagt er.",
       "quelle": "Times of Israel; JTA, 20.12.2026; AFP über Free Malaysia Today, 20.12.2026"
      },
      {
       "typ": "meinung",
-      "text": "Die Proteste zeigen, wie unverantwortlich Hardliner wie Ben-Gvir vorgehen. Schon die Ausweitung der Bewaffnung von Zivilisten unter seiner Verantwortung entsprach nicht der Würde der Politik. Ich sorge mich, dass nach Steinen und Bränden nun auch Waffen zum Einsatz kommen könnten.",
+      "text": "Die Proteste zeigen, wie verantwortungslos Hardliner wie Ben-Gvir handeln. Schon die Ausweitung der Bewaffnung von Zivilisten unter seiner Verantwortung wurde der Würde der Politik nicht gerecht. Jetzt sorge ich mich, dass auf Steine und Brände nun Waffengewalt folgen könnte.",
       "handlung": "Schau auf Fakten statt auf einzelne Videos."
      },
      {
