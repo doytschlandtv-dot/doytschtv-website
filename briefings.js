@@ -53,6 +53,24 @@ window.BRIEFINGS = [
      }
     ],
     "quelle": "ZDFheute, 22.12.2026; dpa über onvista, 21.12.2026; dpa-AFX über finanzen.net, 21.12.2026; LTO, 21.12.2026"
+   },
+   {
+    "zusatz": true,
+    "art": "nachricht",
+    "kicker": "Politik · AfD-Verbot",
+    "titel": "12 Länder wollen ein AfD-Verbot prüfen.",
+    "rot": "AfD-Verbot prüfen.",
+    "text": "Der Bundesrat will bis November 2027 prüfen lassen, ob ein Antrag Aussicht hätte. Ein Antrag liegt nicht vor. Im Karussell mit Quellen und beiden Seiten. Link in der Bio.",
+    "quelle": "LTO, 21.12.2026; ZDFheute, 18.12.2026",
+    "theme": "dark",
+    "bild": {
+     "url": "bild-afd-verbotspruefung-2026-12-21.jpg",
+     "urheber": "Nicola Quarz",
+     "lizenz": "CC BY-SA 4.0",
+     "quelle": "Wikimedia Commons",
+     "seite": "https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht.jpg",
+     "fokus": 0.5
+    }
    }
   ]
  },
@@ -346,24 +364,6 @@ window.BRIEFINGS = [
      "urheber": "Reuters",
      "lizenz": "nicht frei lizenziert",
      "quelle": "Al Jazeera, 13.12.2026",
-     "fokus": 0.5
-    }
-   },
-   {
-    "zusatz": true,
-    "art": "nachricht",
-    "kicker": "Politik · AfD-Verbot",
-    "titel": "12 Länder wollen ein AfD-Verbot prüfen.",
-    "rot": "AfD-Verbot prüfen.",
-    "text": "Der Bundesrat will bis November 2027 prüfen lassen, ob ein Antrag Aussicht hätte. Ein Antrag liegt nicht vor. Im Karussell mit Quellen und beiden Seiten. Link in der Bio.",
-    "quelle": "LTO, 21.12.2026; ZDFheute, 18.12.2026",
-    "theme": "dark",
-    "bild": {
-     "url": "bild-afd-verbotspruefung-2026-12-21.jpg",
-     "urheber": "Nicola Quarz",
-     "lizenz": "CC BY-SA 4.0",
-     "quelle": "Wikimedia Commons",
-     "seite": "https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht.jpg",
      "fokus": 0.5
     }
    }
