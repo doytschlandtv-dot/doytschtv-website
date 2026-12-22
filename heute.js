@@ -26,7 +26,7 @@
   if (rail) {
     rail.textContent = "";
     items.forEach(function (it) {
-      var a = n("a", "hc" + (it.img ? " has-img" : "")); a.href = it.h;
+      var a = n("a", "hc" + (it.img ? " has-img" : "") + (it.img && /^Nachrichten/.test(it.k) ? " cov" : "")); a.href = it.h;
       if (it.img) {
         var box = n("span", "hc-i");
         ["bg", "fg"].forEach(function (c) { var im = n("img", c); im.src = it.img; im.alt = ""; im.loading = "lazy"; if (c === "bg") im.setAttribute("aria-hidden", "true"); box.appendChild(im); });

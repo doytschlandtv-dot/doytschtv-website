@@ -89,7 +89,7 @@ def heute():
     if E: it.append(("Erklärt", E[-1]["titel"], "erklaert.html#" + E[-1]["id"], None, None, None))
     def card(k, t, h, img, y, u):
         im = f'<span class="hc-i"><img class="bg" src="{e(img)}" alt="" loading="lazy" aria-hidden="true"><img class="fg" src="{e(img)}" alt="" loading="lazy"></span>' if img else ""
-        return f'<a class="hc{" has-img" if img else ""}" href="{e(h)}">{im}<span class="hc-t"><span class="k">{e(k)}</span><strong>{e(t)}</strong>' + (f"<small>{e(u)}</small>" if u else "") + "</span></a>"
+        return f'<a class="hc{" has-img" if img else ""}{" cov" if img and k.startswith("Nachrichten") else ""}" href="{e(h)}">{im}<span class="hc-t"><span class="k">{e(k)}</span><strong>{e(t)}</strong>' + (f"<small>{e(u)}</small>" if u else "") + "</span></a>"
     X = T.get("items", [])
     parts = []
     for i in range(max(len(it), len(X))):
