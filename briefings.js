@@ -141,8 +141,8 @@ window.BRIEFINGS = [
      },
      {
       "typ": "cover",
-      "titel": "Hier stimmten die Länder ab: der Bundesrat in Berlin",
-      "kicker": "Im Bild",
+      "titel": "So stimmten die Länder ab: 12 Ja, 2 Nein, 2 Enthaltungen",
+      "kicker": "Im Bild: der Plenarsaal des Bundesrats",
       "bild": {
        "url": "cover-afd-bundesrat-2026-12-21.jpg"
       }
