@@ -206,6 +206,102 @@ window.BRIEFINGS = [
       "frage": "Wie groß ist für dich die Gefahr einer Eskalation?"
      }
     ]
+   },
+   {
+    "zusatz": true,
+    "thema": "AfD-Verbot: 12 Länder lassen prüfen. Was jetzt?",
+    "caption": "Der Bundesrat hat am Freitag, 18. Dezember, mit zwölf von 16 Ländern eine Bund-Länder-Arbeitsgruppe gefordert. Sie soll bis 1. November 2027 ergebnisoffen prüfen, ob ein Verbot der AfD oder einzelner Landesverbände oder ein Ausschluss von der staatlichen Parteienfinanzierung möglich ist. Ein Verbotsantrag liegt bisher nicht vor. Entscheiden dürfte am Ende nur das Bundesverfassungsgericht, mit sechs von acht Richtern. Wir zeigen, was feststeht, was offen ist und was beide Seiten sagen. Unsere Meinung steht auf einer eigenen Folie und ist als Meinung gekennzeichnet. Die AfD gilt auf Bundesebene weiter als Verdachtsfall. Schick das jemandem, der mitreden will, und folge uns, wenn du wissen willst, was in der Politik wirklich entschieden wird. Quellen auf unserer Website, Link in der Bio. Ist ein Verbotsverfahren aus deiner Sicht der richtige Weg?",
+    "hashtags": "#doytschlandtv #afd #afdverbot #bundesrat #bundesverfassungsgericht #parteiverbot #verfassungsschutz #politik #nachrichten #einordnung",
+    "slides": [
+     {
+      "typ": "cover",
+      "titel": "12 Länder wollen ein AfD-Verbot prüfen. Was jetzt?",
+      "kicker": "Politik · AfD-Verbot",
+      "bild": {
+       "url": "cover-afd-verbotspruefung-2026-12-21.jpg"
+      }
+     },
+     {
+      "typ": "fakten",
+      "label": "Freitag, 18. Dezember",
+      "titel": "Der Bundesrat will prüfen, nicht beantragen.",
+      "text": "Zwölf von 16 Ländern fordern eine Bund-Länder-Arbeitsgruppe. Sie soll bis 1. November 2027 ergebnisoffen prüfen, ob die Voraussetzungen für ein Verbot der AfD oder einzelner Landesverbände vorliegen. Bayern und Sachsen-Anhalt stimmten dagegen, Hessen und Sachsen enthielten sich.",
+      "quelle": "LTO, 21.12.2026; ORF, 18.12.2026; ZDFheute, 18.12.2026"
+     },
+     {
+      "typ": "zahl",
+      "label": "Die Hürde",
+      "zahl": "6 von 8",
+      "text": "Richtern des Zweiten Senats müssten einem Verbot zustimmen: zwei Drittel der Mitglieder. Entscheiden darf nur das Bundesverfassungsgericht, auf Antrag von Bundestag, Bundesrat oder Bundesregierung.",
+      "quelle": "Bundesverfassungsgericht (Parteiverbotsverfahren); § 43 BVerfGG; eigene Rechnung: zwei Drittel von 8 Richtern"
+     },
+     {
+      "typ": "cover",
+      "titel": "So stimmten die Länder ab: 12 Ja, 2 Nein, 2 Enthaltungen",
+      "kicker": "Im Bild: der Plenarsaal des Bundesrats",
+      "bild": {
+       "url": "cover-afd-bundesrat-2026-12-21.jpg"
+      }
+     },
+     {
+      "typ": "fakten",
+      "label": "Was der Beschluss nicht ist",
+      "titel": "Ein Prüfauftrag, kein Antrag.",
+      "text": "Der Bundesrat entscheidet mit der Mehrheit seiner 69 Stimmen, also mit 35. Ein Verbotsantrag wäre damit möglich gewesen. Beschlossen wurde nur die Arbeitsgruppe. Einen Verbotsantrag hat bisher kein antragsberechtigtes Organ gestellt.",
+      "quelle": "Art. 52 Abs. 3 GG; § 43 BVerfGG; LTO, 21.12.2026"
+     },
+     {
+      "typ": "fakten",
+      "label": "Der Verfassungsschutz",
+      "titel": "Die Gesamtpartei bleibt ein Verdachtsfall.",
+      "text": "Das Bundesamt für Verfassungsschutz stufte die AfD im Mai 2025 als gesichert rechtsextremistisch ein. Das Verwaltungsgericht Köln untersagte das am 26. Februar 2026 vorläufig: Verfassungsfeindliche Tendenzen prägen nach dem Beschluss bisher nicht die Gesamtpartei. Die Hauptverhandlung beginnt am 10. März 2027. Beim Landesverband Niedersachsen bestätigte das OVG Lüneburg am 29. Oktober vorläufig die Hochstufung.",
+      "quelle": "ZDFheute, 26.02.2026; LTO, 26.02.2026; Stuttgarter Zeitung (dpa); beck-aktuell, 03.11.2026"
+     },
+     {
+      "typ": "betrifft",
+      "label": "Pro und Kontra",
+      "titel": "Die Positionen im Überblick.",
+      "punkte": [
+       {
+        "kopf": "Dafür",
+        "text": "Zwölf Länder, auch CDU-geführte wie Berlin, wollen klären, ob ein Antrag Erfolg hätte."
+       },
+       {
+        "kopf": "Dagegen",
+        "text": "Dobrindt hält die Arbeitsgruppe für nicht zweckmäßig und will sechs Bundesrichter prüfen lassen."
+       },
+       {
+        "kopf": "Skeptisch",
+        "text": "Merz und Söder äußerten Zweifel an einem Verbotsverfahren."
+       },
+       {
+        "kopf": "Die AfD",
+        "text": "Weidel kritisierte den Beschluss scharf. Gegen die Einstufung klagt die Partei vor Gericht."
+       }
+      ],
+      "quelle": "ORF, 18.12.2026; LTO, 21.12.2026; ad-hoc-news (dpa), 9.12.2026; Apollo News, 18.12.2026; ZDFheute, 26.02.2026"
+     },
+     {
+      "typ": "einordnung",
+      "label": "Zum Vergleich: NPD",
+      "titel": "Das letzte Verfahren dauerte drei Jahre und scheiterte.",
+      "text": "Zwischen dem Antrag im Dezember 2013 und der Entscheidung im Januar 2017 vergingen rund drei Jahre. Das Gericht nannte die NPD verfassungsfeindlich, verbot sie aber nicht: Es sah keine konkreten Anhaltspunkte, dass sie ihre Ziele erreichen kann. Bei einem Verbot wäre zudem die Gründung von Ersatzorganisationen untersagt.",
+      "quelle": "dpa über leinetal24; Bundesverfassungsgericht, Urteil vom 17.01.2017 (2 BvB 1/13); § 46 Abs. 3 BVerfGG; § 33 PartG"
+     },
+     {
+      "typ": "meinung",
+      "text": "Ich fürchte, ein Verbot würde das Narrativ von Zensur und Opferrolle nähren. Die Partei könnte aus einem Verfahren gestärkt hervorgehen, und ein Nachfolger unter neuem Namen, etwa eine „Neue Alternative für Deutschland“, könnte noch stärker werden.",
+      "handlung": "Schau, was ein Verfahren rechtlich kann und was nicht."
+     },
+     {
+      "typ": "cta",
+      "frage": "Ist ein Verbotsverfahren aus deiner Sicht der richtige Weg?",
+      "zeilen": [
+       "Schick das jemandem, der mitreden will.",
+       "Folge uns für Fakten statt Schlagzeilen."
+      ]
+     }
+    ]
    }
   ],
   "storys": [
@@ -250,6 +346,24 @@ window.BRIEFINGS = [
      "urheber": "Reuters",
      "lizenz": "nicht frei lizenziert",
      "quelle": "Al Jazeera, 13.12.2026",
+     "fokus": 0.5
+    }
+   },
+   {
+    "zusatz": true,
+    "art": "nachricht",
+    "kicker": "Politik · AfD-Verbot",
+    "titel": "12 Länder wollen ein AfD-Verbot prüfen.",
+    "rot": "AfD-Verbot prüfen.",
+    "text": "Der Bundesrat will bis November 2027 prüfen lassen, ob ein Antrag Aussicht hätte. Ein Antrag liegt nicht vor. Im Karussell mit Quellen und beiden Seiten. Link in der Bio.",
+    "quelle": "LTO, 21.12.2026; ZDFheute, 18.12.2026",
+    "theme": "dark",
+    "bild": {
+     "url": "bild-afd-verbotspruefung-2026-12-21.jpg",
+     "urheber": "Nicola Quarz",
+     "lizenz": "CC BY-SA 4.0",
+     "quelle": "Wikimedia Commons",
+     "seite": "https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht.jpg",
      "fokus": 0.5
     }
    }
