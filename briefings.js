@@ -1,5 +1,62 @@
 window.BRIEFINGS = [
  {
+  "datum": "2026-12-22",
+  "morgen": {
+   "titel": "Morning Briefing",
+   "audio": null,
+   "dauer": null,
+   "themen": [
+    "Chip-Exportkontrollen: Laut ZDFheute verschärft der US-Kongress die Regeln; die EU-Kommission bedauert das, China kündigt Gegenmaßnahmen an",
+    "UNO: Der Sicherheitsrat nominiert laut dpa Catherine Pollard als vorläufige Generalsekretärin für zwei Monate",
+    "Pflege: Laut IW-Pflegeatlas liegt der Eigenanteil im Pflegeheim im Mittel bei 3.361 Euro im Monat, 461 Euro mehr als 2024",
+    "AfD-Prüfung: Innenminister Dobrindt lehnt die Länder-Arbeitsgruppe ab und schlägt ein Gremium aus sechs Richtern vor",
+    "Heute und diese Woche: Dienstag Hornbach und Baywa mit Zahlen; Mittwoch US-Wirtschaftsleistung; Donnerstag bleibt die Börse Frankfurt geschlossen"
+   ],
+   "text": [
+    "Guten Morgen. Hier ist dein Morning Briefing von DoytschlandTv für Dienstag, den 22. Dezember.",
+    "Chip-Exportkontrollen: Der US-Kongress hat laut ZDFheute drei Gesetze zu Chiplieferungen nach China beschlossen. Der Senat stimmte am Wochenende einstimmig zu, das Repräsentantenhaus am Montag; die Unterschrift von Präsident Trump steht noch aus. Exporteure von KI-Chips wie Nvidia müssen jeden Verdacht auf illegale Umleitung sofort melden. Der Match Act sieht vor, dass Verbündete wie die EU ähnliche Beschränkungen einführen; betroffen sein könnte etwa der niederländische Anlagenbauer ASML. Die EU-Kommission hält extraterritoriale Exportkontrollen zwischen engen Partnern für unangemessen und bedauert die Annahme. Außenamtssprecher Guo Jiakun lehnt die Gesetze für China ab und kündigt „entschlossene Maßnahmen“ an (ZDFheute, 22.12.2026).",
+    "UNO: Der UN-Sicherheitsrat hat laut dpa Catherine Pollard als vorläufige Generalsekretärin nominiert. Die Diplomatin aus Guyana ist derzeit Untergeneralsekretärin für Verwaltungsstrategie und soll die Organisation nach dem Ausscheiden von António Guterres für zwei Monate ab Januar führen. Die Generalversammlung muss noch zustimmen. Zuvor hatte sich der Rat über Monate nicht auf eine Nachfolge einigen können; die Charta sieht keine Übergangslösung vor. Wird Pollard bestätigt, führt erstmals eine Frau die Vereinten Nationen, wenn auch nur kommissarisch (dpa über onvista, 21.12.2026).",
+    "Pflege: Der Eigenanteil für einen Heimplatz im ersten Jahr liegt laut dem Pflegeatlas des Instituts der deutschen Wirtschaft im Mittel bei 3.361 Euro im Monat. Das sind 461 Euro oder 15,9 Prozent mehr als 2024. Das IW wertete die Preise von rund 10.800 Heimen aus. Am teuersten ist Baden-Württemberg mit 3.708 Euro, am günstigsten Sachsen-Anhalt mit 2.944 Euro. Der Sozialverband Deutschland nennt die Kosten „nicht hinnehmbar“ und fordert eine Begrenzung der Eigenanteile; das IW will nur Bedürftige zusätzlich unterstützen (dpa-AFX über finanzen.net, 21.12.2026).",
+    "AfD-Prüfung: Nach dem Bundesratsbeschluss für eine Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbots hält Innenminister Alexander Dobrindt sie laut LTO-Presseschau für „nicht zweckmäßig“ und schlägt ein Expertengremium aus sechs Bundesrichtern vor. Zwölf Länder hatten für die Gruppe gestimmt, Bayern und Sachsen-Anhalt dagegen. Laut ZDFheute schlägt CSU-Landesgruppenchef Alexander Hoffmann nun vor, dass die Länder ohne den Bund eine Arbeitsgruppe einsetzen (LTO, 21.12.2026; ZDFheute, 21.12.2026).",
+    "Zahl des Tages: 3.361 Euro. So hoch ist laut IW der durchschnittliche Eigenanteil für das erste Jahr im Pflegeheim, pro Monat.",
+    "Heute: Hornbach legt Zahlen zum dritten Quartal vor (7 Uhr), Baywa die Jahreszahlen (14 Uhr); in Großbritannien erscheint um 8 Uhr die zweite Schätzung zum Bruttoinlandsprodukt, in den USA um 16 Uhr das Verbrauchervertrauen. Abends empfängt Präsident Trump laut dpa-AFX den israelischen Ministerpräsidenten Gadi Eisenkot.",
+    "Diese Woche: Am Mittwoch folgt um 14.30 Uhr die dritte Schätzung zum US-Bruttoinlandsprodukt. Am Donnerstag, Heiligabend, bleibt die Börse Frankfurt geschlossen; am ersten Weihnachtstag sind die meisten Börsen weltweit zu (dpa-AFX, 21.12.2026).",
+    "Das Briefing gibt es auch als Story auf Instagram."
+   ]
+  },
+  "abend": null,
+  "karussells": [],
+  "storys": [
+   {
+    "zusatz": true,
+    "art": "nachricht",
+    "typ": "betrifft",
+    "band": "Briefing",
+    "label": "Gestern und zuletzt",
+    "titel": "Was am Montag wichtig war",
+    "punkte": [
+     {
+      "kopf": "Chip-Exportkontrollen",
+      "text": "US-Kongress verschärft Chip-Exportregeln; EU bedauert, China kündigt laut ZDFheute Gegenmaßnahmen an."
+     },
+     {
+      "kopf": "UN-Interimschefin",
+      "text": "Der Sicherheitsrat nominiert laut dpa Catherine Pollard als vorläufige Generalsekretärin für zwei Monate."
+     },
+     {
+      "kopf": "Pflegeheim-Kosten",
+      "text": "Laut IW liegt der Eigenanteil im Mittel bei 3.361 Euro im Monat, 461 Euro mehr als 2024."
+     },
+     {
+      "kopf": "AfD-Prüfung",
+      "text": "Dobrindt lehnt die Länder-Arbeitsgruppe ab und schlägt sechs Richter vor, laut LTO."
+     }
+    ],
+    "quelle": "ZDFheute, 22.12.2026; dpa über onvista, 21.12.2026; dpa-AFX über finanzen.net, 21.12.2026; LTO, 21.12.2026"
+   }
+  ]
+ },
+ {
   "datum": "2026-12-21",
   "morgen": {
    "titel": "Morning Briefing",

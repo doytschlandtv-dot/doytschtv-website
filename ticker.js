@@ -2,37 +2,31 @@
    Format: {z: Zeitpunkt der Quelle (ISO), t: Meldung in einem Satz, q: Quelle, u: Link}.
    Meldungen, die älter als 24 Stunden sind, blendet die Startseite von selbst aus. stand = letzte Durchsicht. */
 window.TICKER = {
- "stand": "2026-12-21T21:28:13+01:00",
+ "stand": "2026-12-22T05:49:19+01:00",
  "items": [
   {
-   "z": "2026-12-21T14:49:00+01:00",
-   "t": "Hessens Ministerpräsident Rhein unterstützt laut ZDFheute Dobrindts Vorschlag eines unabhängigen Richtergremiums zur AfD-Prüfung statt einer Bund-Länder-Arbeitsgruppe",
+   "z": "2026-12-21T21:42:00+01:00",
+   "t": "Der geplante zehnprozentige E-Auto-Zoll zwischen EU und Großbritannien für Januar wird laut ZDFheute um bis zu drei Jahre verschoben",
    "q": "ZDFheute",
    "u": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
   },
   {
-   "z": "2026-12-21T15:37:00+01:00",
-   "t": "Im Tarifstreit bei Volkswagen kündigt die IG Metall laut ZDFheute nach zwei ergebnislosen Runden Warnstreiks nach dem Jahreswechsel an; die Friedenspflicht endet am 31. Dezember",
+   "z": "2026-12-21T22:08:00+01:00",
+   "t": "Der Dax schließt laut ZDFheute 1,26 Prozent höher bei 25.786,97 Punkten",
    "q": "ZDFheute",
    "u": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
   },
   {
-   "z": "2026-12-21T16:17:00+01:00",
-   "t": "Die Bundesregierung mahnt laut ZDFheute nach den Ausschreitungen in Israel, demokratische Wahlergebnisse zu akzeptieren, auch von Netanjahu",
+   "z": "2026-12-21T23:13:00+01:00",
+   "t": "CSU-Landesgruppenchef Hoffmann schlägt laut ZDFheute vor, dass die Länder ohne den Bund eine Arbeitsgruppe zur AfD-Prüfung einsetzen",
    "q": "ZDFheute",
    "u": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
   },
   {
-   "z": "2026-12-21T17:31:00+01:00",
-   "t": "Nach einem Messerangriff an einer Grundschule in Mühlhausen sind laut ZDFheute drei Menschen verletzt; ein 17-Jähriger wurde festgenommen",
+   "z": "2026-12-22T05:35:00+01:00",
+   "t": "Der US-Kongress beschließt laut ZDFheute schärfere Chip-Exportregeln; die EU-Kommission bedauert das, China kündigt Gegenmaßnahmen an",
    "q": "ZDFheute",
-   "u": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
-  },
-  {
-   "z": "2026-12-21T17:42:00+01:00",
-   "t": "DGB-Vize Körzell warnt laut ZDFheute bei Gasspeichern von rund 45 Prozent vor Abschaltungen in der Industrie; die Bundesnetzagentur sieht laut dpa-AFX keinen Grund zur Sorge",
-   "q": "ZDFheute",
-   "u": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
+   "u": "https://www.zdfheute.de/wirtschaft/usa-kongress-gesetze-chiplieferungen-china-100.html"
   }
  ]
 };
