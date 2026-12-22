@@ -24,7 +24,52 @@ window.BRIEFINGS = [
     "Das Briefing gibt es auch als Story auf Instagram."
    ]
   },
-  "abend": null,
+  "abend": {
+   "titel": "Tagesrückblick",
+   "audio": null,
+   "dauer": null,
+   "themen": [
+    "AfD-Prüfung: Merz lehnt Bund-Länder-Arbeitsgruppe ab, der Bundesrat hatte sie mit zwölf Ländern gefordert",
+    "Nahost: Eisenkot und Trump treffen sich heute Abend in Mar-a-Lago, Iran und Gaza im Mittelpunkt",
+    "Sozialpolitik: Gewerkschaften kündigen Kundgebungen am 23. Januar an, Aktivrente bringt laut IAB 40.000 Jobs",
+    "Maradona-Prozess: Gericht in Argentinien verurteilt Ärzte zu Haftstrafen"
+   ],
+   "text": [
+    "Guten Abend. Hier ist dein Tagesrückblick von DoytschlandTv, Dienstag, 22. Dezember.",
+    "AfD-Prüfung: Das Thema aus dem Morning Briefing hat sich heute zugespitzt. Bundeskanzler Friedrich Merz sagte im Podcast „Machtwechsel“: „Es wird eine solche Arbeitsgruppe zwischen den Ländern und dem Bund nicht geben.“ Der Bundesrat könne selbst einen Verbotsantrag stellen; die Bundesregierung werde das zum jetzigen Zeitpunkt nicht tun, im Bundestag gebe es dafür keine Mehrheit. Der Bundesrat hatte am Freitag mit zwölf von 16 Ländern die Einrichtung der Gruppe gefordert, die bis zum 1. November 2027 ergebnisoffen prüfen soll, ob ein Antrag Aussicht auf Erfolg hätte. Innenminister Dobrindt nennt sie „nicht zweckmäßig“ und schlägt ein Gremium aus sechs Bundesrichtern vor. Eine Korrektur zum Morgen: Dass Bayern und Sachsen-Anhalt dagegen stimmten, bestätigen die Quellen; zu Hessen und Sachsen gehen die Angaben auseinander, die LTO nennt Enthaltungen, ZDFheute Gegenstimmen. Ein Verbotsantrag liegt weiterhin nicht vor (ZDFheute, 22.12.2026; LTO, 21.12.2026).",
+    "Nahost: Heute Abend, gegen 23 Uhr MEZ, wird der israelische Ministerpräsident Gadi Eisenkot in Trumps Anwesen Mar-a-Lago in Florida erwartet. Es ist das erste Treffen seit seiner Wahl am 10. Dezember. Eisenkot erklärte, Iran werde das wichtigste Thema sein, und sagte laut dpa-AFX: „Deshalb wird es in dieser Frage keinen Kompromiss geben.“ Das ist seine eigene Position. Laut „Axios“, zitiert von dpa-AFX, erwägt Trump, im neuen Jahr wieder großangelegte Kampfhandlungen gegen Iran aufzunehmen; Teheran bestreitet, nach Atomwaffen zu streben. Zum Gazastreifen will Eisenkot Trumps Friedensplan umsetzen, den Wiederaufbau aber an die Entwaffnung der Hamas knüpfen. Strittig ist, ob die Waffen unter palästinensischer Kontrolle eingelagert oder aus dem Gebiet entfernt werden. Ergebnisse des Treffens lagen bei Redaktionsschluss nicht vor (dpa-AFX, 22.12.2026; Stuttgarter Zeitung, 22.12.2026).",
+    "Sozialpolitik: Die Gewerkschaften wollen im Januar mit neuen Protesten gegen hohe Lebenshaltungskosten und soziale Ungleichheit eine Kurskorrektur der Bundesregierung erreichen. Verdi-Chef Frank Werneke kündigte an, die Sozialproteste fortzusetzen; laut DGB und Verdi sind am 23. Januar Kundgebungen in Berlin, München und Dortmund geplant. Zugleich meldet das IAB, dass die Aktivrente nach wenigen Monaten rund 40.000 zusätzliche Beschäftigungsverhältnisse gebracht hat, mehr als prognostiziert. Sie erlaubt Menschen im Rentenalter, bis zu 2.000 Euro im Monat steuerfrei hinzuzuverdienen (dpa-AFX, 22.12.2026).",
+    "Maradona-Prozess: Rund sechs Jahre nach dem Tod von Diego Maradona hat ein Gericht in San Isidro in Argentinien Mediziner seines Teams verurteilt. Der Neurochirurg Leopoldo Luque erhielt zehn Jahre Haft, die Psychiaterin Agustina Cosachov neun, die medizinische Koordinatorin Nancy Forlini acht Jahre; der Vorwurf lautete Tötung mit „eventuellem Vorsatz“. Das Urteil ist laut Bericht nicht rechtskräftig. Die Angaben zu den übrigen Angeklagten unterscheiden sich je nach Quelle und sind hier nicht aufgeführt (Yahoo Nachrichten, 22.12.2026; Joyn, 22.12.2026).",
+    "Morgen: Am Mittwoch stehen laut dpa-AFX unter anderem die Außenhandelspreise für November, Bauhauptgewerbe-Zahlen für Oktober und der Häuserpreisindex für das dritte Quartal in Deutschland an, jeweils um 8 Uhr. Um 14.30 Uhr folgt in den USA die dritte Schätzung zum Bruttoinlandsprodukt im dritten Quartal. Politische Termine nennt die Tagesvorschau nicht. Am Donnerstag, Heiligabend, bleibt die Börse Frankfurt geschlossen (dpa-AFX, 22.12.2026).",
+    "Das war der Tagesrückblick. Zu jedem Thema gibt es ein Karussell auf Instagram und TikTok und die ausführliche Fassung auf unserer Website. Einen guten Abend wünscht dir DoytschlandTv."
+   ],
+   "quellen": [
+    {
+     "titel": "ZDFheute, 22.12.2026"
+    },
+    {
+     "titel": "LTO, 21.12.2026"
+    },
+    {
+     "titel": "dpa-AFX über finanzen.at, 22.12.2026"
+    },
+    {
+     "titel": "Stuttgarter Zeitung, 22.12.2026"
+    },
+    {
+     "titel": "dpa-AFX Überblick Konjunktur über finanzen.at, 22.12.2026"
+    },
+    {
+     "titel": "Yahoo Nachrichten, 22.12.2026"
+    },
+    {
+     "titel": "Joyn, 22.12.2026"
+    },
+    {
+     "titel": "dpa-AFX Tagesvorschau über finanzen.net, 22.12.2026"
+    }
+   ]
+  },
   "karussells": [],
   "storys": [
    {
