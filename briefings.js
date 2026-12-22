@@ -114,7 +114,7 @@ window.BRIEFINGS = [
    {
     "zusatz": true,
     "thema": "AfD-Verbot: 12 Länder lassen prüfen. Was jetzt?",
-    "caption": "Der Bundesrat hat am Freitag, 18. Dezember, mit zwölf von 16 Ländern eine Bund-Länder-Arbeitsgruppe gefordert. Sie soll bis 1. November 2027 ergebnisoffen prüfen, ob ein Verbot der AfD oder einzelner Landesverbände oder ein Ausschluss von der staatlichen Parteienfinanzierung möglich ist. Ein Verbotsantrag liegt bisher nicht vor. Entscheiden dürfte am Ende nur das Bundesverfassungsgericht, mit sechs von acht Richtern. Wir zeigen, was feststeht, was offen ist und was beide Seiten sagen. Die AfD gilt auf Bundesebene weiter als Verdachtsfall. Schick das jemandem, der mitreden will, und folge uns, wenn du wissen willst, was in der Politik wirklich entschieden wird. Quellen auf unserer Website, Link in der Bio. Ist ein Verbotsverfahren aus deiner Sicht der richtige Weg?",
+    "caption": "Der Bundesrat hat am Freitag, 18. Dezember, mit zwölf von 16 Ländern eine Bund-Länder-Arbeitsgruppe gefordert. Sie soll bis 1. November 2027 ergebnisoffen prüfen, ob ein Verbot der AfD oder einzelner Landesverbände oder ein Ausschluss von der staatlichen Parteienfinanzierung möglich ist. Ein Verbotsantrag liegt bisher nicht vor. Entscheiden dürfte am Ende nur das Bundesverfassungsgericht, mit sechs von acht Richtern. Wir zeigen, was feststeht, was offen ist und was beide Seiten sagen. Unsere Meinung steht auf einer eigenen Folie und ist als Meinung gekennzeichnet. Die AfD gilt auf Bundesebene weiter als Verdachtsfall. Schick das jemandem, der mitreden will, und folge uns, wenn du wissen willst, was in der Politik wirklich entschieden wird. Quellen auf unserer Website, Link in der Bio. Ist ein Verbotsverfahren aus deiner Sicht der richtige Weg?",
     "hashtags": "#doytschlandtv #afd #afdverbot #bundesrat #bundesverfassungsgericht #parteiverbot #verfassungsschutz #politik #nachrichten #einordnung",
     "slides": [
      {
@@ -189,8 +189,13 @@ window.BRIEFINGS = [
       "typ": "einordnung",
       "label": "Zum Vergleich: NPD",
       "titel": "Das letzte Verfahren dauerte drei Jahre und scheiterte.",
-      "text": "Zwischen dem Antrag im Dezember 2013 und der Entscheidung im Januar 2017 vergingen rund drei Jahre. Das Gericht nannte die NPD verfassungsfeindlich, verbot sie aber nicht: Es sah keine konkreten Anhaltspunkte, dass sie ihre Ziele erreichen kann.",
-      "quelle": "dpa über leinetal24; Bundesverfassungsgericht, Urteil vom 17.01.2017 (2 BvB 1/13)"
+      "text": "Zwischen dem Antrag im Dezember 2013 und der Entscheidung im Januar 2017 vergingen rund drei Jahre. Das Gericht nannte die NPD verfassungsfeindlich, verbot sie aber nicht: Es sah keine konkreten Anhaltspunkte, dass sie ihre Ziele erreichen kann. Bei einem Verbot wäre zudem die Gründung von Ersatzorganisationen untersagt.",
+      "quelle": "dpa über leinetal24; Bundesverfassungsgericht, Urteil vom 17.01.2017 (2 BvB 1/13); § 46 Abs. 3 BVerfGG; § 33 PartG"
+     },
+     {
+      "typ": "meinung",
+      "text": "Ich fürchte, ein Verbot würde das Narrativ von Zensur und Opferrolle nähren. Die Partei könnte aus einem Verfahren gestärkt hervorgehen, und ein Nachfolger unter neuem Namen, etwa eine „Neue Alternative für Deutschland“, könnte noch stärker werden.",
+      "handlung": "Schau, was ein Verfahren rechtlich kann und was nicht."
      },
      {
       "typ": "cta",
