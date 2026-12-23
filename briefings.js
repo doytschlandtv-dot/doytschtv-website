@@ -23,7 +23,44 @@ window.BRIEFINGS = [
     "Das Briefing gibt es auch als Story auf Instagram."
    ]
   },
-  "abend": null,
+  "abend": {
+   "titel": "Tagesrückblick",
+   "audio": null,
+   "dauer": null,
+   "themen": [
+    "Ukraine: Schwere Angriffe kurz vor der Weihnachts-Waffenruhe, die am 24. und 25. Dezember gelten soll",
+    "AfD-Verbot: Merz lehnt eine Bund-Länder-Arbeitsgruppe ab, obwohl zwölf von 16 Ländern sie im Bundesrat gefordert haben",
+    "Bundesverfassungsgericht: Sieben Kommunen scheitern mit ihrer Beschwerde gegen das Angehörigen-Entlastungsgesetz"
+   ],
+   "text": [
+    "Guten Abend. Hier ist dein Tagesrückblick von DoytschlandTv, Mittwoch, 23. Dezember.",
+    "Erstens: Ukraine. Seit Dienstagabend greift Russland die Ukraine nach Angaben von Präsident Selenskyj in mehreren Wellen an, mit fast 30 Raketen, 140 Drohnen und Gleitbomben. Betroffen seien vor allem Kiew samt Umland und Saporischschja, außerdem Städte in den Regionen Dnipropetrowsk, Poltawa und Tscherkassy; Ziele seien besonders Energieinfrastruktur und Logistikzentren gewesen. Selenskyj spricht von Toten, nennt aber keine Zahl. Wir hatten am Morgen den Stand von einem Toten und sechs Verletzten in Kiew gemeldet (Bürgermeister Klitschko); eine Gesamtzahl nennen die gelesenen Quellen bislang nicht. Alle Angaben stammen von ukrainischer Seite und sind unabhängig nicht geprüft; eine russische Stellungnahme enthält die gelesene Quelle nicht. Die Weihnachts-Waffenruhe soll am 24. und 25. Dezember gelten, zwei weitere zweitägige Pausen sind für den 31. Dezember und 1. Januar sowie den 6. und 7. Januar geplant (t-online nach dpa, 23.12.2026). Außenminister Johann Wadephul erwartet trotz der Waffenruhe und des jüngsten Gefangenenaustauschs keine kurzfristigen ernsthaften Verhandlungen und befürchtet, Russland täusche Verhandlungsbereitschaft nur vor; das ist seine Einschätzung. Nato-Generalsekretär Mark Rutte begrüßt die Feiertagspausen, wagt aber keine Prognose zu einem Kriegsende (ZDFheute-Liveblog nach dpa, 23.12.2026). Unsere Einordnung: Ob einzelne Ziele militärisch oder zivil waren, lässt sich aus den vorliegenden Angaben nicht beurteilen; Angriffe auf zivile Objekte wären nach dem Völkerrecht unzulässig.",
+    "Zweitens: AfD-Verbot. Bundeskanzler Friedrich Merz hat eine Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbotsantrags abgelehnt. Im Podcast Machtwechsel sagte er: Es wird eine solche Arbeitsgruppe zwischen den Ländern und dem Bund nicht geben. Die Länder könnten selbst einen Antrag stellen, und es gebe kein Erkenntnisdefizit. Der Bundesrat hatte die Bundesregierung am 18. Dezember mit zwölf von 16 Stimmen aufgefordert, die Gruppe einzurichten; Bayern, Hessen, Sachsen und Sachsen-Anhalt unterstützten den Vorstoß nicht. Innenminister Alexander Dobrindt hatte stattdessen ein sechsköpfiges Expertengremium vorgeschlagen. Die früheren Verfassungsrichter Peter Müller, Dieter Grimm und Gertrude Lübbe-Wolff sind laut beck-aktuell skeptisch gegenüber der Arbeitsgruppe oder einem Verbotsverfahren. Grünen-Chef Felix Banaszak nennt Merz' Haltung einen Affront gegenüber den Ministerpräsidenten, aus der CSU heißt es, der Bund sei nicht die Problemhalde der Länder (beck-aktuell, 22.12.2026, aktualisiert 23.12.2026; ZDFheute, 19.12.2026). Unsere Einordnung: Über ein Parteiverbot entscheidet allein das Bundesverfassungsgericht; politisch streitig ist nur, wer die Prüfung vorbereitet.",
+    "Drittens: Bundesverfassungsgericht. Das Gericht hat Anfang Dezember eine Kommunalverfassungsbeschwerde von sieben nordrhein-westfälischen Kommunen gegen das Angehörigen-Entlastungsgesetz nicht zur Entscheidung angenommen; der Beschluss wurde nun veröffentlicht. Das Gesetz gilt seit 2020: Unterhaltspflichten gegenüber pflegebedürftigen Eltern oder Kindern greifen erst ab einem Jahreseinkommen von 100.000 Euro. Die Kommunen sahen einen Verstoß gegen das Durchgriffsverbot im Grundgesetz. Laut Bericht verneinte das Gericht das, weil die Hilfe zur Pflege den Kommunen durch Landesrecht übertragen worden sei, nicht durch Bundesrecht (LTO-Presseschau, 23.12.2026; nur diese Quelle gelesen).",
+    "Morgen: Heiligabend. Die dpa-AFX-Tagesvorschau nennt für Donnerstag keine Termine aus Politik, Unternehmen oder Konjunktur; die Börsen in Frankfurt, Wien und Zürich bleiben geschlossen. In der Ukraine soll die Weihnachts-Waffenruhe am 24. und 25. Dezember gelten.",
+    "Das war der Tagesrückblick. Zu jedem Thema gibt es ein Karussell auf Instagram und TikTok und die ausführliche Fassung auf unserer Website. Einen guten Abend wünscht dir DoytschlandTv."
+   ],
+   "quellen": [
+    {
+     "titel": "t-online nach dpa, 23.12.2026"
+    },
+    {
+     "titel": "ZDFheute-Liveblog zur Ukraine nach dpa, 23.12.2026"
+    },
+    {
+     "titel": "beck-aktuell, 22.12.2026, aktualisiert 23.12.2026"
+    },
+    {
+     "titel": "ZDFheute, 19.12.2026"
+    },
+    {
+     "titel": "LTO-Presseschau, 23.12.2026"
+    },
+    {
+     "titel": "dpa-AFX Tagesvorschau über ariva, 23.12.2026"
+    }
+   ]
+  },
   "karussells": [],
   "storys": [
    {

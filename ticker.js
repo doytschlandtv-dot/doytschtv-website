@@ -2,25 +2,31 @@
    Format: {z: Zeitpunkt der Quelle (ISO), t: Meldung in einem Satz, q: Quelle, u: Link}.
    Meldungen, die älter als 24 Stunden sind, blendet die Startseite von selbst aus. stand = letzte Durchsicht. */
 window.TICKER = {
- "stand": "2026-12-23T05:55:00+01:00",
+ "stand": "2026-12-23T21:32:00+01:00",
  "items": [
   {
-   "z": "2026-12-22T17:07:00+01:00",
-   "t": "Die Aktivrente hat laut IAB-Forscher Enzo Weber nach wenigen Monaten rund 40.000 zusätzliche Beschäftigungsverhältnisse gebracht",
-   "q": "dpa-AFX über ariva",
-   "u": "https://www.ariva.de/news/dpa-afx-ueberblick-konjunktur-vom-22-12-2026-17-00-uhr-12249722"
+   "z": "2026-12-23T00:00:00+01:00",
+   "t": "Merz lehnt eine Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbotsantrags ab, laut beck-aktuell im Podcast Machtwechsel",
+   "q": "beck-aktuell",
+   "u": "https://www.beck-aktuell.de/heute-im-recht/rechtsgeschehen/merz-bund-laender-arbeitsgruppe-afd-verbot-ex-bverfg-richter-2026-12-22"
   },
   {
-   "z": "2026-12-23T00:14:00+01:00",
-   "t": "Russland greift Kiew laut UNIAN mit ballistischen Raketen an; Bürgermeister Klitschko meldet einen Toten und sechs Verletzte, kurz vor der geplanten Weihnachtswaffenruhe",
-   "q": "Salzburger Nachrichten",
-   "u": "https://www.sn.at/politik/weltpolitik/kurz-vor-waffenruhe-massive-russische-attacken-auf-ukraine-art-690843"
+   "z": "2026-12-23T00:40:00+01:00",
+   "t": "Nato-Generalsekretär Rutte begrüßt die Weihnachts-Waffenruhen in der Ukraine, will aber keine Prognose zu einem Kriegsende abgeben",
+   "q": "ZDFheute (dpa)",
+   "u": "https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html"
   },
   {
-   "z": "2026-12-23T02:46:00+01:00",
-   "t": "Trump sagt nach dem Treffen mit Israels Ministerpräsident Eisenkot, die USA hätten keinen unmittelbaren Plan zu Iran",
-   "q": "ZDFheute",
-   "u": "https://www.zdfheute.de/politik/ausland/treffen-trump-eisenkot-israel-usa-100.html"
+   "z": "2026-12-23T04:05:00+01:00",
+   "t": "Außenminister Wadephul erwartet trotz Waffenruhe keine kurzfristigen ernsthaften Verhandlungen und befürchtet Verstellung Russlands (seine Einschätzung)",
+   "q": "ZDFheute (dpa)",
+   "u": "https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html"
+  },
+  {
+   "z": "2026-12-23T08:30:00+01:00",
+   "t": "Selenskyj meldet nach eigenen Angaben seit Dienstagabend fast 30 russische Raketen und 140 Drohnen; die Waffenruhe soll am 24. und 25. Dezember gelten",
+   "q": "t-online (dpa)",
+   "u": "https://www.t-online.de/nachrichten/ausland/id_101590082/selenskyj-berichtet-von-schweren-angriffen-vor-waffenruhe.html"
   }
  ]
 };
