@@ -1,5 +1,61 @@
 window.BRIEFINGS = [
  {
+  "datum": "2026-12-23",
+  "morgen": {
+   "titel": "Morning Briefing",
+   "audio": null,
+   "dauer": null,
+   "themen": [
+    "Ukraine: Russland beschießt Kiew laut UNIAN kurz vor der geplanten Weihnachtswaffenruhe mit ballistischen Raketen; Bürgermeister Klitschko meldet einen Toten und sechs Verletzte",
+    "Israel und USA: Nach dem Treffen mit Ministerpräsident Eisenkot sagt Trump laut ZDFheute, es gebe keinen unmittelbaren Plan zu Iran",
+    "Migration: Italien nimmt laut tagesschau.de nach rund vier Jahren wieder einzelne Dublin-Fälle aus Deutschland zurück",
+    "Arbeitsmarkt: Die Aktivrente hat laut IAB-Forscher Weber rund 40.000 zusätzliche Beschäftigungsverhältnisse gebracht",
+    "Heute und diese Woche: Mittwoch US-Preisindex PCE und US-Wirtschaftsleistung; in der Nacht auf Weihnachten soll die erste Waffenruhe in der Ukraine beginnen; Donnerstag bleibt die Börse Frankfurt geschlossen"
+   ],
+   "text": [
+    "Guten Morgen. Hier ist dein Morning Briefing von DoytschlandTv für Mittwoch, den 23. Dezember.",
+    "Ukraine: Die russische Armee hat Kiew am späten Dienstagabend nach Angaben der Agentur UNIAN mit ballistischen Raketen angegriffen, etwa 15 Einschläge wurden gezählt. Große Teile der Stadt waren ohne Strom und Wasser. Bürgermeister Vitali Klitschko meldet eine Leiche im Innenhof eines schwer beschädigten Wohnblocks und sechs Verletzte. Getroffen wurden laut Bericht Infrastruktur, ein neunstöckiger Wohnblock und eine Schule. Zugleich soll in der Nacht auf Weihnachten die erste von drei zweitägigen, von den USA vermittelten Waffenruhen beginnen; beide Seiten haben zugesagt, sie einzuhalten. Beide Seiten bestreiten, gezielt Zivilisten anzugreifen (Salzburger Nachrichten nach APA, dpa und Reuters, 23.12.2026).",
+    "Israel und USA: US-Präsident Trump hat am Dienstagabend in Mar-a-Lago erstmals den neuen israelischen Ministerpräsidenten Gadi Eisenkot getroffen. Laut ZDFheute sagte Trump, man habe keinen unmittelbaren Plan zu Iran und warte ab. Iran war laut Eisenkot das wichtigste Thema. Weitere Themen waren laut Umfeld des Weißen Hauses der Gaza-Plan, die Stabilität im Westjordanland und der Abzug israelischer Soldaten aus Syrien. Eisenkot nannte das Treffen sehr gut (ZDFheute, 23.12.2026).",
+    "Migration: Italien nimmt laut tagesschau.de nach rund vier Jahren Pause wieder einzelne Asylsuchende auf, die Deutschland im Dublin-Verfahren zurückschickt. Der bayerische Innenminister Joachim Herrmann sagt, Deutschland könne wieder einzelne Fälle erfolgreich nach Italien überstellen. Der Rechtswissenschaftler Christopher Hein hält die Unterbringung ohne Rechtsbeistand und Schlafplätze für möglicherweise rechtswidrig. Das italienische Innenministerium teilte der europäischen Datenbank AIDA im April mit, es reserviere keine Plätze für Dublin-Rückkehrer (tagesschau.de, 22.12.2026).",
+    "Arbeitsmarkt: Die zu Jahresbeginn eingeführte Aktivrente hat laut dem IAB-Arbeitsmarktforscher Enzo Weber schon nach wenigen Monaten rund 40.000 zusätzliche Beschäftigungsverhältnisse gebracht. Rentner dürfen bis zu 2.000 Euro im Monat steuerfrei hinzuverdienen (dpa-AFX, 22.12.2026).",
+    "Heute: Um 8 Uhr stehen laut dpa-AFX unter anderem die Außenhandelspreise für November, der Auftragseingang im Bauhauptgewerbe und der Häuserpreisindex für das dritte Quartal an. Um 14.30 Uhr folgen in den USA der PCE-Preisindex und die dritte Veröffentlichung zur Wirtschaftsleistung im dritten Quartal. Diese Woche: In der Nacht auf Weihnachten soll in der Ukraine die erste Waffenruhe beginnen; Donnerstag bleibt die Börse Frankfurt geschlossen.",
+    "Zahl des Tages: 92,2 Punkte. So niedrig steht das US-Verbrauchervertrauen im Dezember laut Conference Board, 10,2 Punkte weniger als im November; Volkswirte hatten im Schnitt 101,8 Punkte erwartet (dpa-AFX, 22.12.2026).",
+    "Das Briefing gibt es auch als Story auf Instagram."
+   ]
+  },
+  "abend": null,
+  "karussells": [],
+  "storys": [
+   {
+    "zusatz": true,
+    "art": "nachricht",
+    "typ": "betrifft",
+    "band": "Briefing",
+    "label": "Gestern und zuletzt",
+    "titel": "Was am Dienstag wichtig war",
+    "punkte": [
+     {
+      "kopf": "Kiew unter Beschuss",
+      "text": "Laut UNIAN trifft Russland Kiew mit Raketen; Klitschko meldet einen Toten und sechs Verletzte."
+     },
+     {
+      "kopf": "Trump und Eisenkot",
+      "text": "Nach dem Treffen sagt Trump laut ZDFheute, es gebe keinen unmittelbaren Plan zu Iran."
+     },
+     {
+      "kopf": "Dublin-Rücknahmen",
+      "text": "Italien nimmt laut tagesschau.de nach vier Jahren wieder einzelne Asylsuchende aus Deutschland zurück."
+     },
+     {
+      "kopf": "Aktivrente",
+      "text": "Laut IAB-Forscher Weber brachte sie rund 40.000 zusätzliche Beschäftigungsverhältnisse."
+     }
+    ],
+    "quelle": "Salzburger Nachrichten, 23.12.2026; ZDFheute, 23.12.2026; tagesschau.de, 22.12.2026; dpa-AFX über ariva, 22.12.2026"
+   }
+  ]
+ },
+ {
   "datum": "2026-12-22",
   "morgen": {
    "titel": "Morning Briefing",
