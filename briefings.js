@@ -30,7 +30,7 @@ window.BRIEFINGS = [
     "zusatz": true,
     "thema": "Mindestlohn 14,60 Euro: Das bringt er dir im Monat",
     "caption": "Ab 1. Januar 2027 steigt der gesetzliche Mindestlohn von 13,90 auf 14,60 Euro brutto pro Stunde. Bei 40 Stunden pro Woche sind das rund 121 Euro brutto mehr im Monat. Die Minijob-Grenze steigt von 603 auf 633 Euro. Laut Statistischem Bundesamt könnten bis zu 7 Millionen Jobs betroffen sein. Wir zeigen, was das für dich heißt, für wen Ausnahmen gelten und wo du Hilfe bekommst. Den nächsten Vorschlag soll die Mindestlohnkommission im Juni 2027 vorlegen. Unsere Meinung: Der Lohn ist fair, aber man muss das Ganze sehen, auch die Kosten der Betriebe. Zur Einordnung: Für Speisen in der Gastronomie gelten seit Januar 2026 schon 7 statt 19 Prozent Umsatzsteuer, Getränke sind ausgenommen. Schick das jemandem, der im Minijob oder zum Mindestlohn arbeitet. Folge uns: Wir erklären regelmäßig, was sich für dich ändert. Quellen auf unserer Website, Link in der Bio.",
-    "hashtags": "#doytschlandtv #mindestlohn #minijob #2027 #gehalt #arbeit #arbeitsrecht #nebenjob #gastronomie #nachrichten",
+    "hashtags": "#doytschlandtv #mindestlohn #minijob #arbeitsrecht #gastronomie",
     "slides": [
      {
       "typ": "cover",
@@ -64,8 +64,8 @@ window.BRIEFINGS = [
       "typ": "zahl",
       "label": "Wie viele es betrifft",
       "zahl": "7 Millionen",
-      "text": "Jobs könnten höchstens von der Erhöhung betroffen sein. Das sind rund 18 Prozent aller Jobs.",
-      "quelle": "Statistisches Bundesamt, 22.1.2026, Schätzung mit Löhnen vom April 2025"
+      "text": "Jobs könnten höchstens von der Erhöhung betroffen sein. Das sind rund 18 Prozent der Beschäftigungsverhältnisse.",
+      "quelle": "Statistisches Bundesamt, 22.1.2026, Schätzung mit Löhnen vom April 2025, ohne Azubis, Praktika und Minderjährige"
      },
      {
       "typ": "cover",
