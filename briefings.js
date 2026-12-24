@@ -39,10 +39,10 @@ window.BRIEFINGS = [
       "titel": "56 oder 12 von 100 haben einen Hochschulabschluss. Was macht den Unterschied?",
       "rot": "56 12",
       "bild": {
-       "url": "titel-schule.jpg",
+       "url": "cover-bildung-2026-12-24.jpg",
        "karte": true,
        "fokus": 0.5,
-       "unter": "Illustration, KI-generiert, kein Foto"
+       "unter": "Grafik: je 100 Menschen, 25 bis 64 Jahre, 2021 · Statistisches Bundesamt"
       }
      },
      {
@@ -158,10 +158,10 @@ window.BRIEFINGS = [
     "quelle": "Statistisches Bundesamt, 20.6.2024",
     "theme": "dark",
     "bild": {
-     "url": "titel-schule.jpg",
+     "url": "cover-bildung-2026-12-24.jpg",
      "karte": true,
      "fokus": 0.5,
-     "unter": "Illustration, KI-generiert, kein Foto · Quelle: Statistisches Bundesamt, 20.6.2024"
+     "unter": "Je 100 Menschen, 25 bis 64 Jahre, 2021 · Statistisches Bundesamt, 20.6.24"
     }
    }
   ]
