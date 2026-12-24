@@ -26,7 +26,99 @@ window.BRIEFINGS = [
    ]
   },
   "abend": null,
-  "karussells": [],
+  "karussells": [
+   {
+    "zusatz": true,
+    "thema": "Einwanderungsgeschichte und Hochschulabschluss: Was die Zahlen zeigen",
+    "caption": "Wer macht einen Hochschulabschluss? Bei den 25- bis 64-Jährigen sind es 56 von 100, wenn mindestens ein Elternteil einen hat (Stand 2021). Haben die Eltern weder Berufsabschluss noch Abitur, sind es 12 von 100. Das hilft auch, die Zahlen zur Einwanderung zu verstehen: Wer hier geboren ist und zwei eingewanderte Eltern hat, hat seltener einen Hochschulabschluss als Menschen ohne Einwanderungsgeschichte. Laut Statistischem Bundesamt erklärt der Bildungsstand der Eltern diesen Abstand vollständig. Über einzelne Menschen sagen die Zahlen nichts. Schick das jemandem, der als Erste oder Erster in der Familie studiert. Folge uns: Wir erklären Zahlen, über die viele streiten. Quellen auf unserer Website, Link in der Bio.",
+    "hashtags": "#doytschlandtv #bildung #studium #einwanderungsgeschichte #chancengleichheit",
+    "slides": [
+     {
+      "typ": "hook",
+      "kicker": "Bildung · Elternhaus",
+      "titel": "56 oder 12 von 100 haben einen Hochschulabschluss. Was macht den Unterschied?",
+      "rot": "56 12",
+      "bild": {
+       "url": "titel-schule.jpg",
+       "karte": true,
+       "fokus": 0.5,
+       "unter": "Illustration, KI-generiert, kein Foto"
+      }
+     },
+     {
+      "typ": "betrifft",
+      "label": "So viele haben einen Hochschulabschluss",
+      "titel": "Es kommt stark auf die Eltern an.",
+      "punkte": [
+       {
+        "kopf": "56 von 100",
+        "text": "Mindestens ein Elternteil hat selbst einen."
+       },
+       {
+        "kopf": "19 von 100",
+        "text": "Eltern mit höchstens Berufsabschluss oder Abitur."
+       },
+       {
+        "kopf": "12 von 100",
+        "text": "Eltern ohne Berufsabschluss und ohne Abitur."
+       }
+      ],
+      "quelle": "Statistisches Bundesamt, 20.6.2024; Mikrozensus, 25- bis 64-Jährige, Stand 2021"
+     },
+     {
+      "typ": "fakten",
+      "label": "Hier geboren",
+      "titel": "Wenn beide Eltern eingewandert sind",
+      "text": "19 von 100 haben einen Hochschulabschluss, ohne Einwanderungsgeschichte 25. Weder Berufsabschluss noch Abitur haben 23 von 100, ohne Einwanderungsgeschichte 10.",
+      "quelle": "Statistisches Bundesamt, 20.6.2024; 25- bis 64-Jährige, Stand 2022"
+     },
+     {
+      "typ": "einordnung",
+      "label": "Der wichtigste Befund",
+      "titel": "Die Bildung der Eltern erklärt den Abstand.",
+      "text": "Die eingewanderten Eltern hatten im Schnitt niedrigere Abschlüsse. Das erklärt den Abstand ihrer hier geborenen Kinder vollständig, sagt das Statistische Bundesamt.",
+      "quelle": "Statistisches Bundesamt, 20.6.2024"
+     },
+     {
+      "typ": "zahl",
+      "label": "Es bewegt sich etwas",
+      "zahl": "26,7 %",
+      "text": "mit Hochschulabschluss: 25- bis 34-Jährige, hier geboren, beide Eltern eingewandert. Seit 2009 hat sich der Anteil mehr als verdoppelt. In der Altersgruppe insgesamt: 34 Prozent.",
+      "quelle": "Integrationsbericht 2026, S. 10; Statistisches Bundesamt, 13.4.2026; Stand 2025"
+     },
+     {
+      "typ": "fakten",
+      "label": "Selbst eingewandert",
+      "titel": "Das Alter bei der Ankunft zählt",
+      "text": "Unter 3 Jahren gekommen: 24 von 100 haben einen Hochschulabschluss. Mit 14 bis 17 Jahren: 9. Ab 18 Jahren: 25, meist aus dem Ausland.",
+      "quelle": "Statistisches Bundesamt, 20.6.2024; 25- bis 64-Jährige, Stand 2022"
+     },
+     {
+      "typ": "betrifft",
+      "label": "Vorsicht beim Deuten",
+      "titel": "Was die Zahlen nicht sagen.",
+      "punkte": [
+       {
+        "kopf": "Nichts über dich",
+        "text": "Die Anteile gelten für Gruppen, nicht für einzelne Menschen."
+       },
+       {
+        "kopf": "Nichts über Talent",
+        "text": "Gezählt werden Abschlüsse, nicht Fähigkeiten."
+       }
+      ]
+     },
+     {
+      "typ": "cta",
+      "frage": "Wer hat dir geholfen?",
+      "zeilen": [
+       "Schick das jemandem im Studium.",
+       "Folge uns: Wir erklären Zahlen."
+      ]
+     }
+    ]
+   }
+  ],
   "storys": [
    {
     "zusatz": true,
@@ -54,6 +146,23 @@ window.BRIEFINGS = [
      }
     ],
     "quelle": "tagesschau.de, 23./24.12.2026; Spiegel, 24.12.2026"
+   },
+   {
+    "zusatz": true,
+    "art": "nachricht",
+    "band": "Erklärt",
+    "kicker": "Bildung · Elternhaus",
+    "titel": "Abschluss: Es kommt stark auf die Eltern an",
+    "rot": "Eltern",
+    "text": "Hochschulabschluss: 56 von 100, wenn mindestens ein Elternteil einen hat. Eltern ohne Berufsabschluss und Abitur: 12.",
+    "quelle": "Statistisches Bundesamt, 20.6.2024",
+    "theme": "dark",
+    "bild": {
+     "url": "titel-schule.jpg",
+     "karte": true,
+     "fokus": 0.5,
+     "unter": "Illustration, KI-generiert, kein Foto · Quelle: Statistisches Bundesamt, 20.6.2024"
+    }
    }
   ]
  },
