@@ -25,7 +25,107 @@ window.BRIEFINGS = [
    ]
   },
   "abend": null,
-  "karussells": [],
+  "karussells": [
+   {
+    "zusatz": true,
+    "thema": "Mindestlohn 14,60 Euro: Das bringt er dir im Monat",
+    "caption": "Ab 1. Januar 2027 steigt der gesetzliche Mindestlohn von 13,90 auf 14,60 Euro brutto pro Stunde. Bei 40 Stunden pro Woche sind das rund 121 Euro brutto mehr im Monat. Die Minijob-Grenze steigt von 603 auf 633 Euro. Laut Statistischem Bundesamt könnten bis zu 7 Millionen Jobs betroffen sein. Wir zeigen, was das für dich heißt, für wen Ausnahmen gelten und wo du Hilfe bekommst. Den nächsten Vorschlag soll die Mindestlohnkommission im Juni 2027 vorlegen. Schick das jemandem, der im Minijob oder zum Mindestlohn arbeitet. Folge uns: Wir erklären regelmäßig, was sich für dich ändert. Quellen auf unserer Website, Link in der Bio.",
+    "hashtags": "#doytschlandtv #mindestlohn #minijob #2027 #gehalt #arbeit #arbeitsrecht #nebenjob #gastronomie #nachrichten",
+    "slides": [
+     {
+      "typ": "cover",
+      "titel": "Mindestlohn 14,60 Euro: Das bringt er dir im Monat",
+      "kicker": "Arbeit · Geld",
+      "bild": {
+       "url": "cover-mindestlohn-2026-12-24.jpg"
+      }
+     },
+     {
+      "typ": "betrifft",
+      "label": "Wenn du Mindestlohn bekommst",
+      "titel": "Dein Plus brutto im Monat.",
+      "punkte": [
+       {
+        "kopf": "Vollzeit, 40 Stunden",
+        "text": "121 Euro mehr, insgesamt 2.531 Euro."
+       },
+       {
+        "kopf": "Teilzeit, 20 Stunden",
+        "text": "61 Euro mehr, insgesamt 1.265 Euro."
+       },
+       {
+        "kopf": "Minijob",
+        "text": "Bis zu 633 Euro, bisher 603 Euro."
+       }
+      ],
+      "quelle": "Mindestlohnverordnung (MiLoV5); Bundesregierung, 21.12.2026; eigene Rechnung: Wochenstunden × 52 ÷ 12, gerundet"
+     },
+     {
+      "typ": "zahl",
+      "label": "Wie viele es betrifft",
+      "zahl": "7 Millionen",
+      "text": "Jobs könnten höchstens von der Erhöhung betroffen sein. Das sind rund 18 Prozent aller Beschäftigungsverhältnisse.",
+      "quelle": "Statistisches Bundesamt, 22.1.2026, Schätzung mit Löhnen vom April 2025"
+     },
+     {
+      "typ": "cover",
+      "titel": "Fast jeder zweite Job im Gastgewerbe lag unter 13,90 Euro",
+      "kicker": "Wen es oft betrifft",
+      "bild": {
+       "url": "cover-restaurantkueche-2026-12-24.jpg"
+      }
+     },
+     {
+      "typ": "betrifft",
+      "label": "Dein Minijob",
+      "titel": "Prüf deinen Vertrag.",
+      "punkte": [
+       {
+        "kopf": "Deine Stunden",
+        "text": "Rund 43 im Monat bleiben möglich."
+       },
+       {
+        "kopf": "Dein Lohn",
+        "text": "Für 43 Stunden sind ab Januar mindestens 627,80 Euro fällig."
+       },
+       {
+        "kopf": "Urlaub und Krankheit",
+        "text": "Beides wird auch im Minijob bezahlt."
+       }
+      ],
+      "quelle": "DGB, 21.12.2026; eigene Rechnung: 43 × 14,60 Euro"
+     },
+     {
+      "typ": "betrifft",
+      "label": "Deine Rechte",
+      "titel": "Für wen gilt der Mindestlohn?",
+      "punkte": [
+       {
+        "kopf": "Für Beschäftigte ab 18",
+        "text": "Unabhängig von der Staatsangehörigkeit."
+       },
+       {
+        "kopf": "Ausnahmen",
+        "text": "Etwa Ausbildung, Pflichtpraktikum, Ehrenamt."
+       },
+       {
+        "kopf": "Zu wenig bekommen?",
+        "text": "Mindestlohn-Hotline: 030 60 28 00 28, Montag bis Donnerstag."
+       }
+      ],
+      "quelle": "§ 22 Mindestlohngesetz; BMAS; Bundesregierung, 16.12.2026"
+     },
+     {
+      "typ": "cta",
+      "frage": "14,60 Euro: fair oder nicht?",
+      "zeilen": [
+       "Schick das jemandem mit Minijob.",
+       "Folge uns: Wir erklären, was sich ändert."
+      ]
+     }
+    ]
+   }
+  ],
   "storys": [
    {
     "zusatz": true,
@@ -53,6 +153,24 @@ window.BRIEFINGS = [
      }
     ],
     "quelle": "tagesschau.de, 23./24.12.2026; Spiegel, 24.12.2026"
+   },
+   {
+    "zusatz": true,
+    "art": "nachricht",
+    "kicker": "Arbeit · Geld",
+    "titel": "Mindestlohn steigt im Januar auf 14,60 Euro.",
+    "rot": "14,60 Euro.",
+    "text": "Bei 40 Stunden pro Woche sind das rund 121 Euro brutto mehr im Monat. Minijob-Grenze: 633 Euro. Im Karussell mit Quellen. Link in der Bio.",
+    "quelle": "Bundesregierung, 21.12.2026; eigene Rechnung",
+    "theme": "dark",
+    "bild": {
+     "url": "bild-mindestlohn-2026-12-24.jpg",
+     "urheber": "Christoph Scholz",
+     "lizenz": "CC BY-SA 2.0",
+     "quelle": "Wikimedia Commons",
+     "seite": "https://commons.wikimedia.org/wiki/File:Euro-Geld_auf_Scheinen_und_Banknoten_-_1_Euro_Fokus_mit_Stapel.jpg",
+     "fokus": 0.5
+    }
    }
   ]
  },
