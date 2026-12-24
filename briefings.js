@@ -54,6 +54,51 @@ window.BRIEFINGS = [
      }
     ],
     "quelle": "tagesschau.de, 23./24.12.2026; Spiegel, 24.12.2026"
+   },
+   {
+    "zusatz": true,
+    "art": "nachricht",
+    "thema": "mietrecht",
+    "kicker": "Wohnen · Mietrecht",
+    "titel": "Mietrecht: 4 neue Regeln",
+    "rot": "4 neue Regeln",
+    "text": "Der Bundestag hat sie am 17. Dezember beschlossen. Noch gelten sie nicht: Erst ist der Bundesrat dran.",
+    "quelle": "Deutscher Bundestag, 17.12.2026",
+    "theme": "dark",
+    "bild": {
+     "url": "bild-mietrecht-2026-12-24.jpg",
+     "karte": true,
+     "fokus": 0.3,
+     "unter": "Quelle: Deutscher Bundestag, 17.12.2026 · Illustration, KI-generiert, kein Foto"
+    }
+   },
+   {
+    "zusatz": true,
+    "art": "nachricht",
+    "thema": "mietrecht",
+    "typ": "betrifft",
+    "band": "Aktuell",
+    "label": "Beschlossen, noch nicht in Kraft",
+    "titel": "Das soll sich für dich ändern",
+    "punkte": [
+     {
+      "kopf": "Indexmiete: folgt der Inflation",
+      "text": "Alles über 3 Prozent im Jahr zählt nur noch halb. Gilt nur in angespannten Wohnungsmärkten."
+     },
+     {
+      "kopf": "Möblierte Wohnung",
+      "text": "Mit Mietpreisbremse: Möbelzuschlag vorab nennen. Voll möbliert gelten bis zu 10 Prozent als angemessen."
+     },
+     {
+      "kopf": "Wohnen auf kurze Zeit",
+      "text": "Verträge mit weniger Mieterschutz: höchstens 6 Monate, mit Verlängerung bis zu 10."
+     },
+     {
+      "kopf": "Ordentliche Kündigung: Mietschulden",
+      "text": "Wer alles rechtzeitig nachzahlt, kann sie einmal abwenden. Ausnahmen bei kleinen Vermietern."
+     }
+    ],
+    "quelle": "Deutscher Bundestag, 17.12.2026; BT-Drs. 21/9936"
    }
   ]
  },
