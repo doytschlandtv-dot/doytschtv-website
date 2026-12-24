@@ -129,6 +129,96 @@ window.BRIEFINGS = [
       ]
      }
     ]
+   },
+   {
+    "zusatz": true,
+    "thema": "Deine Miete: 4 neue Regeln, die dich schützen sollen",
+    "caption": "Der Bundestag hat am 17. Dezember 2026 neue Regeln für das Mietrecht beschlossen. Dafür stimmten CDU/CSU und SPD, dagegen AfD und Grüne, die Linke enthielt sich. Noch gelten die Regeln nicht: Erst befasst sich der Bundesrat damit, dann muss das Gesetz verkündet werden.\n\nIndexmiete und Kündigung: ab dem Tag nach der Verkündung. Die Index-Regel gilt auch für bestehende Verträge, aber nur in angespannten Wohnungsmärkten.\nMöblierte Wohnungen und kurze Verträge: erst ab dem vierten Kalendermonat nach der Verkündung und nur für neue Verträge. Die Möbel-Regel greift nur, wo die Mietpreisbremse gilt. Voll möbliert gelten in der Regel bis zu 10 Prozent der Nettokaltmiete (ohne Möbel) als angemessen.\nOrdentliche Kündigung wegen Mietschulden: Wer rechtzeitig alles nachzahlt, soll sie einmal pro Mietverhältnis stoppen können. Ausgenommen sind Vermieter, die insgesamt höchstens drei Wohnungen vermieten, wenn deine Wohnung außerhalb angespannter Wohnungsmärkte liegt.\n\nDas Gesetz enthält auch Erleichterungen für Vermieter bei Modernisierungen.\n\nDu hast Ärger mit der Miete? Ein Mieterverein oder die Verbraucherzentrale kann helfen. Schick das jemandem, der zur Miete wohnt. Folge uns: Wir erklären regelmäßig, was sich für dich ändert.",
+    "hashtags": "#doytschlandtv #mietrecht #miete #indexmiete #wohnen",
+    "slides": [
+     {
+      "typ": "cover",
+      "titel": "Deine Miete: 4 neue Regeln, die dich schützen sollen",
+      "kicker": "Wohnen · Miete",
+      "bild": {
+       "url": "cover-mietrecht-2026-12-24.jpg"
+      }
+     },
+     {
+      "typ": "betrifft",
+      "label": "Beschlossen, noch nicht in Kraft",
+      "titel": "Das soll sich ändern.",
+      "punkte": [
+       {
+        "kopf": "Indexmiete",
+        "text": "In angespannten Märkten: steigt bei hoher Inflation langsamer."
+       },
+       {
+        "kopf": "Möblierte Wohnung",
+        "text": "Wo die Mietpreisbremse gilt: Möbelzuschlag vorab nennen."
+       },
+       {
+        "kopf": "Wohnen auf Zeit",
+        "text": "Weniger Mieterschutz nur noch bis 6, verlängert bis 10 Monate."
+       },
+       {
+        "kopf": "Mietschulden",
+        "text": "Rechtzeitig nachzahlen kann die Kündigung einmal stoppen."
+       }
+      ],
+      "quelle": "Deutscher Bundestag, 17.12.2026; BT-Drs. 21/9936. Es gibt Ausnahmen, siehe Beschreibung."
+     },
+     {
+      "typ": "zahl",
+      "label": "Beispiel Indexmiete",
+      "zahl": "40 Euro",
+      "text": "mehr im Monat statt 50 Euro: bei 1.000 Euro Kaltmiete und 5 Prozent Inflation im Jahr. Was über 3 Prozent liegt, zählt nur halb. Das gilt nur in angespannten Wohnungsmärkten.",
+      "quelle": "BT-Drs. 21/9936; eigene Rechnung: 3 Prozent plus die Hälfte von 2 Prozent"
+     },
+     {
+      "typ": "cover",
+      "titel": "Noch gilt das alte Recht. Jetzt ist der Bundesrat dran",
+      "kicker": "So geht es weiter",
+      "bild": {
+       "url": "cover-mietrecht-bundesrat-2026-12-24.jpg"
+      }
+     },
+     {
+      "typ": "betrifft",
+      "label": "Ab wann es gelten soll",
+      "titel": "Alter oder neuer Vertrag?",
+      "punkte": [
+       {
+        "kopf": "Indexmiete",
+        "text": "Am Tag nach der Verkündung. Auch für alte Verträge."
+       },
+       {
+        "kopf": "Kündigung",
+        "text": "Am Tag nach der Verkündung. Nicht für frühere Kündigungen."
+       },
+       {
+        "kopf": "Möbliert und auf Zeit",
+        "text": "Ab dem vierten Kalendermonat nach der Verkündung. Nur für neue Verträge."
+       }
+      ],
+      "quelle": "BT-Drs. 21/9936, Inkrafttreten und Übergangsvorschriften"
+     },
+     {
+      "typ": "einordnung",
+      "label": "Beide Seiten",
+      "titel": "Gute Nachricht oder mehr Bürokratie?",
+      "text": "Der Mieterbund nennt die Regeln richtig und notwendig, die Ausnahmen für kleine Vermieter aber überzogen. Haus & Grund kritisiert mehr Bürokratie. Außerdem werde das Risiko der Inflation einseitig auf Vermieter verschoben.",
+      "quelle": "Deutscher Mieterbund und Haus & Grund Deutschland, beide 17.12.2026"
+     },
+     {
+      "typ": "cta",
+      "frage": "Sind die neuen Regeln fair?",
+      "zeilen": [
+       "Schick das jemandem, der zur Miete wohnt.",
+       "Folge uns: Wir erklären, was sich ändert."
+      ]
+     }
+    ]
    }
   ],
   "storys": [
