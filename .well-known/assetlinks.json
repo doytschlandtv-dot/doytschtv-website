@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "de.doytschtv.app",
+      "sha256_cert_fingerprints": [
+        "8E:CF:1A:94:6F:CA:41:2E:8A:81:50:F3:45:1D:62:85:4A:BB:66:E0:83:34:04:54:CA:F2:F2:95:50:1C:CB:E3"
+      ]
+    }
+  }
+]

@@ -1,6 +1,7 @@
 (function () {
   var KEY = "dtv-popup";
   try { if (sessionStorage.getItem(KEY)) return; } catch (e) {}
+  if (window.matchMedia && matchMedia("(display-mode: standalone)").matches) return; /* in der App direkt zum Inhalt */
   var IG = "https://www.instagram.com/doytschlandtv/", TT = "https://www.tiktok.com/@doytschlandtv", YT = "https://www.youtube.com/@DoytschlandTv";
   var icoIG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r=".6" fill="currentColor"/></svg>';
   var icoYT = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.3 5 12 5 12 5s-6.3 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2C2 8.7 2 12 2 12s0 3.3.4 4.8a2.5 2.5 0 0 0 1.8 1.8C5.7 19 12 19 12 19s6.3 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8C22 15.3 22 12 22 12s0-3.3-.4-4.8zM10 15V9l5.2 3L10 15z"/></svg>';
