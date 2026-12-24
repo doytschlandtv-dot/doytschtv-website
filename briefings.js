@@ -110,7 +110,7 @@ window.BRIEFINGS = [
        },
        {
         "kopf": "Zu wenig bekommen?",
-        "text": "Mindestlohn-Hotline: 030 60 28 00 28, Montag bis Donnerstag."
+        "text": "Mindestlohn-Hotline: 030 60 28 00 28."
        }
       ],
       "quelle": "§ 22 Mindestlohngesetz; BMAS; Bundesregierung, 16.12.2026"
