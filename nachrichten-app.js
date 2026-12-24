@@ -159,7 +159,7 @@
   if (!secs.length) { var e = el("section", "f-item"); e.appendChild(el("p", "f-end", "Noch keine Karussells. Bald mehr.")); secs.push(e); }
   var end = el("section", "f-item"), box = el("div", "f-end");
   box.appendChild(el("h2", null, "Das war's für heute."));
-  var p = el("p", null, "Neue Karussells jeden Morgen, die Einordnung um 19 Uhr im Tagesrückblick. "); var l = el("a", null, "Zum Briefing"); l.href = "briefing.html"; p.appendChild(l); box.appendChild(p);
+  var p = el("p", null, "Neue Karussells laufend, der Tagesrückblick folgt am späten Abend. "); var l = el("a", null, "Zum Briefing"); l.href = "briefing.html"; p.appendChild(l); box.appendChild(p);
   var p2 = el("p", null); [["Impressum", "impressum.html"], ["Datenschutz", "datenschutz.html"]].forEach(function (x, i) { if (i) p2.appendChild(document.createTextNode(" · ")); var a = el("a", null, x[0]); a.href = x[1]; p2.appendChild(a); }); box.appendChild(p2);
   end.appendChild(box); secs.push(end);
   secs.forEach(function (s) { feed.appendChild(s); });

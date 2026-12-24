@@ -346,7 +346,7 @@ window.BRIEFINGS = [
       "titel": "Israel: Wird die Straße zum Machtmittel?",
       "kicker": "Nahost · Israel",
       "bild": {
-       "url": "cover-israel-proteste-2026-12-21.jpg"
+       "url": "cover-israel-knesset-2026-12-24.jpg"
       }
      },
      {
@@ -357,27 +357,11 @@ window.BRIEFINGS = [
       "quelle": "Ynet, 20.12.2026"
      },
      {
-      "typ": "cover",
-      "titel": "Brennende Barrikaden in Tel Aviv",
-      "kicker": "Im Bild",
-      "bild": {
-       "url": "cover-israel-feuer-2026-12-19.jpg"
-      }
-     },
-     {
       "typ": "fakten",
       "label": "Der Hintergrund",
       "titel": "Netanjahu ist abgelöst und ruft zum Protest auf.",
       "text": "Gadi Eisenkot führt seit dem 10. Dezember eine Minderheitsregierung mit 47 von 120 Sitzen. Netanjahu, jetzt Oppositionsführer, rief mehrfach zu Protesten auf. Itamar Ben-Gvir war bei den Demonstrationen dabei und kündigte an, das Land notfalls lahmzulegen.",
       "quelle": "dpa über Yahoo, 13.12.2026; Al Jazeera, 13.12.2026"
-     },
-     {
-      "typ": "cover",
-      "titel": "Wasserwerfer gegen Blockierer",
-      "kicker": "Im Bild",
-      "bild": {
-       "url": "cover-israel-wasserwerfer-2026-12-12.jpg"
-      }
      },
      {
       "typ": "einordnung",
@@ -555,10 +539,11 @@ window.BRIEFINGS = [
     "quelle": "Ynet, 20.12.2026; Times of Israel (Kommentar), 14.12.2026",
     "theme": "dark",
     "bild": {
-     "url": "bild-israel-proteste-2026-12-21.jpg",
-     "urheber": "Reuters",
-     "lizenz": "nicht frei lizenziert",
-     "quelle": "Al Jazeera, 13.12.2026",
+     "url": "bild-israel-knesset-2026-12-24.jpg",
+     "urheber": "Suicasmo",
+     "lizenz": "CC BY-SA 4.0",
+     "quelle": "Wikimedia Commons, Archivfoto 2018",
+     "seite": "https://commons.wikimedia.org/wiki/File:Knesset_building_20180705.jpg",
      "fokus": 0.5
     }
    }

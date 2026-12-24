@@ -47,7 +47,7 @@
       if (themen) mid.appendChild(el("p", "b-day-t", themen));
       var badges = el("div", "b-badges");
       if (d.morgen || !past) badges.appendChild(el("span", "b-badge" + (d.morgen ? " on" : ""), d.morgen ? "Morning Briefing" + (d.morgen.dauer ? " · " + d.morgen.dauer : "") : "Morning Briefing folgt"));
-      if (d.abend || !past) badges.appendChild(el("span", "b-badge" + (d.abend ? " on" : ""), d.abend ? "Tagesrückblick" + (d.abend.dauer ? " · " + d.abend.dauer : "") : "Tagesrückblick folgt um 19:00 Uhr"));
+      if (d.abend || !past) badges.appendChild(el("span", "b-badge" + (d.abend ? " on" : ""), d.abend ? "Tagesrückblick" + (d.abend.dauer ? " · " + d.abend.dauer : "") : "Tagesrückblick folgt am späten Abend"));
       if (d.storys && d.storys.length) badges.appendChild(el("span", "b-badge on", "Storys · " + d.storys.length));
       if (d.karussells && d.karussells.length) badges.appendChild(el("span", "b-badge on", "Karussells · " + d.karussells.length));
       mid.appendChild(badges);
@@ -82,7 +82,7 @@
     }
     if (!ed) {
       box.appendChild(el("p", "b-empty", key === "abend"
-        ? "Der Tagesrückblick erscheint täglich um 19:00 Uhr."
+        ? "Der Tagesrückblick erscheint täglich am späten Abend."
         : "Das Morning Briefing erscheint täglich am frühen Morgen."));
       return box;
     }
