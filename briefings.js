@@ -169,11 +169,7 @@ window.BRIEFINGS = [
     "theme": "dark",
     "bild": {
      "url": "bild-mindestlohn-2026-12-24.jpg",
-     "urheber": "Christoph Scholz",
-     "lizenz": "CC BY-SA 2.0",
-     "quelle": "Wikimedia Commons",
-     "seite": "https://commons.wikimedia.org/wiki/File:Euro-Geld_auf_Scheinen_und_Banknoten_-_1_Euro_Fokus_mit_Stapel.jpg",
-     "fokus": 0.5
+     "hinweis": "Illustration, KI-generiert, kein Foto"
     }
    }
   ]
