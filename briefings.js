@@ -1,5 +1,62 @@
 window.BRIEFINGS = [
  {
+  "datum": "2026-12-24",
+  "morgen": {
+   "titel": "Morning Briefing",
+   "audio": null,
+   "dauer": null,
+   "themen": [
+    "Ukraine: Die erste von drei zweitägigen Waffenruhen gilt laut tagesschau.de; Kiew und Moskau warnen einander vor Verstößen",
+    "Grenzkontrollen: Laut tagesschau.de gibt es ab 1. Januar weniger stationäre und mehr mobile Kontrollen; rund 12.000 Bundespolizisten bleiben im Einsatz",
+    "USA und China: Der Handelsfrieden wird laut Finanzminister Bessent bis zum 10. Juli 2027 verlängert",
+    "FDP: Laut Spiegel sprechen sich mehr als 76 Prozent der Beteiligten einer Mitgliederbefragung für Mehrheiten auch mit AfD-Stimmen aus; das Ergebnis ist nicht bindend",
+    "Heute und diese Woche: Heiligabend bleibt die Börse Frankfurt geschlossen; Freitag ist der erste Weihnachtsfeiertag; vom 28. bis 30. Dezember läuft der Chaos Computer Congress in Hamburg"
+   ],
+   "text": [
+    "Guten Morgen. Hier ist dein Morning Briefing von DoytschlandTv für Donnerstag, den 24. Dezember.",
+    "Ukraine: Zwischen Russland und der Ukraine gilt seit der Nacht die erste von drei zweitägigen Waffenruhen. Das Verteidigungsministerium in Moskau teilte laut Spiegel mit, jedes Feuer sei auf Befehl von Präsident Putin eingestellt worden; Präsident Selenskyj erklärte, die Ukraine werde die Feuerpause einhalten und auf Verstöße spiegelbildlich reagieren. Der Kreml warnte vor einer „massiven“ Reaktion bei einem Bruch durch die Ukraine. Zuvor waren laut tagesschau.de bei russischen Angriffen mindestens neun Menschen getötet worden; die Angaben zu den Angriffswellen stammen von Selenskyj. Die nächsten Feuerpausen sollen am 31. Dezember/1. Januar und am 6./7. Januar gelten. Selenskyj schlug den USA laut tagesschau.de eine Verlängerung über den 8. Januar hinaus vor (tagesschau.de, 23.12.2026; Spiegel, 24.12.2026).",
+    "Grenzkontrollen: Ab Januar soll es an den deutschen Grenzen weniger feste Kontrollen und mehr mobile Fahndungen im Bereich bis 30 Kilometer vor der Grenze geben. Laut tagesschau.de bleiben rund 12.000 Bundespolizistinnen und Bundespolizisten im Einsatz, auch Zurückweisungen soll es weiter geben; begründet wird der Schritt unter anderem mit gesunkenen Asylbewerberzahlen. Polens Innenminister Marcin Kierwinski begrüßte die Änderung, EU-Migrationskommissar Magnus Brunner nannte sie einen guten und wichtigen Schritt (tagesschau.de, 23.12.2026).",
+    "USA und China: Die USA verlängern die Pause im Zoll- und Handelsstreit mit China um sechs Monate. Präsident Trump kündigte das laut tagesschau.de in einer Rede in Florida an; Finanzminister Scott Bessent schrieb auf X, die Pause gelte bis zum 10. Juli 2027. Die bisherige Frist wäre am 10. Januar abgelaufen. Ausgesetzt bleiben unter anderem höhere Importzölle und eine Ausweitung der chinesischen Exportkontrollen auf seltene Erden (tagesschau.de, 24.12.2026).",
+    "FDP: Laut Spiegel unter Berufung auf Bild, Süddeutsche Zeitung und Focus haben sich in einer Mitgliederbefragung mehr als 76 Prozent der Beteiligten dafür ausgesprochen, dass die FDP eigene Vorhaben auch mit Stimmen von Parteien der politischen Ränder durchsetzen kann, die AfD eingeschlossen. Rund ein Viertel der Mitglieder nahm laut Focus teil. Das Ergebnis ist für die FDP-Abgeordneten nicht bindend; Absprachen oder direkte Zusammenarbeit soll es laut dem Beschluss von Ende November weiterhin nicht geben (Spiegel, 24.12.2026).",
+    "Zahl des Tages: 12.000. So viele Bundespolizistinnen und Bundespolizisten bleiben laut tagesschau.de auch nach der Lockerung der festen Grenzkontrollen im Einsatz.",
+    "Heute: Heiligabend. Die Börsen in Frankfurt, Wien und Zürich sind geschlossen; um 14:30 Uhr erscheinen die US-Erstanträge auf Arbeitslosenhilfe. Die Waffenruhe in der Ukraine gilt laut Spiegel heute und morgen (dpa-AFX Wochenvorschau, 21.12.2026; Spiegel, 24.12.2026).",
+    "Diese Woche: Freitag, 25. Dezember, ist der erste Weihnachtsfeiertag, weltweit gibt es laut dpa-AFX kaum Börsenhandel. Von Montag bis Mittwoch läuft der Chaos Computer Congress in Hamburg. Am 31. Dezember bleibt die Börse Frankfurt geschlossen, am 1. Januar treten die geänderten Grenzkontrollen in Kraft (dpa-AFX Wochenvorschau, 21.12.2026; tagesschau.de, 23.12.2026).",
+    "Das Briefing gibt es auch als Story auf Instagram."
+   ]
+  },
+  "abend": null,
+  "karussells": [],
+  "storys": [
+   {
+    "zusatz": true,
+    "art": "nachricht",
+    "typ": "betrifft",
+    "band": "Briefing",
+    "label": "Gestern und zuletzt",
+    "titel": "Was am Mittwoch wichtig war",
+    "punkte": [
+     {
+      "kopf": "Waffenruhe Ukraine",
+      "text": "Erste von drei Feuerpausen läuft; beide Seiten warnen laut tagesschau.de vor Verstößen."
+     },
+     {
+      "kopf": "Grenzkontrollen",
+      "text": "Ab 1. Januar weniger feste, mehr mobile Kontrollen; rund 12.000 Bundespolizisten bleiben im Einsatz."
+     },
+     {
+      "kopf": "USA und China",
+      "text": "Handelsfrieden laut Finanzminister Bessent bis 10. Juli 2027 verlängert; zuvor galt der 10. Januar."
+     },
+     {
+      "kopf": "FDP und Brandmauer",
+      "text": "Laut Spiegel wollen über 76 Prozent der Beteiligten Mehrheiten auch mit AfD-Stimmen; nicht bindend."
+     }
+    ],
+    "quelle": "tagesschau.de, 23./24.12.2026; Spiegel, 24.12.2026"
+   }
+  ]
+ },
+ {
   "datum": "2026-12-23",
   "morgen": {
    "titel": "Morning Briefing",
