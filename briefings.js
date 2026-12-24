@@ -43,19 +43,19 @@ window.BRIEFINGS = [
      {
       "typ": "betrifft",
       "label": "Wenn du Mindestlohn bekommst",
-      "titel": "Dein Plus brutto im Monat.",
+      "titel": "Dein Plus im Monat: brutto, also vor Abzügen.",
       "punkte": [
        {
-        "kopf": "Vollzeit, 40 Stunden",
-        "text": "121 Euro mehr, insgesamt 2.531 Euro."
+        "kopf": "Vollzeit: 121 Euro mehr",
+        "text": "40 Stunden, insgesamt 2.531 Euro."
        },
        {
-        "kopf": "Teilzeit, 20 Stunden",
-        "text": "61 Euro mehr, insgesamt 1.265 Euro."
+        "kopf": "Teilzeit: 61 Euro mehr",
+        "text": "20 Stunden, insgesamt 1.265 Euro."
        },
        {
-        "kopf": "Minijob",
-        "text": "Bis zu 633 Euro, bisher 603 Euro."
+        "kopf": "Minijob: bis zu 633 Euro",
+        "text": "Das ist die neue Grenze. Bisher 603 Euro."
        }
       ],
       "quelle": "Mindestlohnverordnung (MiLoV5); Bundesregierung, 21.12.2026; eigene Rechnung: Wochenstunden × 52 ÷ 12, gerundet"
@@ -64,7 +64,7 @@ window.BRIEFINGS = [
       "typ": "zahl",
       "label": "Wie viele es betrifft",
       "zahl": "7 Millionen",
-      "text": "Jobs könnten höchstens von der Erhöhung betroffen sein. Das sind rund 18 Prozent aller Beschäftigungsverhältnisse.",
+      "text": "Jobs könnten höchstens von der Erhöhung betroffen sein. Das sind rund 18 Prozent aller Jobs.",
       "quelle": "Statistisches Bundesamt, 22.1.2026, Schätzung mit Löhnen vom April 2025"
      },
      {
@@ -121,7 +121,7 @@ window.BRIEFINGS = [
      },
      {
       "typ": "cta",
-      "frage": "Wer trägt die Mehrkosten?",
+      "frage": "Wer soll höhere Löhne bezahlen?",
       "zeilen": [
        "Schick das jemandem mit Minijob.",
        "Folge uns: Wir erklären, was sich ändert."
