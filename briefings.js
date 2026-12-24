@@ -25,7 +25,41 @@ window.BRIEFINGS = [
     "Das Briefing gibt es auch als Story auf Instagram."
    ]
   },
-  "abend": null,
+  "abend": {
+   "titel": "Tagesrückblick",
+   "audio": null,
+   "dauer": null,
+   "themen": [
+    "Ukraine: Die Weihnachtswaffenruhe hält laut Selenskyj weitgehend; Europäer fordern eine Verlängerung bis zum 8. Januar",
+    "Pakistan: Mindestens 27 Tote bei einem Selbstmordanschlag auf eine Trauergesellschaft",
+    "Krankengeld: Kassen sollen Versicherte ab 1. Januar auch ohne Zustimmung kontaktieren dürfen; Ärzte und Sozialverband warnen"
+   ],
+   "text": [
+    "Guten Abend. Hier ist dein Tagesrückblick von DoytschlandTv, Donnerstag, 24. Dezember.",
+    "Ukraine: Die erste der drei zweitägigen Waffenruhen, die wir am Morgen gemeldet haben, hält laut Präsident Selenskyj weitgehend. Es habe aber einzelne russische Verstöße und Tote in frontnahen Orten gegeben; Russland wirft der Ukraine ebenfalls kleinere Verstöße vor. Beide Angaben sind Eigenangaben der Konfliktparteien und lassen sich nicht unabhängig prüfen. Mehrere Europäer, darunter Deutschland, fordern laut ZDFheute eine Verlängerung der Feuerpause bis zum 8. Januar; Bundeskanzler Merz ist an der Erklärung beteiligt. Eine Zustimmung Moskaus lag laut einem Sammelbericht von Denkstrom nicht vor; Kremlsprecher Peskow verweise auf die drei bereits vereinbarten Feuerpausen. Die nächsten sind für den 31. Dezember bis 1. Januar und den 6. bis 7. Januar vorgesehen (ZDFheute-Newsticker, 24.12.2026; Denkstrom, 24.12.2026).",
+    "Pakistan: Bei einem Selbstmordanschlag auf eine Trauergesellschaft in Bara im Distrikt Khyber im Nordwesten des Landes sind nach offiziellen Angaben mindestens 27 Menschen getötet worden, mehrere Dutzend wurden verletzt, bei einigen ist der Zustand kritisch. Laut Rettungsdiensten zündete ein Attentäter seine Sprengstoffweste. Bislang hat sich niemand zu der Tat bekannt; die pakistanischen Taliban wiesen eine Beteiligung zurück. Präsident Zardari verurteilte den Anschlag, Premierminister Sharif ordnete laut Radio Pakistan eine Untersuchung an. Die Ermittlungen laufen, die Zahl der Opfer kann sich noch ändern (ZDFheute, 24.12.2026).",
+    "Krankengeld: Krankenkassen dürfen Versicherte, die Krankengeld beziehen, bisher nur mit Einwilligung aktiv beraten. Ab dem 1. Januar 2027 sollen sie diese Versicherten laut ZDFheute auch ohne Zustimmung kontaktieren dürfen; wer das nicht will, muss widersprechen. Die Regelung ist Teil des Gesetzes zur Stabilisierung der Beitragssätze in der gesetzlichen Krankenversicherung. Der Vorsitzende des Hausärzteverbands, Markus Blumenthal-Beier, berichtet von Patienten, die von ihrer Kasse angerufen und teils unter Druck gesetzt worden seien, und erwartet mehr davon; er fordert ein Verbot telefonischer Kontakte. Die Vorsitzende des Sozialverbands Deutschland, Michaela Engelmeier, kritisiert einen Generalverdacht gegen länger Erkrankte. Eine Stellungnahme der Kassen gibt der Artikel nicht wieder. Unsere Einordnung: Wer krank ist, braucht Unterstützung statt Druck; ob Anrufe nötig sind, sollte anhand der berichteten Praxisfälle geprüft werden (ZDFheute, 24.12.2026).",
+    "Morgen: Freitag, 25. Dezember, ist der erste Weihnachtsfeiertag; laut dpa-AFX bleiben die meisten Börsen weltweit geschlossen, als einziger Wirtschaftstermin stehen die Verbraucherpreise für Tokio um 00:30 Uhr im Kalender. In der Türkei soll laut ZDFheute-Newsticker am Freitag ein neues Verfahren gegen Ekrem Imamoglu beginnen; die Staatsanwaltschaft fordert demnach bis zu sieben Jahre Haft wegen unrechtmäßiger Weitergabe von Daten. Für Imamoglu gilt die Unschuldsvermutung (dpa-AFX TAGESVORSCHAU, 24.12.2026; ZDFheute-Newsticker, 24.12.2026).",
+    "Das war der Tagesrückblick. Zu jedem Thema gibt es ein Karussell auf Instagram und TikTok und die ausführliche Fassung auf unserer Website. Einen guten Abend wünscht dir DoytschlandTv."
+   ],
+   "quellen": [
+    {
+     "titel": "ZDFheute-Newsticker, 24.12.2026"
+    },
+    {
+     "titel": "ZDFheute, 24.12.2026 (Pakistan)"
+    },
+    {
+     "titel": "ZDFheute, 24.12.2026 (Krankengeld)"
+    },
+    {
+     "titel": "Denkstrom, 24.12.2026"
+    },
+    {
+     "titel": "dpa-AFX TAGESVORSCHAU, 24.12.2026"
+    }
+   ]
+  },
   "karussells": [
    {
     "zusatz": true,
