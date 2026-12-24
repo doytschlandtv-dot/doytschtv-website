@@ -30,7 +30,7 @@
 .b-panel { background: var(--panel, #efede5); border-radius: 2rem; padding: clamp(1.4rem, 4vw, 3rem); }
 .b-audio { background: var(--bg, #f8f7f2); border-radius: 1.5rem; padding: 1.1rem 1.25rem; margin-bottom: 1.75rem; }
 .b-audio audio { width: 100%; display: block; }
-.b-ki { margin: .75rem 0 0; font-size: .82rem; color: var(--muted, #4b4840); line-height: 1.5; }
+.b-ki { margin: .75rem 0 .75rem; font-size: .82rem; color: var(--muted, #4b4840); line-height: 1.5; }
 .b-text { max-width: 44rem; }
 .b-text p { line-height: 1.75; font-size: 1.05rem; margin: 0 0 1rem; }
 .b-h { font-family: var(--display, Georgia, serif); font-variation-settings: "opsz" 24; font-weight: 700; font-size: 1.5rem; line-height: 1.2; margin: 2rem 0 .8rem; }

@@ -95,6 +95,7 @@
       ap.appendChild(el("p", "b-ki", "Hinweis: Diese Stimme ist KI-generiert (nach der Stimme von Cengiz Bozkurt)."));
       box.appendChild(ap);
     }
+    box.appendChild(el("p", "b-ki", "Mit KI erstellt und automatisch veröffentlicht."));
     var tx = el("div", "b-text");
     (ed.text || []).forEach(function (t) { paragraph(tx, t); });
     box.appendChild(tx);

@@ -47,6 +47,7 @@ def briefing():
             if not ed: continue
             o.append(f"<h3>{name}</h3>")
             if ed.get("themen"): o.append("<ul>" + "".join(f"<li>{e(t)}</li>" for t in ed["themen"]) + "</ul>")
+            o.append("<p><em>Mit KI erstellt und automatisch veröffentlicht.</em></p>")
             o.append(ps(ed.get("text")))
             if ed.get("quellen"): o.append(links(ed["quellen"]))
         o.append("</article>")
