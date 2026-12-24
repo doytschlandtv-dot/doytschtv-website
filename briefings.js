@@ -121,7 +121,7 @@ window.BRIEFINGS = [
      },
      {
       "typ": "cta",
-      "frage": "Wer soll die Mehrkosten tragen?",
+      "frage": "Wer trägt die Mehrkosten?",
       "zeilen": [
        "Schick das jemandem mit Minijob.",
        "Folge uns: Wir erklären, was sich ändert."
