@@ -712,7 +712,7 @@ window.DOSSIERS = [
       "h": "Worum es geht",
       "t": [
        "Am 30. Oktober 1961 schlossen die Bundesrepublik und die Türkei das Abkommen über die „Vermittlung türkischer Arbeitnehmer“. Aus einem Papier über Arbeitskräfte wurde die Geschichte von Familien, Kindern und Enkeln.",
-       "Dieses Dossier betrachtet sie aus zwei Richtungen. Von außen: Was ist geschehen, Jahr für Jahr, mit Zahlen, Gesetzen und Ereignissen. Von innen: Was ist in den Menschen geschehen. Dafür unterscheidet das Dossier drei Räume, in denen Identität jeweils nach einer anderen Logik entsteht: den Opferraum der ersten Generation, den Konfliktraum der zweiten und den Syntheseraum der dritten.",
+       "Dieses Dossier betrachtet sie aus zwei Richtungen. Von außen: Was ist geschehen, Jahr für Jahr, mit Zahlen, Gesetzen und Ereignissen. Von innen: Was ist in den Menschen geschehen. Dafür unterscheidet das Dossier drei Räume, in denen Identität jeweils nach einer anderen Logik entsteht: den Pflichtraum der ersten Generation, den Konfliktraum der zweiten und den Syntheseraum der dritten.",
        "Die Räume sind meine Deutung, keine Statistik. Die Passagen in Ich-Form stammen von mir. Mein Großvater war einer der Arbeiter, die kamen.",
        "Der Aufbau: Zuerst die Chronik. Dann die Frage, die sie offenlässt. Danach die drei Räume, einer nach dem anderen, und am Ende ein persönliches Wort.",
        "Dies ist der Auftakt der Reihe „Migration und Zusammenleben“."
@@ -788,21 +788,21 @@ window.DOSSIERS = [
       "t": [
        "Die Chronik erzählt, was geschah: ein Abkommen, ein Stopp, der Nachzug der Familien, neue Gesetze, Anschläge. Sie erzählt nicht, was das mit den Menschen gemacht hat. Mein Großvater steht in keiner Zeitleiste. Er stand am Band, und er stand mit seinem Koffer im Bahnhof von Dortmund.",
        "Mein Großvater gab seine Jugend her für eine bessere Zukunft. Nicht für seine eigene, sondern für die seiner Kinder und Enkel. Mein Vater wuchs zwischen zwei Sprachen auf und musste früh für die Familie übersetzen. Ich frage heute, wem dieses Land gehört. Drei Männer, ein Land, drei völlig verschiedene Fragen.",
-       "Diese Fragen sind kein Zufall. Jede Generation lebte in einem anderen Raum, mit eigenen Regeln: was man leisten muss, was man sagen darf, wer man sein kann. Ich nenne sie den Opferraum, den Konfliktraum und den Syntheseraum.",
-       "Vorab zum Wort „Opfer“: Gemeint ist nicht die Opferrolle, sondern das Opfer, das man bringt. Die erste Generation gab ihre Jugend her, damit es ihren Kindern und Enkeln besser geht. Sie hielt sich nicht für ein Opfer, sie gab etwas. Der Opferraum ist der Raum der Hingabe.",
+       "Diese Fragen sind kein Zufall. Jede Generation lebte in einem anderen Raum, mit eigenen Regeln: was man leisten muss, was man sagen darf, wer man sein kann. Ich nenne sie den Pflichtraum, den Konfliktraum und den Syntheseraum.",
+       "Vorab zum Wort „Pflicht“: Gemeint ist die Pflicht gegenüber der Familie, der Arbeit und dem eigenen Versprechen. Dazu gehörte auch das Opfer, das man bringt, aber keine Opferrolle. Die erste Generation gab ihre Jugend her, damit es ihren Kindern und Enkeln besser geht. Sie hielt sich nicht für ein Opfer, sie gab etwas.",
        "Die Räume sind meine Deutung, keine Statistik. Sie beschreiben nicht jede Familie. Mir helfen sie zu verstehen, warum drei Generationen derselben Familie so verschieden antworten."
       ]
      },
      {
       "h": "Das Modell: Drei Räume, ein Generationenprozess",
       "t": [
-       "Die drei Räume gehören zusammen. Sie folgen aufeinander wie Entbehrung (Opferraum), Aushandlung (Konfliktraum) und Mitgestaltung (Syntheseraum). Jeder ist aus dem vorhergehenden hervorgegangen, keiner wäre ohne ihn denkbar.",
+       "Die drei Räume gehören zusammen. Sie folgen aufeinander wie Entbehrung (Pflichtraum), Aushandlung (Konfliktraum) und Mitgestaltung (Syntheseraum). Jeder ist aus dem vorhergehenden hervorgegangen, keiner wäre ohne ihn denkbar.",
        "Die Kernbotschaft: Die Nachkommen der Gastarbeiter sind nicht einfach „besser integriert“. Sie handeln in einem völlig anderen Raum, mit anderen Zwängen, Möglichkeiten und Fragen.",
        "Die Räume sind keine Zeitabschnitte, sondern Lagen. Sie überlappen sich, und manche Familie lebt in allen dreien zugleich."
       ]
      },
      {
-      "h": "Erster Raum, Opferraum: Arbeiten und schweigen",
+      "h": "Erster Raum, Pflichtraum: Arbeiten und schweigen",
       "t": [
        "Kontext: Die erste Generation kam in ein fremdes Land, nicht zur Selbstverwirklichung, sondern aus wirtschaftlicher Notwendigkeit, um die Familie zu versorgen.",
        "Lebensgefühl und Rolle: Der Alltag war von körperlich harter Arbeit, Entbehrung und oft prekären Lebensverhältnissen geprägt. Die Mehrheitsgesellschaft nahm sie vor allem als temporäre Arbeitskräfte wahr, nicht als gleichberechtigte Bürger.",
@@ -810,7 +810,7 @@ window.DOSSIERS = [
        "„Die erste Generation der türkischen Gastarbeiter kam nicht nach Deutschland, um sich zu verwirklichen. Sie kam, um zu arbeiten. [...] Migration war für sie kein Projekt der Identitätsfindung, sondern eine Entscheidung unter Bedingungen der Notwendigkeit.“",
        "„Der Begriff ‚Gastarbeiter‘ trägt diese Ambivalenz bis heute in sich. Er suggeriert Gastfreundschaft, meint aber Funktion. Er klingt nach Einladung, beschreibt jedoch Austauschbarkeit. Wer als Gast kommt, bleibt nicht. Wer arbeitet, soll funktionieren.“",
        "„Wer arbeitete, sollte funktionieren. Wer funktionierte, musste schweigen.“",
-       "Dieser Raum folgt einer einfachen Logik: Wer kommt, um zu arbeiten, stellt das Eigene zurück. Arbeit ist die Quelle von Würde, und die Hoffnung wandert zu den Kindern. Daraus wurde eine Haltung, die nicht aus Ehrgeiz entstand, sondern aus Verantwortung und als stilles Versprechen weitergegeben wurde: „Wir tragen heute, damit ihr morgen tragen könnt.“ Der Opferraum ist kein Ort der Lähmung, sondern der Ursprung einer besonderen Leistungsnorm."
+       "Dieser Raum folgt einer einfachen Logik: Wer kommt, um zu arbeiten, stellt das Eigene zurück. Arbeit ist die Quelle von Würde, und die Hoffnung wandert zu den Kindern. Daraus wurde eine Haltung, die nicht aus Ehrgeiz entstand, sondern aus Verantwortung und als stilles Versprechen weitergegeben wurde: „Wir tragen heute, damit ihr morgen tragen könnt.“ Der Pflichtraum ist kein Ort der Lähmung, sondern der Ursprung einer besonderen Leistungsnorm."
       ]
      },
      {
@@ -864,7 +864,7 @@ window.DOSSIERS = [
      {
       "h": "Mein Wort: Doytsch, mit Y",
       "t": [
-       "Drei Räume, drei Wörter für einen Menschen wie meinen Großvater. Im Opferraum hieß er Gastarbeiter, ein Wort über seine Funktion. Im Konfliktraum hieß er Almancı, ein Wort über sein Dazwischen. Ich suche ein drittes Wort, eines, das man sich selbst gibt.",
+       "Drei Räume, drei Wörter für einen Menschen wie meinen Großvater. Im Pflichtraum hieß er Gastarbeiter, ein Wort über seine Funktion. Im Konfliktraum hieß er Almancı, ein Wort über sein Dazwischen. Ich suche ein drittes Wort, eines, das man sich selbst gibt.",
        "Mein Großvater sprach „deutsch“ als „Doytsch“ aus. Ich schreibe es so, mit y. Für mich ist die dritte Generation irgendwo auch die Generation Y, und ein Y kann man auch „Why“ lesen: Ich frage. Warum sind wir hier? Wem gehört dieses Land? Wer darf sagen, wer deutsch ist?",
        "Das Y hat zwei Arme, die in einem Strich zusammenlaufen. So verstehe ich mich: zwei Herkünfte, eine Linie.",
        "Mein Großvater wurde bis zuletzt „Almancı“ genannt. Ich sage Doytsch: nicht weniger deutsch, sondern deutsch mit der Stimme meines Großvaters. Das ist mein Wort. Es muss nicht deins sein.",
@@ -979,7 +979,7 @@ window.DOSSIERS = [
       },
       {
        "typ": "einordnung",
-       "label": "Opferraum · erste Generation",
+       "label": "Pflichtraum · erste Generation",
        "titel": "Arbeiten und schweigen.",
        "text": "Sie kamen aus wirtschaftlicher Notwendigkeit, nicht zur Selbstverwirklichung. Für das Land waren sie Arbeitskräfte, nicht Bürger. Eigene Wünsche wurden zurückgestellt: „Wir tragen heute, damit ihr morgen tragen könnt.“",
        "quelle": "Dossier, drei Räume"
