@@ -90,8 +90,8 @@ window.BRIEFINGS = [
       "typ": "fakten",
       "label": "Selbst eingewandert",
       "titel": "Das Alter bei der Ankunft zählt",
-      "text": "Unter 3 Jahren gekommen: 24 von 100 haben einen Hochschulabschluss. Mit 14 bis 17 Jahren: 9. Ab 18 Jahren: 25, meist aus dem Ausland.",
-      "quelle": "Statistisches Bundesamt, 20.6.2024; 25- bis 64-Jährige, Stand 2022"
+      "text": "Unter 3 Jahren gekommen: 24 von 100 haben einen Hochschulabschluss. Mit 14 bis 17 Jahren: 9. Ab 18 Jahren: 25. Die meisten von ihnen haben ihn im Ausland gemacht.",
+      "quelle": "Statistisches Bundesamt, 20.6.2024; Erwachsene, nach Alter bei der Einwanderung"
      },
      {
       "typ": "betrifft",
