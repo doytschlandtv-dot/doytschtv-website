@@ -6,6 +6,8 @@
   "compatibility_date": "2026-12-01",
   "assets": { "directory": "..", "binding": "ASSETS", "run_worker_first": ["/api/*"] },
   "d1_databases": [{ "binding": "DB", "database_name": "doytschtv-konto-test", "database_id": "dc81e1fe-f030-423e-a9fa-98f48da78036", "migrations_dir": "migrations" }],
-  "triggers": { "crons": ["23 3 * * *"] }
-  // GOOGLE_CLIENT_ID und GOOGLE_CLIENT_SECRET nur im Cloudflare-Dashboard als "Secret" eintragen, nie hier.
+  "triggers": { "crons": ["23 3 * * *"] },
+  "keep_vars": true, // im Dashboard Eingetragenes bleibt beim Bereitstellen erhalten
+  "vars": { "GOOGLE_CLIENT_ID": "228810715822-qhjbntmr7s8bhqp6967asmh5rmo4i83b.apps.googleusercontent.com" } // öffentlich, steht in jeder Anmeldeadresse
+  // GOOGLE_CLIENT_SECRET nur im Cloudflare-Dashboard als "Secret" eintragen, nie hier.
 }
