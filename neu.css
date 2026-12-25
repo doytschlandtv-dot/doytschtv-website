@@ -65,7 +65,7 @@ footer a { display: inline-block; padding: .55rem 0; margin-right: .9rem; text-d
 .neu .kurz { border-block: 1px solid var(--linie); padding: .9rem 0 .4rem; }
 .kurz .reihe { margin: 0 0 .3rem; } .kurz h2 { font-size: 1.25rem; flex: 1; } .kurz p.reihe { margin: .5rem 0 0; }
 .zaehl { color: var(--grau); font-size: .9rem; }
-#kurz-w { width: 2.75rem; height: 2.75rem; margin-right: -.6rem; border: 0; background: none; color: var(--rot); display: grid; place-items: center; cursor: pointer; }
+#kurz-p, #kurz-w { width: 2.75rem; height: 2.75rem; margin-right: -.6rem; border: 0; background: none; color: var(--rot); display: grid; flex: none; place-items: center; cursor: pointer; }
 .meldungen { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
 .meldungen a { flex: 0 0 100%; scroll-snap-align: start; display: grid; gap: .3rem; align-content: start; padding-right: .9rem; color: inherit; }
 .meldungen b { font-weight: 600; font-size: 1.1rem; line-height: 1.4; }
@@ -131,3 +131,10 @@ footer a { display: inline-block; padding: .55rem 0; margin-right: .9rem; text-d
 .vid figcaption { display: grid; gap: .15rem; padding: .7rem .1rem 0; text-align: left; } .vid figcaption b { font: 750 1.15rem/1.25 var(--display); font-variant-numeric: lining-nums; } .vid figcaption small { font-size: .875rem; color: var(--grau); }
 @media (max-width: 56rem) { .pagehead:has(+ .vids) { padding-block: 1.1rem 1rem; margin: 0; } .pagehead:has(+ .vids) p { margin-top: .3rem; } }
 @media (min-width: 56.01rem) { .vidband { margin: 0; padding: 0; scroll-padding: 0; } .vid { flex-basis: 17rem; } }
+
+/* Kurz gemeldet mit Briefing-Knopf */
+#kurz-p[hidden] { display: none; } #kurz-p svg { width: 1.2rem; height: 1.2rem; }
+.meldungen small { color: var(--rot); font-weight: 700; } .meldungen a { min-height: 5.2rem; }
+.neu .bknopf { justify-content: flex-start; gap: .8rem; background: #0a0a0a; border-color: #0a0a0a; color: #fff; text-align: left; margin: .8rem 0 .5rem; padding: .55rem 1rem; } .bknopf span { flex: 1; display: grid; } .bknopf b { font-size: 1.05rem; } .neu .bknopf small { color: #c9c6be; font-weight: 500; } .bknopf svg:first-child { width: 1.7rem; height: 1.7rem; color: #ff7a73; }
+.neu .ringe i b svg { width: 1.9rem; height: 1.9rem; }
+@media (min-width: 56.01rem) { .neu .kurz .bknopf { grid-column: 2; justify-self: start; min-width: 20rem; } .kurz > small { grid-column: 2; } .kurz .reihe:first-child { grid-row: 1 / 4; } .meldungen a { min-height: 4.4rem; } }

@@ -3,7 +3,7 @@
 Alles kommt aus den vorhandenen Datendateien; für die tägliche Arbeit ändert sich nichts:
   Titelbilder   bild-<name>.jpg passend zu cover-<name>.jpg, Nachweis aus der Story (Ausnahmen: startbilder.json).
                 Ohne Bild oder ohne Nachweis erscheint eine schwarze Textkachel, nie ein Bild ohne Nachweis.
-  Kurz gemeldet ticker.js      Storys briefings.js (storys-heute.js wird hier geschrieben)"""
+  Kurz gemeldet Themen des neuesten Briefings aus briefings.js (Ersatz: ticker.js)      Storys briefings.js (storys-heute.js wird hier geschrieben)"""
 import html, json, pathlib, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from slug import beitrag_pfad
@@ -100,20 +100,40 @@ def dossiers(D, NW):
             o.append((f["datum"], f'<a class="kachel" href="/dossier/{e(f["id"])}.html">{foto}<span class="wort"><span class="res">{e(r["titel"])}</span><b>{e(f["titel"])}</b>' + ('<small>' + e(unter(b)) + '</small>' if b.get("unter") else "") + "</span></a>"))
     return "".join(x for _, x in sorted(o, key=lambda t: t[0], reverse=True))
 
+SONNE = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.3M12 19.2v2.3M2.5 12h2.3M19.2 12h2.3M5.3 5.300l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.900l1.6-1.6"/></svg>'
+MOND = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.3 8.3 0 0 1 9.5 4a8.3 8.3 0 1 0 10.5 10.500z"/></svg>'
+def datum_lang(d):
+    import datetime
+    x = datetime.date.fromisoformat(d); return ["Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag", "Sonntag"][x.weekday()] + f", {x.day}. {MON[x.month - 1]}"
+
+def briefing(B, T):
+    """Themen der neuesten Ausgabe (abends der Rückblick, sonst das Morning Briefing) als Karten. Ohne Ausgabe: Meldungen aus ticker.js."""
+    d = B[0]; art = next((a for a in ("abend", "morgen") if (d.get(a) or {}).get("themen")), None)
+    if not art:
+        k = "".join(f'<a href="{e(x["u"])}" data-z="{e(x["z"])}" target="_blank" rel="noopener"><small>{e(x["q"])}</small><b>{e(x["t"])}</b></a>' for x in sorted(T.get("items", []), key=lambda x: x["z"], reverse=True))
+        return k, "Alle Briefings", "briefing.html"
+    url = f'briefing.html#{d["datum"]}' + ("/abend" if art == "abend" else ""); o = ""
+    for t in d[art]["themen"]:
+        kopf_, _, text = t.partition(": ")
+        if not text: kopf_, text = "", t
+        if kopf_.startswith("Heute"): continue  # die Terminzeile ist zu lang für eine Karte, sie steht im Briefing
+        o += f'<a href="{url}">' + (f"<small>{e(kopf_)}</small>" if kopf_ else "") + f"<b>{e(text[:1].upper() + text[1:])}</b></a>"
+    return o, "Tagesrückblick" if art == "abend" else "Morning Briefing", url
+
 def start(B, K, E, D, T):
     NW = nachweise(B); L = beitraege(B); tag = B[0]
     storys = [s for s in tag.get("storys") or []]
     (ROOT/"storys-heute.js").write_text("/* Von tools/startseite.py geschrieben, nicht von Hand ändern. */\nwindow.BRIEFINGS = " + json.dumps([{"datum": tag["datum"], "storys": storys}], ensure_ascii=False) + ";\n", encoding="utf-8")
     ringe = ""
     for i, s in enumerate(storys):
-        b = s.get("bild") or {}; name = "Heute" if i == 0 else kurzwort(s.get("kicker"), "Neu", -1)
-        inn = f'<img src="{e(ausschnitt(b["url"]) if not b.get("karte") else b["url"])}" alt="">' if b.get("url") and (ROOT/b["url"]).exists() else "<b>D</b>"
+        b = s.get("bild") or {}; brief = s.get("band") == "Briefing"; name = "Briefing" if brief else kurzwort(s.get("kicker"), "Neu", -1)
+        inn = f'<img src="{e(ausschnitt(b["url"]) if not b.get("karte") else b["url"])}" alt="">' if b.get("url") and (ROOT/b["url"]).exists() else f"<b>{SONNE if brief else 'D'}</b>"
         ringe += f'<button type="button" data-story="{i}" aria-label="Story ansehen: {e(s.get("titel", name))}"><i>{inn}</i>{e(name)}</button>'
-    kurz = "".join(f'<a href="{e(x["u"])}" data-z="{e(x["z"])}" target="_blank" rel="noopener"><small>{e(x["q"])}</small><b>{e(x["t"])}</b></a>' for x in sorted(T.get("items", []), key=lambda x: x["z"], reverse=True))
+    kurz, ausgabe, bl = briefing(B, T)
     er = E[::-1]
     o = f'<div class="ringe" id="ringe" data-datum="{tag["datum"]}" hidden>{ringe}</div>'
     o += '<section class="buehne" aria-label="Neueste Beiträge"><div class="top"><div class="topband" id="topnews" tabindex="0" role="group" aria-label="Neueste Beiträge, seitlich wischen">' + "".join(kachel(*x, NW, "held" if not i else "held spaeter") for i, x in enumerate(L[:TOP])) + f'</div><div class="punkte" id="punkte" hidden><button type="button" aria-label="Vorherige Nachricht">{PFEIL}</button><span aria-live="polite"></span><button type="button" aria-label="Nächste Nachricht">{PFEIL}</button></div></div>' + "".join(kachel(*x, NW) for x in L[TOP:TOP + 2]) + "</section>"
-    o += f'<section class="kurz" id="kurz"><div class="reihe"><h2>Kurz gemeldet</h2><span class="zaehl" aria-live="polite"></span><button type="button" id="kurz-w" aria-label="Nächste Meldung">{PFEIL}</button></div><div class="meldungen" id="meldungen" tabindex="0" aria-label="Meldungen, seitlich wischen">{kurz}</div><p class="reihe"><small>Mit KI erstellt und automatisch veröffentlicht.</small><a href="briefing.html">Ganzes Briefing</a></p></section>'
+    o += f'<section class="kurz" id="kurz"><div class="reihe"><h2>Kurz gemeldet</h2><span class="zaehl"></span><button type="button" id="kurz-p" aria-label="Automatisches Weiterblättern anhalten" hidden></button><button type="button" id="kurz-w" aria-label="Nächste Meldung">{PFEIL}</button></div><div class="meldungen" id="meldungen" tabindex="0" aria-label="Meldungen, seitlich wischen">{kurz}</div><a class="knopf bknopf" href="{bl}">{MOND if "blick" in ausgabe else SONNE}<span><b>{ausgabe}</b><small>{"Nach Tagen" if ausgabe == "Alle Briefings" else datum_lang(tag["datum"])}</small></span>{PFEIL}</a><small>Mit KI erstellt und automatisch veröffentlicht.</small></section>'
     o += "<section>" + kopf("Nachrichten", "nachrichten.html") + '<div class="gitter">' + "".join(kachel(d, k, NW) for d, k in L[TOP + 2:TOP + 6]) + "</div></section>"
     o += f'<section id="stimmt" hidden>{kopf("Stimmt das?", "stimmt-das.html")}<div class="frage" id="frage"></div></section>'
     o += "<section>" + kopf("Dossiers", "dossiers.html") + f'<div class="dosw">{dossiers(D, NW)}</div></section>'
