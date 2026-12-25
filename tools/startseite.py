@@ -87,13 +87,15 @@ def kachel(datum, k, NW, art=""):
 def zeile(titel, info, url): return f'<li><a href="{e(url)}"><span><b>{e(titel)}</b><small>{e(info)}</small></span>{PFEIL}</a></li>'
 def kopf(t, url, wort="Alle"): return f'<div class="reihe"><h2>{t}</h2><a href="{url}">{wort}<span class="sr"> {t}</span></a></div>'
 
+def unter(b): return b["unter"].split(" (Presse")[0].rstrip(".")
+
 def dossiers(D, NW):
     o = []
     for r in D:
         for f in r.get("folgen") or []:
             b = f.get("bild") or AUS.get("dossier/" + f["id"]) or {}; img = b.get("src")
             foto = f'<span class="foto"><img src="{e(ausschnitt(img, 0))}" alt="" loading="lazy"></span>' if img else '<span class="foto leer" aria-hidden="true"><i>D</i></span>'
-            o.append((f["datum"], f'<a class="kachel" href="/dossier/{e(f["id"])}.html">{foto}<span class="wort"><span class="res">{e(r["titel"])}</span><b>{e(f["titel"])}</b>' + (f'<small>{e(b["unter"].split(' (Presse')[0].rstrip('.'))}</small>' if b.get("unter") else "") + "</span></a>"))
+            o.append((f["datum"], f'<a class="kachel" href="/dossier/{e(f["id"])}.html">{foto}<span class="wort"><span class="res">{e(r["titel"])}</span><b>{e(f["titel"])}</b>' + ('<small>' + e(unter(b)) + '</small>' if b.get("unter") else "") + "</span></a>"))
     return "".join(x for _, x in sorted(o, key=lambda t: t[0], reverse=True))
 
 def start(B, K, E, D, T):
