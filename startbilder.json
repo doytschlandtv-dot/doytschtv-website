@@ -1,0 +1,11 @@
+{
+ "_hinweis": "Nur für Titelbilder, die tools/startseite.py nicht selbst zuordnen kann. Normalfall: bild-<name>.jpg mit Nachweis aus der Story desselben Beitrags, dann ist hier nichts nötig.",
+ "cover-mindestlohn-2026-12-24.jpg": {"bild": "bild-mindestlohn-2026-12-24.jpg", "nachweis": "Illustration, KI-generiert, kein Foto", "oben": 0.02},
+ "cover-strassenbeitrag-2026-12-25.jpg": {"bild": "bild-strassenbeitrag-2026-12-25.jpg", "nachweis": "Illustration, KI-generiert, kein Foto", "oben": 0.0},
+ "cover-mietrecht-2026-12-24.jpg": {"bild": "bild-mietrecht-2026-12-24.jpg", "nachweis": "Illustration, KI-generiert, kein Foto"},
+ "cover-kriegsdienstverweigerer-2026-12-09.jpg": {"bild": "bild-kriegsdienstverweigerung-2026-12-09.jpg", "nachweis": "Illustration, KI-generiert, kein Foto"},
+ "cover-synagogen-2026-11-29.jpg": {"bild": "bild-synagogen-2026-11-29.jpg", "nachweis": "Archivfoto: Synagoge Roonstraße, Köln, 2022 · KlausMiniwolf / CC BY-SA 4.0"},
+ "cover-rente-2026-11-28.jpg": {"bild": "bild-rente-2026-11-28.jpg", "nachweis": "Archivfoto: Reichstag, Berlin · Jürgen Matern / CC BY-SA 3.0"},
+ "cover-netanjahu-prozess-2026-11-26.jpg": {"bild": "bild-netanjahu-prozess-2026-11-26.jpg", "nachweis": "Archivfoto: Bezirksgericht Jerusalem, 2007 · Sir kiss / gemeinfrei"},
+ "dossier/union-fraktion-2026": {"src": "bild-rente-2026-11-28.jpg", "unter": "Archivfoto: Reichstag, Berlin · Jürgen Matern / CC BY-SA 3.0"}
+}

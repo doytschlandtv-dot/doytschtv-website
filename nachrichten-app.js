@@ -14,7 +14,8 @@
   var fh = 0, sw = 0;
   function size() {
     var nav = document.querySelector(".nav"), nh = nav ? nav.getBoundingClientRect().height : 0;
-    fh = Math.max(360, window.innerHeight - nh);
+    var ul = nav && nav.querySelector("ul"), th = ul && getComputedStyle(ul).position === "fixed" ? ul.getBoundingClientRect().height : 0; /* Menü unten am Handy */
+    fh = Math.max(360, window.innerHeight - nh - th);
     var rem = parseFloat(getComputedStyle(document.documentElement).fontSize) || 16;
     var byH = (fh - 8.2 * rem) * 0.75, byW = window.innerWidth - 5.6 * rem;
     sw = Math.max(200, Math.min(byH, byW, 30 * rem));

@@ -20,7 +20,10 @@ FOOT = re.search(r"<footer>.*?</footer>", src, re.S).group(0)
 def abs_(s): return re.sub(r'(href|src)="(?!https?:|#|/)([^"]+)"', lambda m: f'{m.group(1)}="/{m.group(2)}"', s)
 NAV, FOOT = abs_(NAV), abs_(FOOT)
 NAV = NAV.replace(" class=on", "")
-def nav(active): return NAV.replace(f'<a href="/{active}.html">', f'<a href="/{active}.html" class=on>', 1)
+TAB = {"nachrichten": "index", "meinungen": "mehr"}  # Menüpunkt, unter dem die Seite liegt
+def nav(active):
+    active = TAB.get(active, active)
+    return NAV.replace(f'<a href="/{active}.html">', f'<a href="/{active}.html" class=on>', 1)
 def img_url(name):
     if name and (ROOT/name).exists(): return f"{BASE}/{name}"
     return f"{BASE}/og-image.png"
@@ -47,9 +50,9 @@ def page(url, title, desc, img, ld_type, body, datum, active, section=None, keyw
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{e(title)}"><meta name="twitter:description" content="{e(desc)}"><meta name="twitter:image" content="{img}">
 <meta name="theme-color" content="#0b0b10"><link rel="apple-touch-icon" href="/favicon.png">
 <script type="application/ld+json">{json.dumps(ld,ensure_ascii=False)}</script>
-<link rel="stylesheet" href="/fonts.css"><link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/briefing.css">
+<link rel="stylesheet" href="/fonts.css"><link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/briefing.css"><link rel="stylesheet" href="/neu.css">
 <style>:root{{color-scheme:light}}body{{margin:0}}</style><link rel="icon" type="image/png" href="/favicon.png"><link rel="manifest" href="/manifest.webmanifest"><script src="/app.js" defer></script></head><body>
-{nav(active)}<main><div class="wrap"><article class="kol">{body}</article></div></main>{FOOT}</body></html>
+{nav(active)}<main><div class="wrap"><article class="kol">{body}</article></div></main>{FOOT}{"<script src=/karussell.js></script><script src=/folien.js></script>" if "fo-band" in body else ""}</body></html>
 '''
 def paras(ts): return "".join(f"<p>{e(t)}</p>" for t in ts)
 def quellen(qs):
@@ -58,10 +61,20 @@ def quellen(qs):
 out = []
 
 # ---- Karussells (Nachrichten) ----
+from startseite import titelbild, nachweise
+NW = nachweise(load("briefings.js","window.BRIEFINGS"))
+def folien(k):
+    """Folien zum Durchwischen; gezeichnet von folien.js und karussell.js aus denselben Daten."""
+    sl = json.loads(json.dumps(k["slides"]))
+    for s in sl:
+        b = s.get("bild")
+        if isinstance(b, dict) and b.get("url") and not b["url"].startswith(("http", "/")): b["url"] = "/" + b["url"]
+    daten = json.dumps(sl, ensure_ascii=False).replace("</", "<\\/")
+    return f'<section class="folien" aria-label="Folien zum Durchwischen"><div class="fo-band" tabindex="0" data-n="{len(sl)}"></div><script type="application/json">{daten}</script></section>'
 d0 = ROOT/"beitrag"; shutil.rmtree(d0, ignore_errors=True); d0.mkdir()
 def slide_html(s):
     t = s.get("typ"); o = ""
-    if t == "hook": return ""
+    if t in ("hook", "cover"): return ""
     if t == "fakten": o = f'<h2>{e(s.get("label",""))}</h2><p><strong>{e(s.get("titel",""))}</strong></p><p>{e(s.get("text",""))}</p>'
     elif t == "zahl": o = f'<h2>{e(s.get("label",""))}</h2><p><strong>{e(s.get("zahl",""))}</strong> {e(s.get("text",""))}</p>'
     elif t == "betrifft": o = f'<h2>{e(s.get("label",""))}: {e(s.get("titel",""))}</h2><ul>' + "".join(f'<li><strong>{e(p.get("kopf",""))}:</strong> {e(p.get("text",""))}</li>' for p in s.get("punkte") or []) + "</ul>"
@@ -73,13 +86,14 @@ def slide_html(s):
 for d in sorted(load("briefings.js","window.BRIEFINGS"), key=lambda x: x["datum"]):
     for k in d.get("karussells") or []:
         pfad = beitrag_pfad(d["datum"], k["thema"]); url = BASE + pfad
-        hook = next((s for s in k["slides"] if s.get("typ") == "hook"), {})
+        hook = next((s for s in k["slides"] if s.get("typ") in ("hook", "cover")), {})
         bild = (hook.get("bild") or {}).get("url"); img = img_url(bild)
         fakt = next((s for s in k["slides"] if s.get("typ") == "fakten"), None)
         desc = short((fakt or {}).get("text") or k.get("caption") or k["thema"])
         body = f'<p class="b-eyebrow">Nachrichten · {e(hook.get("kicker",""))}</p><h1 class="mk-h1">{e(k["thema"])}</h1><p class="mk-meta">{e(datum_de(d["datum"]))}</p>'
-        if bild and (ROOT/bild).exists():
-            body += f'<figure style="margin:1rem 0"><img src="/{e(bild)}" alt="{e(k["thema"])}" style="width:100%;height:auto;border-radius:1rem" loading="lazy"><figcaption class="mk-meta">{e((hook.get("bild") or {}).get("unter") or "")}</figcaption></figure>'
+        tb, nw = titelbild(k, NW)
+        if tb: body += f'<figure class="tb"><img src="/{e(tb)}" alt=""><figcaption class="mk-meta">{e(nw)}</figcaption></figure>'
+        body += folien(k)
         body += "".join(slide_html(s) for s in k["slides"])
         qs = []
         for s in k["slides"]:
@@ -117,7 +131,7 @@ for s in load("dossiers-data.js","window.DOSSIERS"):
         out.append((url, a["datum"]))
 
 # ---- Sitemap ----
-stat = [BASE+"/"]+[f"{BASE}/{n}.html" for n in ["nachrichten","briefing","meinungen","dossiers","erklaert","ueber-uns","grundsaetze","umfrage","impressum","datenschutz"]]
+stat = [BASE+"/"]+[f"{BASE}/{n}.html" for n in ["nachrichten","briefing","meinungen","dossiers","erklaert","stimmt-das","mehr","zettel","ueber-uns","grundsaetze","umfrage","impressum","datenschutz"]]
 x = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
 x += "".join(f"<url><loc>{u}</loc></url>\n" for u in stat) + "".join(f"<url><loc>{u}</loc><lastmod>{d}</lastmod></url>\n" for u, d in sorted(out, key=lambda t: t[1], reverse=True)) + "</urlset>\n"
 (ROOT/"sitemap.xml").write_text(x, encoding="utf-8")

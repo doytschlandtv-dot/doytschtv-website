@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Schreibt den Text der Seiten fest ins HTML (für Suchmaschinen, KI-Abrufer und Link-Vorschauen ohne JavaScript).
 Der Block steht zwischen <!--static--> und <!--/static--> und wird mit JavaScript ausgeblendet.
-Auf der Startseite füllt das Skript die Zeilen von "Heute im Blick". Aufruf nach jeder Änderung an den Datendateien:
+Startseite, Suche (mehr.html) und Fragen (stimmt-das.html) füllt es zwischen eigenen Marken, siehe tools/startseite.py. Aufruf nach jeder Änderung an den Datendateien:
     python3 tools/prerender.py"""
-import urllib.parse, sys
+import sys
 sys.path.insert(0, str(__import__('pathlib').Path(__file__).resolve().parent))
 from slug import beitrag_pfad
 import re, json, html, pathlib
@@ -73,32 +73,6 @@ def dossiers():
         for f in r.get("folgen") or []: o.append(f"<h3><a href=\"/dossier/{e(f['id'])}.html\">{e(f['titel'])}</a></h3><p>{e(f.get('teaser',''))}</p>")
         o.append("</article>")
     return "".join(o)
-def heute():
-    d = B[0]; it = []
-    import datetime
-    cut = (datetime.date.fromisoformat(d["datum"]) - datetime.timedelta(days=2)).isoformat()
-    WT = ["Mo.", "Di.", "Mi.", "Do.", "Fr.", "Sa.", "So."]
-    for dd in [x for x in B if x["datum"] >= cut]:
-        dt = datetime.date.fromisoformat(dd["datum"]); lab = f"{WT[dt.weekday()]}, {dt.day}.{dt.month}."
-        for k in reversed(dd.get("karussells") or []):
-            bi = (k["slides"][0].get("bild") or {}) if k.get("slides") else {}
-            it.append(("Nachrichten · " + lab, k["thema"], "nachrichten.html#" + urllib.parse.quote(k["thema"], safe="~()*!.'"), bi.get("url"), bi.get("fokus"), bi.get("unter")))
-    if d.get("morgen"):
-        t = d["morgen"].get("themen") or []
-        it.append(("Morning Briefing" + (" · " + d["morgen"]["dauer"] if d["morgen"].get("dauer") else ""), (t[0] + (f" und {len(t)-1} weitere Themen" if len(t) > 1 else "")) if t else "Heute im Überblick", "briefing.html#" + d["datum"], "titel-briefing.jpg", None, "Illustration, KI-generiert, kein Foto"))
-    if K: it.append(("Kolumne · " + K[0]["thema"], K[0]["titel"], "meinungen.html#" + K[0]["datum"], (K[0].get("bild") or {}).get("src"), None, (K[0].get("bild") or {}).get("unter")))
-    if E: it.append(("Erklärt", E[-1]["titel"], "erklaert.html#" + E[-1]["id"], None, None, None))
-    def card(k, t, h, img, y, u):
-        im = f'<span class="hc-i"><img class="bg" src="{e(img)}" alt="" loading="lazy" aria-hidden="true"><img class="fg" src="{e(img)}" alt="" loading="lazy"></span>' if img else ""
-        return f'<a class="hc{" has-img" if img else ""}{" cov" if img and k.startswith("Nachrichten") else ""}" href="{e(h)}">{im}<span class="hc-t"><span class="k">{e(k)}</span><strong>{e(t)}</strong>' + (f"<small>{e(u)}</small>" if u else "") + "</span></a>"
-    X = T.get("items", [])
-    parts = []
-    for i in range(max(len(it), len(X))):
-        if i < len(it): parts.append(f'<a class="own" href="{e(it[i][2])}">{e(it[i][1])}</a>')
-        if i < len(X): parts.append(f'<a class="ext" href="{e(X[i]["u"])}" target="_blank" rel="noopener">{e(X[i]["t"])}<span class="src"> {e(X[i]["q"])}</span></a>')
-    tick = '<span class="tk-g">' + "".join(parts) + "</span>"
-    return "".join(card(*x) for x in it), tick, d["datum"]
-
 JS = '<script>document.documentElement.className+=" js"</script>'
 def put(slug, fn):
     p = ROOT/f"{slug}.html"; h = p.read_text(encoding="utf-8")
@@ -109,8 +83,14 @@ def put(slug, fn):
     h = h.replace("</main>", blk + "</main>", 1)
     p.write_text(h, encoding="utf-8"); print("ok", slug)
 for slug, fn in (("nachrichten", nachrichten), ("briefing", briefing), ("meinungen", meinungen), ("erklaert", erklaert), ("dossiers", dossiers)): put(slug, fn)
-p = ROOT/"index.html"; h = p.read_text(encoding="utf-8"); rows, tick, iso = heute()
-h = re.sub(r"<!--tk-->.*?<!--/tk-->", lambda m: f"<!--tk-->{tick}<!--/tk-->", h, flags=re.S)
-h = re.sub(r"<!--heute-->.*?<!--/heute-->", lambda m: f"<!--heute-->{rows}<!--/heute-->", h, flags=re.S)
-h = re.sub(r'(<p id="heute-datum">).*?(</p>)', lambda m: m.group(1) + e(datum(iso)) + m.group(2), h, flags=re.S)
-p.write_text(h, encoding="utf-8"); print("ok index")
+import startseite as S
+def fuellen(datei, marke, inhalt):
+    p = ROOT/datei; h = p.read_text(encoding="utf-8")
+    neu, n = re.subn(rf"<!--{marke}-->.*?<!--/{marke}-->", lambda m: f"<!--{marke}-->{inhalt}<!--/{marke}-->", h, flags=re.S)
+    if n != 1: sys.exit(f"FEHLER: Marke {marke} in {datei} nicht gefunden")
+    p.write_text(neu, encoding="utf-8"); print("ok", datei.split(".")[0])
+fuellen("index.html", "start", S.start(B, K, E, D, T))
+fuellen("dossiers.html", "kacheln", S.dossiers(D, S.nachweise(B)))
+fuellen("mehr.html", "suche", S.suchliste(B, K, E, D))
+F = load("stimmt-data.js", "window.STIMMT = ")
+fuellen("stimmt-das.html", "fragen", "".join(f"<article><h2>{e(f['frage'])}</h2><p><strong>{e(f['antwort'])}</strong> {e(f['text'])}</p><p><em>Quellen: {e(f['quelle'])}</em></p></article>" for f in F))

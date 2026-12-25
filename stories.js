@@ -12,7 +12,7 @@
   function isSeen(day) { try { return localStorage.getItem(KEY) === seenKey(day); } catch (e) { return false; } }
   function markSeen(day) { try { localStorage.setItem(KEY, seenKey(day)); } catch (e) {} }
 
-  function open(day, btn) {
+  function open(day, btn, ab) {
     var K = window.DTVK; if (!K) return;
     if (document.querySelector(".st-ov")) return;
     var list = day.storys, n = list.length, cur = 0, hold = false, timer = null, ready = [], imgs = [], opener = document.activeElement;
@@ -123,7 +123,7 @@
       stage.appendChild(sheet); one.focus();
     }
     sh.addEventListener("click", openSheet);
-    (K.fontsReady ? K.fontsReady() : Promise.resolve()).then(function () { set(0); });
+    (K.fontsReady ? K.fontsReady() : Promise.resolve()).then(function () { set(ab || 0); });
     x.focus();
   }
 
@@ -136,5 +136,5 @@
     b.addEventListener("click", function () { open(day, b); });
     host.appendChild(b);
   }
-  window.DTVStories = { mount: mount };
+  window.DTVStories = { mount: mount, open: function (i) { var d = getDay(); if (d) open(d, null, i); } };
 })();
