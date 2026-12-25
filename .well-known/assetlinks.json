@@ -7,7 +7,8 @@
       "namespace": "android_app",
       "package_name": "de.doytschtv.app",
       "sha256_cert_fingerprints": [
-        "8E:CF:1A:94:6F:CA:41:2E:8A:81:50:F3:45:1D:62:85:4A:BB:66:E0:83:34:04:54:CA:F2:F2:95:50:1C:CB:E3"
+        "8E:CF:1A:94:6F:CA:41:2E:8A:81:50:F3:45:1D:62:85:4A:BB:66:E0:83:34:04:54:CA:F2:F2:95:50:1C:CB:E3",
+        "C4:D6:84:75:6D:1E:3C:8F:77:68:36:16:AC:3A:92:42:82:92:EE:9D:DD:5C:F7:5F:F6:38:CA:DC:B9:AE:37:72"
       ]
     }
   }
