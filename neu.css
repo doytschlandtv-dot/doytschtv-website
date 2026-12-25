@@ -117,3 +117,17 @@ footer a { display: inline-block; padding: .55rem 0; margin-right: .9rem; text-d
   .neu .kurz { display: grid; grid-template-columns: 14rem minmax(0, 1fr); gap: 0 2.5rem; padding: 1.4rem 0; align-items: center; } .kurz .reihe:first-child { grid-row: 1 / 3; flex-wrap: wrap; justify-content: flex-start; gap: 0 .4rem; } .kurz h2 { flex: none; width: 100%; font-size: 1.5rem; } .meldungen b { font-size: 1.3rem; max-width: 47rem; }
   .frage { padding: 2.6rem; } .wege { grid-template-columns: repeat(3, 1fr); } .halb { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: start; }
 }
+
+/* Videos zum Wischen (Erklärt, Dossiers, Meinungen) */
+.vids { padding: 0; margin: 0 0 2.5rem; }
+.vidband { position: relative; display: flex; gap: .9rem; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; margin-inline: -1.25rem; padding-inline: 1.25rem; scroll-padding-inline: 1.25rem; } .vidband::-webkit-scrollbar { display: none; }
+.vid { flex: 0 0 clamp(12.5rem, (100vh - 21.5rem) * .5625, min(76vw, 19rem)); margin: 0; scroll-snap-align: start; }
+.vidr { position: relative; aspect-ratio: 9 / 16; border-radius: 1rem; overflow: hidden; background: #0a0a0a; } .vidr::after { content: ""; position: absolute; inset: 0; border: 1px solid #0a0a0a2e; border-radius: inherit; pointer-events: none; }
+.vidr video { width: 100%; height: 100%; object-fit: cover; display: block; }
+.vplay { position: absolute; inset: 0; width: 100%; border: 0; background: none; cursor: pointer; display: grid; place-items: center; } .vplay span { width: 4rem; height: 4rem; border-radius: 50%; background: var(--rot); color: #fff; display: grid; place-items: center; font-size: 1.4rem; padding-left: .25rem; } .laeuft .vplay span { opacity: 0; }
+.vplay:focus-visible { outline: 3px solid var(--rot); outline-offset: -5px; }
+.vton { position: absolute; right: .7rem; bottom: .9rem; display: flex; align-items: center; gap: .4rem; min-height: 2.75rem; padding: 0 .9rem 0 .7rem; border: 0; border-radius: 1.4rem; background: #0a0a0acc; color: #fff; font: 650 .92rem var(--font); cursor: pointer; } .vton svg { width: 1.3rem; height: 1.3rem; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; } .vton .an, .vton.laut .aus { display: none; } .vton.laut .an { display: inline; }
+.vbalk { position: absolute; left: 0; right: 0; bottom: 0; height: 4px; background: var(--rot); transform: scaleX(0); transform-origin: left; pointer-events: none; }
+.vid figcaption { display: grid; gap: .15rem; padding: .7rem .1rem 0; text-align: left; } .vid figcaption b { font: 750 1.15rem/1.25 var(--display); font-variant-numeric: lining-nums; } .vid figcaption small { font-size: .875rem; color: var(--grau); }
+@media (max-width: 56rem) { .pagehead:has(+ .vids) { padding-block: 1.1rem 1rem; margin: 0; } .pagehead:has(+ .vids) p { margin-top: .3rem; } }
+@media (min-width: 56.01rem) { .vidband { margin: 0; padding: 0; scroll-padding: 0; } .vid { flex-basis: 17rem; } }
