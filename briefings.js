@@ -80,8 +80,8 @@ window.BRIEFINGS = [
       "typ": "fakten",
       "label": "Sonderfall Rheinland-Pfalz",
       "titel": "Die Pflicht soll wegfallen",
-      "text": "Noch müssen Gemeinden dort Beiträge erheben, meist als wiederkehrenden Beitrag. Ab Oktober 2027 sollen sie selbst entscheiden, ab 2030 soll der Beitrag enden. Das gilt für neue Aufträge. Das Gesetz muss dafür noch geändert werden.",
-      "quelle": "Innenministerium Rheinland-Pfalz, 14.12.2026"
+      "text": "Noch müssen Gemeinden dort Beiträge erheben, meist wiederkehrende. Ab Oktober 2027 sollen sie selbst entscheiden, ab 2030 soll der Beitrag enden. Das gilt für neue Aufträge. Das Gesetz muss dafür noch geändert werden.",
+      "quelle": "Innenministerium Rheinland-Pfalz, 14.12.2026; § 10a Kommunalabgabengesetz Rheinland-Pfalz"
      },
      {
       "typ": "betrifft",
