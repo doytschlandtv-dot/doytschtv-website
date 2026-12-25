@@ -28,7 +28,7 @@ window.BRIEFINGS = [
    {
     "zusatz": true,
     "thema": "Dein Rezept: Ab Januar zahlst du bis zu 15 Euro",
-    "caption": "Ab 1. Januar 2027 steigt die Zuzahlung für gesetzlich Versicherte. Für Medikamente auf Rezept zahlst du 10 Prozent des Preises, mindestens 7,50 Euro und höchstens 15 Euro pro Packung. Bisher waren es 5 bis 10 Euro. Kostet das Mittel weniger als 7,50 Euro, zahlst du nur den Preis. Im Krankenhaus werden 15 statt 10 Euro am Tag fällig, höchstens für 28 Tage im Jahr.\n\nDu hast schon ein Rezept? In der Apotheke zählt der Tag, an dem du es einlöst, nicht der Tag, an dem es ausgestellt wurde. Bis 31. Dezember gilt der alte Betrag.\n\nDeine Grenze: 2 Prozent des Bruttoeinkommens im Haushalt pro Jahr, bei schwerer chronischer Krankheit 1 Prozent. Für Partner und Kinder werden vorher Freibeträge abgezogen. Sammle deine Quittungen und beantrage die Befreiung bei deiner Krankenkasse, für jedes Jahr neu.\n\nAuch für Eltern wichtig: Beim Kinderkrankengeld gelten ab Januar 10 statt 15 Arbeitstage pro Kind und Elternteil, für Alleinerziehende 20.\n\nSchick das jemandem, der regelmäßig Medikamente braucht. Folge uns: Wir erklären regelmäßig, was sich für dich ändert. Quellen auf unserer Website, Link in der Bio. Mit KI erstellt und automatisch veröffentlicht.",
+    "caption": "Ab 1. Januar 2027 steigt die Zuzahlung für gesetzlich Versicherte. Für Medikamente auf Rezept zahlst du 10 Prozent des Preises, mindestens 7,50 Euro und höchstens 15 Euro pro Packung. Bisher waren es 5 bis 10 Euro. Kostet das Mittel weniger als 7,50 Euro, zahlst du nur den Preis. Im Krankenhaus werden 15 statt 10 Euro am Tag fällig, höchstens für 28 Tage im Jahr.\n\nDu hast schon ein Rezept für ein Medikament? Hol es bis 31. Dezember in der Apotheke ab, dann gilt der alte Betrag. Wann das Rezept ausgestellt wurde, ist egal. Bei Physiotherapie zählt der erste Behandlungstag. Bei Hilfsmitteln wie Diabetesbedarf können andere Regeln gelten, frag deine Kasse.\n\nDeine Grenze: 2 Prozent des Bruttoeinkommens im Haushalt pro Jahr, bei schwerer chronischer Krankheit 1 Prozent. Für Partner und Kinder werden vorher Freibeträge abgezogen. Sammle deine Quittungen und beantrage die Befreiung bei deiner Krankenkasse, für jedes Jahr neu.\n\nAuch für Eltern wichtig: Beim Kinderkrankengeld gelten ab Januar 10 statt 15 Arbeitstage pro Kind und Elternteil, für Alleinerziehende 20.\n\nSchick das jemandem, der regelmäßig Medikamente braucht. Folge uns: Wir erklären regelmäßig, was sich für dich ändert. Quellen auf unserer Website, Link in der Bio.",
     "hashtags": "#doytschlandtv #zuzahlung #krankenkasse #medikamente #zahnersatz",
     "slides": [
      {
@@ -68,7 +68,7 @@ window.BRIEFINGS = [
      },
      {
       "typ": "cover",
-      "titel": "Bis 31. Dezember eingelöst: Es gilt der alte Betrag",
+      "titel": "Medikament bis 31. Dezember abgeholt: Es gilt der alte Betrag",
       "kicker": "Rezept schon da?",
       "bild": {
        "url": "cover-zuzahlung-stichtag-2026-12-25.jpg"
@@ -148,7 +148,7 @@ window.BRIEFINGS = [
     "kicker": "Für gesetzlich Versicherte",
     "titel": "Dein Rezept: Ab Januar zahlst du bis zu 15 Euro",
     "rot": "15 Euro",
-    "text": "Pro Packung, bisher höchstens 10 Euro. Bis 31. Dezember eingelöst gilt der alte Betrag. Mehr im Karussell, Link in der Bio.",
+    "text": "Pro Packung, bisher höchstens 10 Euro. Bis 31. Dezember abgeholt, gilt der alte Betrag. Mehr im Karussell, Link in der Bio.",
     "quelle": "Bundesgesetzblatt 2026 I Nr. 228; LAV · Mit KI erstellt",
     "theme": "dark",
     "bild": {
