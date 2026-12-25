@@ -1,5 +1,61 @@
 window.BRIEFINGS = [
  {
+  "datum": "2026-12-25",
+  "morgen": {
+   "titel": "Morning Briefing",
+   "audio": null,
+   "dauer": null,
+   "themen": [
+    "Meta-Brillen: Ein Gericht in Amsterdam verbietet laut t-online (dpa) den Verkauf der Smart Glasses in den Niederlanden; Meta legt Berufung ein",
+    "Ukraine: Die Waffenruhe hält laut dpa weitgehend; Putin lehnt eine Ausweitung ab, Selenskyj fordert sie bis zum 8. Januar",
+    "Kongo: Laut Gouverneur Bumba sterben in Kinshasa mindestens 115 Menschen nach schwerem Regen",
+    "Tankrabatt: Er endet laut inside-digital am 31. Dezember; laut ADAC dürften die Spritpreise zunächst steigen",
+    "Heute und diese Woche: Der erste Weihnachtsfeiertag ist ein Börsenfeiertag; bis 30. Dezember läuft der Chaos Communication Congress; am 31. Dezember endet der Tankrabatt"
+   ],
+   "text": [
+    "Guten Morgen. Hier ist dein Morning Briefing von DoytschlandTv für Freitag, den 25. Dezember.",
+    "Meta-Brillen: Ein Gericht in Amsterdam hat den Verkauf der Meta-Smart-Glasses in den Niederlanden zum Schutz der Privatsphäre verboten. Meta darf außerdem keine Aufnahmen von in den Niederlanden ansässigen Personen, die mit den Brillen entstanden sind, mehr verarbeiten und nicht zum Training von KI-Modellen nutzen. Die Klagen stammen von zwei Stiftungen und einer Verbraucherschutzorganisation und richteten sich gegen Meta und den Brillenhersteller Luxottica. Bei Verstößen droht Meta ab dem 18. Januar 2027 ein Zwangsgeld von 100.000 Euro pro Tag, gedeckelt bei 10 Millionen Euro. Meta hat laut ANP Berufung eingelegt und erklärte, die Entscheidungen beruhten auf einer falschen Einschätzung der Produkte und Datenschutzmaßnahmen (t-online/dpa, 24.12.2026; onvista, 24.12.2026).",
+    "Ukraine: Die Waffenruhe hält an Heiligabend laut dpa weitgehend. Unter US-Vermittlung wurden bisher drei jeweils 48-stündige Feuerpausen vereinbart: die erste bis Freitagabend, die weiteren zum Jahreswechsel und zum orthodoxen Weihnachtsfest am 6./7. Januar. Präsident Selenskyj fordert eine ununterbrochene Verlängerung bis zum 8. Januar, Bundeskanzler Merz und weitere europäische Staats- und Regierungschefs sprechen sich für eine Ausweitung aus. Präsident Putin sagte, eine Ausweitung sei nicht Teil seiner Vereinbarungen mit Trump; Kremlsprecher Peskow verlangte, zunächst die bestehenden Absprachen einzuhalten. Beide Seiten melden laut dpa Verstöße, die sich nicht unabhängig überprüfen ließen (t-online/dpa, 24.12.2026).",
+    "Kongo: Nach schwerem Regen in der Hauptstadt Kinshasa sind laut Provinzgouverneur Daniel Bumba mindestens 115 Menschen ums Leben gekommen, zwölf gelten als vermisst. Allein in der Nacht zum Donnerstag starben laut der Gesundheitsbehörde der Provinz 81 Menschen. Drei Flüsse traten über die Ufer, es gab mehrere Erdrutsche, mehr als 5.600 Haushalte sind betroffen. Die Behörden warnen vor Cholera, weil Latrinen beschädigt oder übergelaufen sind und Brunnen verunreinigt wurden (nau.ch/Keystone-SDA, 24.12.2026).",
+    "Tankrabatt: Der Tankrabatt endet laut inside-digital am 31. Dezember um Mitternacht; ab 1. Januar kommen 17 Cent je Liter inklusive Mehrwertsteuer zurück, eine Verlängerung schließt das Wirtschaftsministerium laut dem Bericht aus. Der ADAC rechnet laut infranken.de mit steigenden Preisen zum Jahresbeginn; im weiteren Jahresverlauf sei er vorsichtig optimistisch, dass die Preise eher sinken, sofern sich die Lage im Nahen Osten nicht verschärft (inside-digital.de und infranken.de, Stand 23./24.12.2026).",
+    "Zahl des Tages: 115. So viele Todesopfer meldet Gouverneur Bumba laut nau.ch/Keystone-SDA nach dem Regen in Kinshasa.",
+    "Heute: Der erste Weihnachtsfeiertag. Die Börsen in Deutschland und vielen weiteren Ländern sind geschlossen; der Gouverneur der japanischen Zentralbank, Ueda, spricht beim Wirtschaftsverband Keidanren. Die erste der drei Waffenruhen in der Ukraine gilt bis Freitagabend (dpa-AFX Tagesvorschau, 24.12.2026; t-online/dpa, 24.12.2026).",
+    "Diese Woche: Der Chaos Communication Congress in Hamburg läuft bis Mittwoch, 30. Dezember. Am Mittwochabend erscheint das Protokoll der US-Notenbanksitzung vom 9. Dezember. Am 31. Dezember endet der Tankrabatt, an Silvester sind mehrere europäische Börsen geschlossen oder verkürzt geöffnet (dpa-AFX Wochenvorschau, 24.12.2026; inside-digital.de)."
+   ]
+  },
+  "abend": null,
+  "karussells": [],
+  "storys": [
+   {
+    "zusatz": true,
+    "art": "nachricht",
+    "typ": "betrifft",
+    "band": "Briefing",
+    "label": "Gestern und zuletzt",
+    "titel": "Was am Donnerstag wichtig war",
+    "punkte": [
+     {
+      "kopf": "Meta-Brillen",
+      "text": "Gericht in Amsterdam verbietet den Verkauf; Meta legt laut ANP Berufung ein."
+     },
+     {
+      "kopf": "Waffenruhe Ukraine",
+      "text": "Hält laut dpa weitgehend; Putin lehnt Ausweitung ab, Selenskyj fordert sie bis 8. Januar."
+     },
+     {
+      "kopf": "Kinshasa",
+      "text": "Laut Gouverneur Bumba mindestens 115 Tote nach schwerem Regen; zwölf Menschen vermisst."
+     },
+     {
+      "kopf": "Tankrabatt",
+      "text": "Endet am 31. Dezember; laut ADAC dürften die Spritpreise zunächst steigen."
+     }
+    ],
+    "quelle": "t-online/dpa, nau.ch, infranken.de, 24.12.2026 · Mit KI erstellt"
+   }
+  ]
+ },
+ {
   "datum": "2026-12-24",
   "morgen": {
    "titel": "Morning Briefing",
