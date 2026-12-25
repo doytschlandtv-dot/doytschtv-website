@@ -48,16 +48,28 @@
   var M = $("meldungen");
   if (M) {
     Array.prototype.slice.call(M.children).forEach(function (a) {
-      var d = new Date(a.dataset.z); if (Date.now() - d > 864e5) { a.remove(); return; }
+      if (!a.dataset.z) return; var d = new Date(a.dataset.z); if (Date.now() - d > 864e5) { a.remove(); return; }
       var s = a.querySelector("small"); s.textContent = (tag(d) === HEUTE ? "Heute" : "Gestern") + ", " + d.toLocaleTimeString("de-DE", { hour: "2-digit", minute: "2-digit", timeZone: TZ }) + " Uhr · " + s.textContent;
     });
     var n0 = Z && wahl && termine(wahl)[0];
     if (n0) { var a0 = el("a"); a0.href = "zettel.html"; a0.appendChild(el("small", "fuer", "Für dich, " + abstand(n0.datum))); a0.appendChild(el("b", null, n0.titel + ". " + n0.text)); M.appendChild(a0); }
     var anz = M.children.length, z = document.querySelector(".zaehl"), w = $("kurz-w");
     if (!anz) $("kurz").hidden = true;
-    var zeig = function () { z.textContent = anz > 1 ? Math.round(M.scrollLeft / M.clientWidth) + 1 + " von " + anz : ""; }; zeig(); w.hidden = anz < 2;
+    var stelleK = function () { return Math.round(M.scrollLeft / M.clientWidth); }, zeig = function () { z.textContent = anz > 1 ? stelleK() + 1 + " von " + anz : ""; }; zeig(); w.hidden = anz < 2;
+    var nextK = function () { var i = stelleK() + 1; M.scrollTo({ left: i >= anz ? 0 : i * M.clientWidth, behavior: RUHIG }); };
     M.addEventListener("scroll", zeig, { passive: true });
-    w.addEventListener("click", function () { var i = Math.round(M.scrollLeft / M.clientWidth) + 1; M.scrollTo({ left: i >= anz ? 0 : i * M.clientWidth, behavior: RUHIG }); });
+    /* Blättert alle 7 Sekunden weiter, solange es zu sehen ist. Berühren, Maus darüber oder Tastatur hält an, der Knopf ganz. */
+    var P2 = $("kurz-p"), an = RUHIG === "smooth", sicht = false, bis = 0, drauf = false;
+    var knopfK = function () { P2.innerHTML = an ? '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6v12M15 6v12"/></svg>' : '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z"/></svg>'; P2.setAttribute("aria-label", an ? "Automatisches Weiterblättern anhalten" : "Automatisch weiterblättern"); };
+    if (anz > 1) {
+      knopfK(); P2.hidden = false;
+      P2.addEventListener("click", function () { an = !an; bis = Date.now() + 1500; knopfK(); });
+      new IntersectionObserver(function (e) { sicht = e[0].isIntersecting; if (sicht) bis = Date.now() + 5000; }, { threshold: .6 }).observe(M);
+      ["pointerdown", "touchmove", "wheel"].forEach(function (x) { M.addEventListener(x, function () { bis = Date.now() + 15000; }, { passive: true }); });
+      M.addEventListener("mouseenter", function () { drauf = true; }); M.addEventListener("mouseleave", function () { drauf = false; });
+      setInterval(function () { if (!an || !sicht || drauf || document.hidden || M.matches(":focus-within") || Date.now() < bis) return; bis = Date.now() + 7000; nextK(); }, 500);
+    }
+    w.addEventListener("click", function () { bis = Date.now() + 15000; nextK(); });
   }
 
   /* Stimmt das? */
