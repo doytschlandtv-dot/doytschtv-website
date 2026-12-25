@@ -24,6 +24,21 @@
     });
   }
 
+  /* Oben: zwischen den neuesten Beiträgen wischen. Bewegt sich nie von selbst. */
+  var T = $("topnews"), P = $("punkte");
+  if (T && T.children.length > 1) {
+    var nT = T.children.length, tb = P.querySelectorAll("button"), ts = P.querySelector("span"), wo = -1;
+    for (var q = 0; q < nT; q++) ts.appendChild(el("i"));
+    ts.appendChild(el("b", "sr")); P.hidden = false;
+    var stelle = function () {
+      var i = Math.max(0, Math.min(nT - 1, Math.round(T.scrollLeft / T.clientWidth))); if (i === wo) return; wo = i;
+      for (var j = 0; j < nT; j++) { ts.children[j].className = j === i ? "an" : ""; T.children[j].tabIndex = j === i ? 0 : -1; }
+      ts.lastChild.textContent = "Beitrag " + (i + 1) + " von " + nT; tb[0].disabled = i === 0; tb[1].disabled = i === nT - 1;
+    };
+    stelle(); T.addEventListener("scroll", stelle, { passive: true });
+    Array.prototype.forEach.call(tb, function (b, k) { b.addEventListener("click", function () { T.scrollTo({ left: (wo + (k ? 1 : -1)) * T.clientWidth, behavior: RUHIG }); }); });
+  }
+
   /* Mein Zettel */
   var Z = window.ZETTEL, wahl = lies("dtv-zettel", null);
   function termine(w) { return Z.termine.filter(function (t) { return t.datum >= HEUTE && (!w || w.indexOf(t.thema) >= 0); }).sort(function (a, b) { return a.datum < b.datum ? -1 : 1; }); }

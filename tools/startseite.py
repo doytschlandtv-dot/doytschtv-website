@@ -13,6 +13,7 @@ def load(f, key):
     s = (ROOT/f).read_text(encoding="utf-8")
     return json.loads(s.split(key, 1)[1].rsplit(";", 1)[0])
 AUS = json.loads((ROOT/"startbilder.json").read_text(encoding="utf-8"))
+TOP = 4  # so viele Beiträge lassen sich ganz oben durchwischen
 MON = ["Januar","Februar","März","April","Mai","Juni","Juli","August","September","Oktober","November","Dezember"]
 PFEIL = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>'
 
@@ -42,7 +43,7 @@ def ausschnitt(quelle, oben=None):
         if oben is None:
             k = im.convert("L").resize((90, round(90 * h / w))).filter(ImageFilter.FIND_EDGES); kh = k.size[1]; kf = 60
             wert = lambda y: ImageStat.Stat(k.crop((2, y + 2, 88, y + kf - 2))).sum[0]
-            oben = max(range(0, kh - kf + 1, 2), key=wert) / kh
+            oben = max(range(0, max(1, round(kh * .92) - kf + 1), 2), key=wert) / kh  # unterster Rand zählt nicht: dort steht oft der Nachweis im Bild
         y = min(round(oben * h), h - f); im = im.crop((0, y, w, y + f))
     im.thumbnail((900, 900)); ziel.parent.mkdir(exist_ok=True); im.save(ziel, quality=76, optimize=True, progressive=True)
     return "start/" + ziel.name
@@ -68,6 +69,7 @@ def satz(k):
     import re
     t = re.sub(r"\s+", " ", k.get("caption") or "")
     for m in re.finditer(r"(?<!\d)[.?!](?= [A-ZÄÖÜ]|$)", t):
+        if t[m.start()] == "?": return ""  # eine Frage ohne Antwort hilft dort nicht
         return t[:m.end()] if m.end() <= 120 else ""
     return ""
 
@@ -79,7 +81,7 @@ def kurzwort(kicker, sonst, i=0):
 def kachel(datum, k, NW, art=""):
     img, nw = titelbild(k, NW); ki = "KI-" in nw
     ressort = kurzwort(k["slides"][0].get("kicker"), "Nachrichten")
-    foto = f'<span class="foto{" karte" if img and not img.startswith("start/") else ""}"><img src="{e(img)}" alt="" {"fetchpriority=high" if art else "loading=lazy"}>' + ('<i class="ki">KI-Bild</i>' if ki else "") + "</span>" if img else '<span class="foto leer" aria-hidden="true"><i>D</i></span>'
+    foto = f'<span class="foto{" karte" if img and not img.startswith("start/") else ""}"><img src="{e(img)}" alt="" {"fetchpriority=high" if art == "held" else "loading=lazy"}>' + ('<i class="ki">KI-Bild</i>' if ki else "") + "</span>" if img else '<span class="foto leer" aria-hidden="true"><i>D</i></span>'
     vor = f'<span class="vor">{e(satz(k))}</span>' if art and satz(k) else ""
     nw_ = f'<small>{e(nw.split(", Wikimedia")[0].split(" · Statistisches")[0])}</small>' if nw and not ki else ""
     return f'<a class="kachel {art}" href="{beitrag_pfad(datum, k["thema"])}">{foto}<span class="wort"><span class="res">{e(ressort)}</span><b>{e(k["thema"])}</b>{vor}{nw_}</span></a>'
@@ -110,9 +112,9 @@ def start(B, K, E, D, T):
     kurz = "".join(f'<a href="{e(x["u"])}" data-z="{e(x["z"])}" target="_blank" rel="noopener"><small>{e(x["q"])}</small><b>{e(x["t"])}</b></a>' for x in sorted(T.get("items", []), key=lambda x: x["z"], reverse=True))
     er = E[::-1]
     o = f'<div class="ringe" id="ringe" data-datum="{tag["datum"]}" hidden>{ringe}</div>'
-    o += '<section class="buehne" aria-label="Wichtigste Beiträge">' + kachel(*L[0], NW, "held") + kachel(*L[1], NW) + kachel(*L[2], NW) + "</section>"
+    o += '<section class="buehne" aria-label="Neueste Beiträge"><div class="top"><div class="topband" id="topnews" tabindex="0" role="group" aria-label="Neueste Beiträge, seitlich wischen">' + "".join(kachel(*x, NW, "held" if not i else "held spaeter") for i, x in enumerate(L[:TOP])) + f'</div><div class="punkte" id="punkte" hidden><button type="button" aria-label="Vorherige Nachricht">{PFEIL}</button><span aria-live="polite"></span><button type="button" aria-label="Nächste Nachricht">{PFEIL}</button></div></div>' + "".join(kachel(*x, NW) for x in L[TOP:TOP + 2]) + "</section>"
     o += f'<section class="kurz" id="kurz"><div class="reihe"><h2>Kurz gemeldet</h2><span class="zaehl" aria-live="polite"></span><button type="button" id="kurz-w" aria-label="Nächste Meldung">{PFEIL}</button></div><div class="meldungen" id="meldungen" tabindex="0" aria-label="Meldungen, seitlich wischen">{kurz}</div><p class="reihe"><small>Mit KI erstellt und automatisch veröffentlicht.</small><a href="briefing.html">Ganzes Briefing</a></p></section>'
-    o += "<section>" + kopf("Nachrichten", "nachrichten.html") + '<div class="gitter">' + "".join(kachel(d, k, NW) for d, k in L[3:7]) + "</div></section>"
+    o += "<section>" + kopf("Nachrichten", "nachrichten.html") + '<div class="gitter">' + "".join(kachel(d, k, NW) for d, k in L[TOP + 2:TOP + 6]) + "</div></section>"
     o += f'<section id="stimmt" hidden>{kopf("Stimmt das?", "stimmt-das.html")}<div class="frage" id="frage"></div></section>'
     o += "<section>" + kopf("Dossiers", "dossiers.html") + f'<div class="dosw">{dossiers(D, NW)}</div></section>'
     o += "<section>" + kopf("Erklärt", "erklaert.html") + '<ul class="liste">' + "".join(zeile(a["titel"], f'{a["min"]} Minuten', "erklaert.html#" + a["id"]) for a in er[:3]) + "</ul></section>"

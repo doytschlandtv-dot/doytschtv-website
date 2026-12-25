@@ -49,12 +49,19 @@ footer a { display: inline-block; padding: .55rem 0; margin-right: .9rem; text-d
 .kachel .res { color: var(--rot); font-weight: 700; font-size: .875rem; }
 .kachel b { font: 750 1.17rem/1.22 var(--display); font-variant-numeric: lining-nums; overflow-wrap: break-word; hyphens: auto; }
 .buehne, .gitter { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.4rem .9rem; }
-.held { grid-column: 1 / -1; position: relative; margin-inline: -1.25rem; color: #fff; }
+.top { grid-column: 1 / -1; position: relative; margin-inline: -1.25rem; }
+.topband { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; overscroll-behavior-x: contain; } .topband::-webkit-scrollbar { display: none; }
+.held { flex: 0 0 100%; scroll-snap-align: start; scroll-snap-stop: always; position: relative; color: #fff; background: #0a0a0a; }
+.top:has(.punkte:not([hidden])) .held .wort { padding-bottom: 3.6rem; }
+.held .foto.karte { background: #0a0a0a; } .held .foto.karte img { height: 45%; background: #f8f7f2; padding: .9rem 1.25rem; box-sizing: border-box; } .held .foto.karte::after { content: none; } .held:has(.karte) b { font-size: clamp(1.6rem, 6.8vw, 2.4rem); }
+.punkte { position: absolute; inset: auto 0 0; height: 3.25rem; padding: 0 1.25rem; display: flex; align-items: center; color: #fff; pointer-events: none; } .punkte[hidden] { display: none; }
+.punkte span { display: flex; gap: .4rem; align-items: center; } .punkte i { width: .5rem; height: .5rem; border-radius: 1rem; background: #ffffff80; } .punkte i.an { width: 1.6rem; background: #ff7a73; }
+.punkte button { display: none; }
 .held .foto { aspect-ratio: 4 / 5; max-height: 34rem; width: 100%; border-radius: 0; }
 .held .foto img { height: 68%; }
 .held .foto::after { content: ""; position: absolute; inset: 0; background: linear-gradient(transparent 30%, #0a0a0a 67%); }
 .held .wort { position: absolute; inset: auto 0 0; padding: 1.25rem; gap: .45rem; }
-.held .res { color: #ff7a73; } .held b { hyphens: manual; font-size: clamp(1.95rem, 8.4vw, 2.9rem); line-height: 1.06; font-weight: 800; } .held .vor { color: #dedbd3; } .neu .held small { color: #c9c6be; }
+.held .res { color: #ff7a73; } .held b { hyphens: auto; hyphenate-limit-chars: 14 6 5; font-size: clamp(1.95rem, 8.4vw, 2.9rem); line-height: 1.06; font-weight: 800; } .held .vor { color: #dedbd3; } .neu .held small { color: #c9c6be; }
 .neu .kurz { border-block: 1px solid var(--linie); padding: .9rem 0 .4rem; }
 .kurz .reihe { margin: 0 0 .3rem; } .kurz h2 { font-size: 1.25rem; flex: 1; } .kurz p.reihe { margin: .5rem 0 0; }
 .zaehl { color: var(--grau); font-size: .9rem; }
@@ -102,8 +109,9 @@ footer a { display: inline-block; padding: .55rem 0; margin-right: .9rem; text-d
 @media (min-width: 56.01rem) {
   .neu { gap: 4.25rem; padding-top: 2rem; } .neu.eng { gap: 2.5rem; }
   .ringe { margin-bottom: -2.4rem; }
-  .buehne { grid-template-columns: 2fr 1fr; gap: 1.4rem 1.75rem; } .held { grid-row: 1 / 3; grid-column: 1; margin: 0; border-radius: 1rem; overflow: hidden; display: block; }
-  .held .foto { aspect-ratio: auto; height: 100%; min-height: 35rem; max-height: none; } .held .foto img { position: absolute; inset: 0; height: 100%; } .held .foto::after { background: linear-gradient(transparent 25%, #0a0a0aeb 88%); } .held .wort { padding: 2rem; max-width: 42rem; }
+  .buehne { grid-template-columns: 2fr 1fr; gap: 1.4rem 1.75rem; } .top { grid-row: 1 / 3; grid-column: 1; margin: 0; border-radius: 1rem; overflow: hidden; display: grid; } .held { display: block; }
+  .punkte { padding: 0 2rem; height: 4.5rem; gap: .8rem; justify-content: flex-end; } .punkte span { order: -1; margin-right: auto; } .punkte button { display: grid; place-items: center; width: 2.75rem; height: 2.75rem; border-radius: 50%; border: 1px solid #ffffff99; background: #0a0a0a99; color: #fff; cursor: pointer; pointer-events: auto; } .punkte button:first-child svg { transform: scaleX(-1); } .punkte button:disabled { opacity: .35; cursor: default; }
+  .held .foto { aspect-ratio: auto; height: 100%; min-height: 35rem; max-height: none; } .held .foto img { position: absolute; inset: 0; height: 100%; } .held .foto.karte img { height: 52%; padding: 2rem; } .held .foto::after { background: linear-gradient(transparent 25%, #0a0a0aeb 88%); } .held .wort { padding: 2rem; max-width: 42rem; } .top:has(.punkte:not([hidden])) .held .wort { padding-bottom: 5rem; }
   .gitter { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.6rem; } .kachel b { font-size: 1.3rem; } .held b { font-size: 3rem; }
   .dosw { margin: 0; padding: 0; gap: 1.6rem; } .dosw .kachel { flex: 1 1 0; }
   .neu .kurz { display: grid; grid-template-columns: 14rem minmax(0, 1fr); gap: 0 2.5rem; padding: 1.4rem 0; align-items: center; } .kurz .reihe:first-child { grid-row: 1 / 3; flex-wrap: wrap; justify-content: flex-start; gap: 0 .4rem; } .kurz h2 { flex: none; width: 100%; font-size: 1.5rem; } .meldungen b { font-size: 1.3rem; max-width: 47rem; }
