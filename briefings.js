@@ -34,7 +34,7 @@ window.BRIEFINGS = [
      {
       "typ": "cover",
       "titel": "Dein Rezept: Ab Januar zahlst du bis zu 15 Euro",
-      "kicker": "Gesundheit · Geld",
+      "kicker": "Für gesetzlich Versicherte",
       "bild": {
        "url": "cover-zuzahlung-2026-12-25.jpg"
       }
@@ -46,7 +46,7 @@ window.BRIEFINGS = [
       "punkte": [
        {
         "kopf": "Medikament: 7,50 bis 15 Euro",
-        "text": "Pro Packung, bisher 5 bis 10 Euro."
+        "text": "Pro Packung, je nach Preis. Bisher waren es 5 bis 10 Euro."
        },
        {
         "kopf": "Krankenhaus: 15 Euro am Tag",
@@ -54,7 +54,7 @@ window.BRIEFINGS = [
        },
        {
         "kopf": "Physiotherapie: 15 Euro",
-        "text": "Je Verordnung, bisher 10 Euro. Dazu kommen 10 Prozent der Kosten."
+        "text": "Pro Rezept, bisher 10 Euro. Dazu kommen 10 Prozent der Kosten."
        }
       ],
       "quelle": "§ 61 SGB V, Bundesgesetzblatt 2026 I Nr. 228; AOK, 22.12.2026"
@@ -104,9 +104,9 @@ window.BRIEFINGS = [
      },
      {
       "typ": "cta",
-      "frage": "Was ändert sich für dich?",
+      "frage": "Kanntest du die Obergrenze?",
       "zeilen": [
-       "Schick das jemandem mit Rezept.",
+       "Schick das jemandem, der oft Rezepte hat.",
        "Folge uns: Wir erklären, was sich ändert."
       ]
      }
@@ -145,7 +145,7 @@ window.BRIEFINGS = [
     "zusatz": true,
     "art": "nachricht",
     "band": "Erklärt",
-    "kicker": "Gesundheit · Geld",
+    "kicker": "Für gesetzlich Versicherte",
     "titel": "Dein Rezept: Ab Januar zahlst du bis zu 15 Euro",
     "rot": "15 Euro",
     "text": "Pro Packung, bisher höchstens 10 Euro. Bis 31. Dezember eingelöst gilt der alte Betrag. Mehr im Karussell, Link in der Bio.",
