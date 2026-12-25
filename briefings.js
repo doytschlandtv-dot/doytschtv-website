@@ -23,7 +23,52 @@ window.BRIEFINGS = [
     "Diese Woche: Der Chaos Communication Congress in Hamburg läuft bis Mittwoch, 30. Dezember. Am Mittwochabend erscheint das Protokoll der US-Notenbanksitzung vom 9. Dezember. Am 31. Dezember endet der Tankrabatt, an Silvester sind mehrere europäische Börsen geschlossen oder verkürzt geöffnet (dpa-AFX Wochenvorschau, 24.12.2026; inside-digital.de)."
    ]
   },
-  "abend": null,
+  "abend": {
+   "titel": "Tagesrückblick",
+   "audio": null,
+   "dauer": null,
+   "themen": [
+    "Ukraine: Die erste Weihnachtswaffenruhe endet heute um 22.01 Uhr MEZ; beide Seiten melden Verstöße, die sich kaum unabhängig prüfen lassen",
+    "Kiew: Nach einem schweren Luftangriff am Mittwoch fehlen laut dpa-AFX in weiten Teilen der Stadt weiter Strom und Fernwärme",
+    "Steinmeier hält seine letzte Weihnachtsansprache und wirbt laut Redetext für Dankbarkeit und Engagement",
+    "Tankrabatt: Er endet am 31. Dezember, der Spritpreisdeckel greift erst am 6. Januar; dazwischen liegt eine Lücke"
+   ],
+   "text": [
+    "Guten Abend. Hier ist dein Tagesrückblick von DoytschlandTv, Freitag, 25. Dezember.",
+    "Ukraine: Die erste der drei von den USA vermittelten Waffenruhen endet heute um 0.01 Uhr Moskauer Zeit, das ist Freitag, 22.01 Uhr mitteleuropäischer Zeit. Laut dpa-AFX war es im ukrainischen Hinterland deutlich ruhiger, an der Front wurde weiter gekämpft. Der ukrainische Generalstab meldet seit Donnerstag 101 russische Angriffsversuche, mehr als 4.000 Drohnenangriffe und 665 Beschüsse; das russische Verteidigungsministerium wirft der Ukraine mehr als 3.500 Verstöße vor, darunter 3.360 Drohnenangriffe. Beide Angaben lassen sich unabhängig kaum prüfen. Laut dpa gab es in der Nacht in mehreren Regionen im Süden und Osten der Ukraine vereinzelt Luftalarm der Stufe Gelb, die meist Drohnenangriffe ankündigt. Präsident Putin sprach am Donnerstag im Staatsfernsehen von einigen kleineren Verstößen, die nicht von wesentlicher Bedeutung seien. Moskau lehnte laut dpa-AFX einen Vorschlag Kiews für eine durchgehende Waffenruhe als Einstieg in Verhandlungen ab. Weitere zweitägige Feuerpausen sind für den 31. Dezember und 1. Januar sowie den 6. und 7. Januar vorgesehen (dpa-AFX, 25.12.2026, über ariva.de; dpa, 25.12.2026, über Abendzeitung München).",
+    "Kiew: Nach einem schweren Luftangriff am Mittwoch fehlen in weiten Teilen der Hauptstadt laut dpa-AFX noch Strom und Fernwärme. Der Chef des Versorgers Yasno, Serhij Kowalenko, kündigte an, dass jeder Haushalt im Laufe des Freitags wenigstens einmal kurz Strom bekommen solle. Die Stadt rechnet mit einer Besserung frühestens in drei bis vier Tagen. In rund 2.100 Wohnblocks fehlt die Fernwärme, die Reparatur soll fünf bis sieben Tage dauern (dpa-AFX, 25.12.2026, über ariva.de).",
+    "Steinmeier: Bundespräsident Frank-Walter Steinmeier hat heute Abend seine letzte Weihnachtsansprache als Staatsoberhaupt gehalten, seine Amtszeit endet im März. Laut dem veröffentlichten Redetext nennt er Dankbarkeit das beste Gegenmittel gegen Hass und Wut und würdigt Menschen, die sich ehrenamtlich engagieren. Die Demokratie sei stark, weil so viele sie tragen. Er dankt Lehrkräften, Polizei, Feuerwehr, Ärztinnen und Pflegekräften und sagt: „Was Sie tun, war gestern wichtig, und es bleibt morgen wichtig.“ Die Ukraine nennt er laut Redetext nicht namentlich, er spricht allgemein von Krieg in der Welt (Bundespräsident, Redetext, 25.12.2026; ZDFheute, 24.12.2026).",
+    "Tankrabatt: Ergänzung zu unserem Morning Briefing. Der Tankrabatt senkt die Energiesteuer bis Jahresende um 14,04 Cent je Liter, mit Mehrwertsteuer sind das rund 16,7 Cent. Er läuft am 31. Dezember aus. Der vom Bundesrat am 18. Dezember gebilligte Spritpreisdeckel soll laut infranken.de erstmals am 6. Januar 2027 greifen. Damit gilt laut auto motor und sport vom 1. bis 5. Januar weder der Steuernachlass noch der neue Höchstpreis. Zum Jahreswechsel entfällt außerdem die 12-Uhr-Regel, Tankstellen dürfen Preise dann wieder mehrmals täglich erhöhen. Der Deckel gilt für Super E5, Super E10 und Diesel (infranken.de, 19.12.2026; auto motor und sport, 18.12.2026).",
+    "Morgen: Samstag, 26. Dezember, ist der zweite Weihnachtsfeiertag. Die dpa-AFX-Vorschau nennt für Samstag und Sonntag keine Termine. Die erste Waffenruhe in der Ukraine endet heute Abend; die nächste Feuerpause soll laut dpa zum Jahreswechsel gelten (dpa-AFX Wochenvorschau, 24.12.2026, über onvista; dpa-AFX Tagesvorschau, 23.12.2026, über finanznachrichten.de).",
+    "Das war der Tagesrückblick. Einen guten Abend wünscht dir DoytschlandTv."
+   ],
+   "quellen": [
+    {
+     "titel": "dpa-AFX über ariva.de, 25.12.2026"
+    },
+    {
+     "titel": "dpa über Abendzeitung München, 25.12.2026"
+    },
+    {
+     "titel": "Bundespräsident, Weihnachtsansprache (Redetext), 25.12.2026"
+    },
+    {
+     "titel": "ZDFheute, 24.12.2026"
+    },
+    {
+     "titel": "infranken.de, 19.12.2026"
+    },
+    {
+     "titel": "auto motor und sport, 18.12.2026"
+    },
+    {
+     "titel": "dpa-AFX Wochenvorschau über onvista, 24.12.2026"
+    },
+    {
+     "titel": "dpa-AFX Tagesvorschau über finanznachrichten.de, 23.12.2026"
+    }
+   ]
+  },
   "karussells": [
    {
     "zusatz": true,

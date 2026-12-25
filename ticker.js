@@ -2,25 +2,25 @@
    Format: {z: Zeitpunkt der Quelle (ISO), t: Meldung in einem Satz, q: Quelle, u: Link}.
    Meldungen, die älter als 24 Stunden sind, blendet die Startseite von selbst aus. stand = letzte Durchsicht. */
 window.TICKER = {
- "stand": "2026-12-25T05:55:00+01:00",
+ "stand": "2026-12-25T21:27:26+01:00",
  "items": [
   {
-   "z": "2026-12-24T13:43:00+01:00",
-   "t": "Ein Gericht in Amsterdam verbietet den Verkauf der Meta-Smart-Glasses in den Niederlanden; Meta legt laut ANP Berufung ein",
-   "q": "t-online (dpa)",
-   "u": "https://www.t-online.de/nachrichten/panorama/kriminalitaet/id_101591756/gericht-verbietet-meta-brillen-in-den-niederlanden.html"
+   "z": "2026-12-25T04:57:00+01:00",
+   "t": "Trotz der Weihnachtswaffenruhe gab es laut dpa in der Nacht vereinzelt Luftalarm der Stufe Gelb im Süden und Osten der Ukraine; Putin spricht von kleineren Verstößen",
+   "q": "Abendzeitung München (dpa)",
+   "u": "https://www.abendzeitung-muenchen.de/politik/vereinzelt-luftalarm-trotz-waffenruhe-in-der-ukraine-art-1181596"
   },
   {
-   "z": "2026-12-24T19:11:00+01:00",
-   "t": "Nach schwerem Regen in Kinshasa sind laut Provinzgouverneur Bumba mindestens 115 Menschen gestorben, zwölf gelten als vermisst",
-   "q": "nau.ch (Keystone-SDA)",
-   "u": "https://www.nau.ch/news/ausland/mindestens-115-tote-nach-schwerem-regen-in-kinshasa-67219232"
+   "z": "2026-12-25T17:10:00+01:00",
+   "t": "Die erste Waffenruhe in der Ukraine endet heute um 22.01 Uhr MEZ; beide Seiten werfen einander laut dpa-AFX zahlreiche Verstöße vor, die sich kaum unabhängig prüfen lassen",
+   "q": "ariva.de (dpa-AFX)",
+   "u": "https://www.ariva.de/news/weihnachtliche-ukraine-waffenruhe-wirkt-nicht-an-der-front-12251693"
   },
   {
-   "z": "2026-12-24T20:55:00+01:00",
-   "t": "Die Waffenruhe in der Ukraine hält laut dpa weitgehend; Putin lehnt eine Ausweitung ab, beide Seiten melden Verstöße, die sich nicht unabhängig prüfen ließen",
-   "q": "t-online (dpa)",
-   "u": "https://www.t-online.de/nachrichten/ukraine/id_101591976/krieg-in-der-ukraine-putin-bremst-weihnachtshoffnung.html"
+   "z": "2026-12-25T19:08:00+01:00",
+   "t": "Bundespräsident Steinmeier nennt in seiner letzten Weihnachtsansprache laut Redetext Dankbarkeit das beste Gegenmittel gegen Hass und Wut",
+   "q": "Bundespräsident (Redetext)",
+   "u": "https://www.bundespraesident.de/SharedDocs/Reden/DE/Frank-Walter-Steinmeier/Reden/2026/12/261225-Weihnachtsansprache.html"
   }
  ]
 };
