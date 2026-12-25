@@ -15,6 +15,7 @@ PAGES = {
  "stimmt-das": ("Stimmt das? – DoytschlandTv", "Kurze Fragen zu Themen, über die gerade gesprochen wird. Erst tippen, dann die Antwort mit Quelle sehen."),
  "mehr": ("Mehr – DoytschlandTv", "Alle Bereiche von DoytschlandTv und die Suche in allen Beiträgen."),
  "zettel": ("Mein Zettel – DoytschlandTv", "Termine und Rechner für deinen Alltag: Miete, Job, Auto, Strom. Die Auswahl bleibt auf deinem Gerät."),
+ "konto": ("Dein Bereich – DoytschlandTv", "Anmelden, gemerkte Beiträge wiederfinden, Konto verwalten und löschen."),
  "ueber-uns": ("Über uns – DoytschlandTv", "DoytschlandTv ist eine digitale Medieninitiative: Politik, Wirtschaft und Gesellschaft verständlich, meinungsstark und mit Quellen, jeden Tag."),
  "grundsaetze": ("Unsere Grundsätze – DoytschlandTv", "Wofür DoytschlandTv steht: Grundgesetz, Menschenrechte, Meinungsfreiheit mit Grenzen, Trennung von Nachricht und Meinung, offener Umgang mit Fehlern."),
  "umfrage": ("Umfrage: Ich spreche auch doytsch – DoytschlandTv", "Anonyme Umfrage zu Zugehörigkeit, Erbe und Gestaltung in Familien mit Einwanderungsgeschichte. Dauer etwa 15 Minuten, freiwillig."),

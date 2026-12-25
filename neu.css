@@ -117,3 +117,12 @@ footer a { display: inline-block; padding: .55rem 0; margin-right: .9rem; text-d
   .neu .kurz { display: grid; grid-template-columns: 14rem minmax(0, 1fr); gap: 0 2.5rem; padding: 1.4rem 0; align-items: center; } .kurz .reihe:first-child { grid-row: 1 / 3; flex-wrap: wrap; justify-content: flex-start; gap: 0 .4rem; } .kurz h2 { flex: none; width: 100%; font-size: 1.5rem; } .meldungen b { font-size: 1.3rem; max-width: 47rem; }
   .frage { padding: 2.6rem; } .wege { grid-template-columns: repeat(3, 1fr); } .halb { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: start; }
 }
+
+/* Dein Bereich */
+.merkz { display: flex; align-items: center; gap: .9rem; margin: .6rem 0 1rem; } .merkz span a { text-decoration: underline; }
+.merken { display: inline-flex; align-items: center; gap: .5rem; min-height: 2.75rem; padding: 0 1.1rem 0 .8rem; border: 1px solid #8d897e; border-radius: 1.4rem; background: none; color: inherit; font: 600 .95rem var(--font); cursor: pointer; } .merken svg { width: 1.3rem; height: 1.3rem; fill: none; stroke: var(--rot); stroke-width: 1.9; stroke-linejoin: round; } .merken[aria-pressed=true] svg { fill: var(--rot); }
+.k-meldung { background: #fff; border-left: 4px solid var(--rot); padding: .9rem 1.1rem; margin: 0; border-radius: .25rem .75rem .75rem .25rem; }
+.k-reihe { display: grid; gap: .65rem; } .k-sicher { margin-top: 1rem; background: #fff; border-radius: .9rem; padding: 1.1rem; } .k-sicher p { margin: 0 0 1rem; }
+.gem li { display: flex; align-items: center; gap: .5rem; } .gem li a { flex: 1; } .gem .weg { border: 0; background: none; color: var(--grau); min-height: 2.75rem; padding: 0 .2rem; font: 550 .9rem var(--font); text-decoration: underline; text-underline-offset: .2em; cursor: pointer; }
+.neu #konto { padding: 1.5rem 1.25rem; } #konto a:not(.knopf) { color: inherit; text-decoration: underline; } #z-hinweis a { text-decoration: underline; }
+@media (min-width: 56.01rem) { .neu #konto { padding: 2.6rem; } #konto .knopf { justify-self: start; min-width: 18rem; } .k-reihe { grid-template-columns: repeat(3, 1fr); } }

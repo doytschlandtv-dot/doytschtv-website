@@ -1,0 +1,11 @@
+{
+  // TESTFASSUNG der Anmeldung. Eigener Worker mit eigener Datenbank, getrennt von doytschtv.de.
+  // Diese Datei liegt absichtlich nicht im Hauptordner, damit der Bau der echten Website sie nicht benutzt.
+  "name": "doytschtv-konto-test",
+  "main": "konto.js",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "..", "binding": "ASSETS", "run_worker_first": ["/api/*"] },
+  "d1_databases": [{ "binding": "DB", "database_name": "doytschtv-konto-test", "database_id": "dc81e1fe-f030-423e-a9fa-98f48da78036", "migrations_dir": "migrations" }],
+  "triggers": { "crons": ["23 3 * * *"] }
+  // GOOGLE_CLIENT_ID und GOOGLE_CLIENT_SECRET nur im Cloudflare-Dashboard als "Secret" eintragen, nie hier.
+}

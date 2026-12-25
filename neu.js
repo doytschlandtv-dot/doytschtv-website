@@ -5,6 +5,7 @@
   function el(t, c, x) { var n = document.createElement(t); if (c) n.className = c; if (x != null) n.textContent = x; return n; }
   function lies(k, d) { try { var v = JSON.parse(localStorage.getItem(k)); return v == null ? d : v; } catch (e) { return d; } }
   function merke(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+  function melde(a, v) { if (window.DTVKonto) window.DTVKonto.melde(a, v); }  /* nur angemeldet: Abgleich mit dem Konto */
   function tag(d) { return new Intl.DateTimeFormat("en-CA", { timeZone: TZ, year: "numeric", month: "2-digit", day: "2-digit" }).format(d || new Date()); }
   var HEUTE = tag(), RUHIG = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth";
   function abstand(iso) { var n = Math.round((Date.parse(iso + "T12:00:00Z") - Date.parse(HEUTE + "T12:00:00Z")) / 864e5); return n === 0 ? "heute" : n === 1 ? "morgen" : "in " + n + " Tagen"; }
@@ -67,7 +68,7 @@
     if (!a) {
       box.appendChild(el("p", null, "Tipp zuerst, dann siehst du die Antwort mit Quelle."));
       var z2 = el("div", "zwei");
-      ["Ja", "Nein"].forEach(function (x) { var b = el("button", "knopf hell", x); b.type = "button"; b.addEventListener("click", function () { ant = lies(KF, {}); ant[f.id] = x; merke(KF, ant); a = x; loese(); box.querySelector("[tabindex]").focus({ preventScroll: true }); }); z2.appendChild(b); });
+      ["Ja", "Nein"].forEach(function (x) { var b = el("button", "knopf hell", x); b.type = "button"; b.addEventListener("click", function () { ant = lies(KF, {}); ant[f.id] = x; merke(KF, ant); var nn = {}; nn[f.id] = x; melde("fragen", nn); a = x; loese(); box.querySelector("[tabindex]").focus({ preventScroll: true }); }); z2.appendChild(b); });
       box.appendChild(z2);
     } else loese();
     function loese() {
@@ -82,7 +83,8 @@
     var ant0 = lies(KF, {}), offen = F.filter(function (f) { return !ant0[f.id]; })[0];
     $("stimmt").hidden = false; frage($("frage"), offen || F[Math.floor(Date.parse(HEUTE) / 864e5) % F.length]);
   }
-  if ($("fragen")) { if (!F.length) $("fragen").textContent = "Gerade gibt es keine offene Frage."; F.forEach(function (f) { var b = el("div", "frage"); $("fragen").appendChild(b); frage(b, f); }); }
+  if ($("fragen")) { if (!F.length) $("fragen").textContent = "Gerade gibt es keine offene Frage."; F.forEach(function (f) { var b = el("div", "frage"); $("fragen").appendChild(b); frage(b, f); });
+    document.addEventListener("dtv-daten", function () { var a = lies(KF, {}); F.forEach(function (f, i) { if (a[f.id]) frage($("fragen").children[i], f); }); }); }
 
   /* Mehr: Suche */
   var such = $("such");
@@ -118,8 +120,9 @@
         var b = el("button", null, "In meinen Kalender"); b.type = "button"; b.setAttribute("aria-label", t.titel + ": in meinen Kalender"); b.addEventListener("click", function () { kalender(t); }); i.appendChild(b); h.appendChild(i);
       });
     };
-    Z.themen.forEach(function (t) { var b = el("button", null, t[1]); b.type = "button"; b.setAttribute("aria-pressed", wahl.indexOf(t[0]) >= 0); b.addEventListener("click", function () { var i = wahl.indexOf(t[0]); if (i < 0) wahl.push(t[0]); else wahl.splice(i, 1); b.setAttribute("aria-pressed", i < 0); merke("dtv-zettel", wahl); liste(); }); $("alltag").appendChild(b); });
+    Z.themen.forEach(function (t) { var b = el("button", null, t[1]); b.type = "button"; b.setAttribute("aria-pressed", wahl.indexOf(t[0]) >= 0); b.addEventListener("click", function () { var i = wahl.indexOf(t[0]); if (i < 0) wahl.push(t[0]); else wahl.splice(i, 1); b.setAttribute("aria-pressed", i < 0); merke("dtv-zettel", wahl); melde("zettel", wahl); liste(); }); b.dataset.id = t[0]; $("alltag").appendChild(b); });
     liste();
+    document.addEventListener("dtv-daten", function () { wahl = lies("dtv-zettel", []); Array.prototype.forEach.call($("alltag").children, function (b) { b.setAttribute("aria-pressed", wahl.indexOf(b.dataset.id) >= 0); }); liste(); });
     var g = function (n) { return Math.round(n).toLocaleString("de-DE"); }, c2 = function (n) { return n.toLocaleString("de-DE", { minimumFractionDigits: 2, maximumFractionDigits: 2 }); }, R = [
       { n: "Mindestlohn", min: 1, max: 40, st: 1, w: 20, l: function (v) { return "Ich arbeite " + v + (v === 1 ? " Stunde" : " Stunden") + " pro Woche"; }, k: "Dein Plus im Monat ab Januar 2027, brutto", o: function (v) { return [c2(v * 52 / 12 * 0.7) + " €", "Neu: " + c2(v * 52 / 12 * 14.6) + " € statt " + c2(v * 52 / 12 * 13.9) + " €"]; }, q: "Rechnung: Stunden × 52 ÷ 12 × 14,60 statt 13,90 Euro, gerundet. Gilt, wenn du bisher genau den Mindestlohn bekommst." },
       { n: "Strom", min: 500, max: 8000, st: 100, w: 3000, l: function (v) { return "Ich verbrauche " + g(v) + " Kilowattstunden im Jahr"; }, k: "Weniger Stromsteuer im Jahr 2027", o: function (v) { return [g(v * 0.0232) + " €", "Wenn dein Anbieter die Senkung voll weitergibt"]; }, q: "Rechnung: Kilowattstunden × 2,32 Cent, inklusive Mehrwertsteuer. Zunächst nur für 2027." }

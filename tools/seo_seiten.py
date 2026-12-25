@@ -52,7 +52,7 @@ def page(url, title, desc, img, ld_type, body, datum, active, section=None, keyw
 <script type="application/ld+json">{json.dumps(ld,ensure_ascii=False)}</script>
 <link rel="stylesheet" href="/fonts.css"><link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/briefing.css"><link rel="stylesheet" href="/neu.css">
 <style>:root{{color-scheme:light}}body{{margin:0}}</style><link rel="icon" type="image/png" href="/favicon.png"><link rel="manifest" href="/manifest.webmanifest"><script src="/app.js" defer></script></head><body>
-{nav(active)}<main><div class="wrap"><article class="kol">{body}</article></div></main>{FOOT}{"<script src=/karussell.js></script><script src=/folien.js></script>" if "fo-band" in body else ""}</body></html>
+{nav(active)}<main><div class="wrap"><article class="kol">{body}</article></div></main>{FOOT}<script src=/konto.js></script>{"<script src=/karussell.js></script><script src=/folien.js></script>" if "fo-band" in body else ""}</body></html>
 '''
 def paras(ts): return "".join(f"<p>{e(t)}</p>" for t in ts)
 def quellen(qs):
