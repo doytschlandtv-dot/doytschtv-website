@@ -71,9 +71,14 @@ def satz(k):
         return t[:m.end()] if m.end() <= 120 else ""
     return ""
 
+def kurzwort(kicker, sonst, i=0):
+    """Rubrik aus der Oberzeile ("Wohnen · Eigentum"); zu lange Oberzeilen passen nicht unter Ring und Kachel."""
+    w = (kicker or "").split(" · ")[i].strip()
+    return w if 0 < len(w) <= 18 else sonst
+
 def kachel(datum, k, NW, art=""):
     img, nw = titelbild(k, NW); ki = "KI-" in nw
-    ressort = (k["slides"][0].get("kicker") or "Nachrichten").split(" · ")[0]
+    ressort = kurzwort(k["slides"][0].get("kicker"), "Nachrichten")
     foto = f'<span class="foto{" karte" if img and not img.startswith("start/") else ""}"><img src="{e(img)}" alt="" {"fetchpriority=high" if art else "loading=lazy"}>' + ('<i class="ki">KI-Bild</i>' if ki else "") + "</span>" if img else '<span class="foto leer" aria-hidden="true"><i>D</i></span>'
     vor = f'<span class="vor">{e(satz(k))}</span>' if art and satz(k) else ""
     nw_ = f'<small>{e(nw.split(", Wikimedia")[0].split(" · Statistisches")[0])}</small>' if nw and not ki else ""
@@ -97,7 +102,7 @@ def start(B, K, E, D, T):
     (ROOT/"storys-heute.js").write_text("/* Von tools/startseite.py geschrieben, nicht von Hand ändern. */\nwindow.BRIEFINGS = " + json.dumps([{"datum": tag["datum"], "storys": storys}], ensure_ascii=False) + ";\n", encoding="utf-8")
     ringe = ""
     for i, s in enumerate(storys):
-        b = s.get("bild") or {}; name = "Heute" if i == 0 else (s.get("kicker") or s.get("label") or "Story").split(" · ")[-1]
+        b = s.get("bild") or {}; name = "Heute" if i == 0 else kurzwort(s.get("kicker"), "Neu", -1)
         inn = f'<img src="{e(ausschnitt(b["url"]) if not b.get("karte") else b["url"])}" alt="">' if b.get("url") and (ROOT/b["url"]).exists() else "<b>D</b>"
         ringe += f'<button type="button" data-story="{i}" aria-label="Story ansehen: {e(s.get("titel", name))}"><i>{inn}</i>{e(name)}</button>'
     kurz = "".join(f'<a href="{e(x["u"])}" data-z="{e(x["z"])}" target="_blank" rel="noopener"><small>{e(x["q"])}</small><b>{e(x["t"])}</b></a>' for x in sorted(T.get("items", []), key=lambda x: x["z"], reverse=True))

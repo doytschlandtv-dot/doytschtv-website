@@ -54,7 +54,7 @@ footer a { display: inline-block; padding: .55rem 0; margin-right: .9rem; text-d
 .held .foto img { height: 68%; }
 .held .foto::after { content: ""; position: absolute; inset: 0; background: linear-gradient(transparent 30%, #0a0a0a 67%); }
 .held .wort { position: absolute; inset: auto 0 0; padding: 1.25rem; gap: .45rem; }
-.held .res { color: #ff7a73; } .held b { font-size: clamp(1.95rem, 8.4vw, 2.9rem); line-height: 1.06; font-weight: 800; } .held .vor { color: #dedbd3; } .neu .held small { color: #c9c6be; }
+.held .res { color: #ff7a73; } .held b { hyphens: manual; font-size: clamp(1.95rem, 8.4vw, 2.9rem); line-height: 1.06; font-weight: 800; } .held .vor { color: #dedbd3; } .neu .held small { color: #c9c6be; }
 .neu .kurz { border-block: 1px solid var(--linie); padding: .9rem 0 .4rem; }
 .kurz .reihe { margin: 0 0 .3rem; } .kurz h2 { font-size: 1.25rem; flex: 1; } .kurz p.reihe { margin: .5rem 0 0; }
 .zaehl { color: var(--grau); font-size: .9rem; }
