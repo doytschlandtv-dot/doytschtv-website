@@ -119,6 +119,93 @@ window.BRIEFINGS = [
       ]
      }
     ]
+   },
+   {
+    "zusatz": true,
+    "thema": "Dein Rezept: Ab Januar zahlst du bis zu 15 Euro",
+    "caption": "Ab 1. Januar 2027 steigt die Zuzahlung für gesetzlich Versicherte. Für Medikamente auf Rezept zahlst du 10 Prozent des Preises, mindestens 7,50 Euro und höchstens 15 Euro pro Packung. Bisher waren es 5 bis 10 Euro. Kostet das Mittel weniger als 7,50 Euro, zahlst du nur den Preis. Im Krankenhaus werden 15 statt 10 Euro am Tag fällig, höchstens für 28 Tage im Jahr.\n\nDu hast schon ein Rezept für ein Medikament? Hol es bis 31. Dezember in der Apotheke ab, dann gilt der alte Betrag. Wann das Rezept ausgestellt wurde, ist egal. Bei Physiotherapie zählt der erste Behandlungstag. Bei Hilfsmitteln wie Diabetesbedarf können andere Regeln gelten, frag deine Kasse.\n\nDeine Grenze: 2 Prozent des Bruttoeinkommens im Haushalt pro Jahr, bei schwerer chronischer Krankheit 1 Prozent. Für Partner und Kinder werden vorher Freibeträge abgezogen. Sammle deine Quittungen und beantrage die Befreiung bei deiner Krankenkasse, für jedes Jahr neu.\n\nAuch für Eltern wichtig: Beim Kinderkrankengeld gelten ab Januar 10 statt 15 Arbeitstage pro Kind und Elternteil, für Alleinerziehende 20.\n\nSchick das jemandem, der regelmäßig Medikamente braucht. Folge uns: Wir erklären regelmäßig, was sich für dich ändert. Quellen auf unserer Website, Link in der Bio.",
+    "hashtags": "#doytschlandtv #zuzahlung #krankenkasse #medikamente #zahnersatz",
+    "slides": [
+     {
+      "typ": "cover",
+      "titel": "Dein Rezept: Ab Januar zahlst du bis zu 15 Euro",
+      "kicker": "Für gesetzlich Versicherte",
+      "bild": {
+       "url": "cover-zuzahlung-2026-12-25.jpg"
+      }
+     },
+     {
+      "typ": "betrifft",
+      "label": "Für gesetzlich Versicherte",
+      "titel": "Das zahlst du selbst.",
+      "punkte": [
+       {
+        "kopf": "Medikament: 7,50 bis 15 Euro",
+        "text": "Pro Packung, je nach Preis. Bisher waren es 5 bis 10 Euro."
+       },
+       {
+        "kopf": "Krankenhaus: 15 Euro am Tag",
+        "text": "Bisher 10 Euro."
+       },
+       {
+        "kopf": "Physiotherapie: 15 Euro",
+        "text": "Pro Rezept, bisher 10 Euro. Dazu kommen 10 Prozent der Kosten."
+       }
+      ],
+      "quelle": "§ 61 SGB V, Bundesgesetzblatt 2026 I Nr. 228; AOK, 22.12.2026"
+     },
+     {
+      "typ": "zahl",
+      "label": "Ein Rechenbeispiel",
+      "zahl": "90 Euro",
+      "text": "mehr im Jahr: bei drei Medikamenten im Monat für je 25 Euro. Ohne Befreiung zahlst du 270 statt 180 Euro.",
+      "quelle": "Eigene Rechnung nach § 61 SGB V: 36 Packungen mal 7,50 Euro statt 5 Euro"
+     },
+     {
+      "typ": "cover",
+      "titel": "Medikament bis 31. Dezember abgeholt: Es gilt der alte Betrag",
+      "kicker": "Rezept schon da?",
+      "bild": {
+       "url": "cover-zuzahlung-stichtag-2026-12-25.jpg"
+      }
+     },
+     {
+      "typ": "betrifft",
+      "label": "So zahlst du nicht zu viel",
+      "titel": "Es gibt eine Obergrenze.",
+      "punkte": [
+       {
+        "kopf": "2 Prozent vom Einkommen",
+        "text": "Brutto, pro Haushalt und Jahr. Bei schwerer chronischer Krankheit 1 Prozent."
+       },
+       {
+        "kopf": "Befreiung beantragen",
+        "text": "Bei der Krankenkasse, jedes Jahr neu."
+       },
+       {
+        "kopf": "Kinder unter 18",
+        "text": "Keine Zuzahlung für Medikamente."
+       }
+      ],
+      "quelle": "Bundesregierung, 22.12.2026; Verbraucherzentrale; § 31 SGB V"
+     },
+     {
+      "typ": "vergleich",
+      "labelA": "Zahnersatz: bisher",
+      "behauptung": "Die Kasse zahlt 60 Prozent der Standardlösung, mit Bonusheft bis zu 75 Prozent.",
+      "labelB": "Ab 1. Januar",
+      "fakt": "50 Prozent, mit Bonusheft bis zu 65. Vorher bewilligt? Dann gilt der alte Satz.",
+      "quelle": "§ 55 SGB V, Bundesgesetzblatt 2026 I Nr. 228; Gemeinsamer Bundesausschuss, 18.12.2026"
+     },
+     {
+      "typ": "cta",
+      "frage": "Kanntest du die Obergrenze?",
+      "zeilen": [
+       "Schick das jemandem, der oft Rezepte hat.",
+       "Folge uns: Wir erklären, was sich ändert."
+      ]
+     }
+    ]
    }
   ],
   "storys": [
@@ -162,6 +249,27 @@ window.BRIEFINGS = [
     "bild": {
      "url": "bild-strassenbeitrag-2026-12-25.jpg",
      "hinweis": "Illustration, KI-generiert, kein Foto"
+    }
+   },
+   {
+    "zusatz": true,
+    "art": "nachricht",
+    "band": "Erklärt",
+    "kicker": "Für gesetzlich Versicherte",
+    "titel": "Dein Rezept: Ab Januar zahlst du bis zu 15 Euro",
+    "rot": "15 Euro",
+    "text": "Pro Packung, bisher höchstens 10 Euro. Bis 31. Dezember abgeholt, gilt der alte Betrag. Mehr im Karussell, Link in der Bio.",
+    "quelle": "Bundesgesetzblatt 2026 I Nr. 228; LAV · Mit KI erstellt",
+    "theme": "dark",
+    "bild": {
+     "url": "bild-zuzahlung-2026-12-25.jpg",
+     "karte": true,
+     "fokus": 0.5,
+     "unter": "Quelle: Bundesgesetzblatt 2026 I Nr. 228; LAV · Mit KI erstellt",
+     "urheber": "Rhoda Baer, National Cancer Institute",
+     "lizenz": "gemeinfrei",
+     "quelle": "Wikimedia Commons",
+     "seite": "https://commons.wikimedia.org/wiki/File:Man_consults_with_pharmacist.jpg"
     }
    }
   ]
@@ -207,7 +315,8 @@ window.BRIEFINGS = [
     "Pakistan: Bei einem Selbstmordanschlag auf eine Trauergesellschaft in Bara im Distrikt Khyber im Nordwesten des Landes sind nach offiziellen Angaben mindestens 27 Menschen getötet worden, mehrere Dutzend wurden verletzt, bei einigen ist der Zustand kritisch. Laut Rettungsdiensten zündete ein Attentäter seine Sprengstoffweste. Bislang hat sich niemand zu der Tat bekannt; die pakistanischen Taliban wiesen eine Beteiligung zurück. Präsident Zardari verurteilte den Anschlag, Premierminister Sharif ordnete laut Radio Pakistan eine Untersuchung an. Die Ermittlungen laufen, die Zahl der Opfer kann sich noch ändern (ZDFheute, 24.12.2026).",
     "Krankengeld: Krankenkassen dürfen Versicherte, die Krankengeld beziehen, bisher nur mit Einwilligung aktiv beraten. Ab dem 1. Januar 2027 sollen sie diese Versicherten laut ZDFheute auch ohne Zustimmung kontaktieren dürfen; wer das nicht will, muss widersprechen. Die Regelung ist Teil des Gesetzes zur Stabilisierung der Beitragssätze in der gesetzlichen Krankenversicherung. Der Vorsitzende des Hausärzteverbands, Markus Blumenthal-Beier, berichtet von Patienten, die von ihrer Kasse angerufen und teils unter Druck gesetzt worden seien, und erwartet mehr davon; er fordert ein Verbot telefonischer Kontakte. Die Vorsitzende des Sozialverbands Deutschland, Michaela Engelmeier, kritisiert einen Generalverdacht gegen länger Erkrankte. Eine Stellungnahme der Kassen gibt der Artikel nicht wieder. Unsere Einordnung: Wer krank ist, braucht Unterstützung statt Druck; ob Anrufe nötig sind, sollte anhand der berichteten Praxisfälle geprüft werden (ZDFheute, 24.12.2026).",
     "Morgen: Freitag, 25. Dezember, ist der erste Weihnachtsfeiertag; laut dpa-AFX bleiben die meisten Börsen weltweit geschlossen, als einziger Wirtschaftstermin stehen die Verbraucherpreise für Tokio um 00:30 Uhr im Kalender. In der Türkei soll laut ZDFheute-Newsticker am Freitag ein neues Verfahren gegen Ekrem Imamoglu beginnen; die Staatsanwaltschaft fordert demnach bis zu sieben Jahre Haft wegen unrechtmäßiger Weitergabe von Daten. Für Imamoglu gilt die Unschuldsvermutung (dpa-AFX TAGESVORSCHAU, 24.12.2026; ZDFheute-Newsticker, 24.12.2026).",
-    "Das war der Tagesrückblick. Zu jedem Thema gibt es ein Karussell auf Instagram und TikTok und die ausführliche Fassung auf unserer Website. Einen guten Abend wünscht dir DoytschlandTv."
+    "Das war der Tagesrückblick. Einen guten Abend wünscht dir DoytschlandTv.",
+    "Korrektur vom 25. Dezember: Zuerst stand hier, zu jedem Thema gebe es ein Karussell auf Instagram und TikTok. Das war falsch."
    ],
    "quellen": [
     {
