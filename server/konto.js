@@ -26,7 +26,7 @@ async function wer(req, env) {
 const daten = (k) => ({ zettel: lese(k.zettel, []), fragen: lese(k.fragen, {}), gemerkt: lese(k.gemerkt, {}) });
 
 async function anmelden(url, env) {
-  if (!env.GOOGLE_CLIENT_ID || !env.GOOGLE_CLIENT_SECRET) return weiter("/konto.html?fehler=einrichtung");
+  if (!env.GOOGLE_CLIENT_ID || !env.GOOGLE_CLIENT_SECRET) return weiter("/konto.html?fehler=einrichtung&fehlt=" + ["GOOGLE_CLIENT_ID", "GOOGLE_CLIENT_SECRET"].filter((n) => !env[n]).join("+"));  // nur die Namen, nie Werte
   const state = zufall(), nonce = zufall(), ver = zufall();
   const p = new URLSearchParams({ client_id: env.GOOGLE_CLIENT_ID, redirect_uri: url.origin + "/api/anmelden/zurueck", response_type: "code", scope: "openid email", state, nonce, code_challenge: await sha(ver), code_challenge_method: "S256", prompt: "select_account" });
   return weiter((env.TEST_AUTH || AUTH) + "?" + p, keks(LOGIN, [state, nonce, ver, encodeURIComponent(ziel(url.searchParams.get("zurueck")))].join("."), 600));
