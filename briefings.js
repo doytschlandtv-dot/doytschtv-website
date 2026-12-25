@@ -24,7 +24,95 @@ window.BRIEFINGS = [
    ]
   },
   "abend": null,
-  "karussells": [],
+  "karussells": [
+   {
+    "zusatz": true,
+    "thema": "Dein Rezept: Ab Januar zahlst du bis zu 15 Euro",
+    "caption": "Ab 1. Januar 2027 steigt die Zuzahlung für gesetzlich Versicherte. Für Medikamente auf Rezept zahlst du 10 Prozent des Preises, mindestens 7,50 Euro und höchstens 15 Euro pro Packung. Bisher waren es 5 bis 10 Euro. Kostet das Mittel weniger als 7,50 Euro, zahlst du nur den Preis. Im Krankenhaus werden 15 statt 10 Euro am Tag fällig, höchstens für 28 Tage im Jahr.\n\nDu hast schon ein Rezept? In der Apotheke zählt der Tag, an dem du es einlöst, nicht der Tag, an dem es ausgestellt wurde. Bis 31. Dezember gilt der alte Betrag.\n\nDeine Grenze: 2 Prozent des Bruttoeinkommens im Haushalt pro Jahr, bei schwerer chronischer Krankheit 1 Prozent. Für Partner und Kinder werden vorher Freibeträge abgezogen. Sammle deine Quittungen und beantrage die Befreiung bei deiner Krankenkasse, für jedes Jahr neu.\n\nAuch für Eltern wichtig: Beim Kinderkrankengeld gelten ab Januar 10 statt 15 Arbeitstage pro Kind und Elternteil, für Alleinerziehende 20.\n\nSchick das jemandem, der regelmäßig Medikamente braucht. Folge uns: Wir erklären regelmäßig, was sich für dich ändert. Quellen auf unserer Website, Link in der Bio. Mit KI erstellt und automatisch veröffentlicht.",
+    "hashtags": "#doytschlandtv #zuzahlung #krankenkasse #medikamente #zahnersatz",
+    "slides": [
+     {
+      "typ": "cover",
+      "titel": "Dein Rezept: Ab Januar zahlst du bis zu 15 Euro",
+      "kicker": "Gesundheit · Geld",
+      "bild": {
+       "url": "cover-zuzahlung-2026-12-25.jpg"
+      }
+     },
+     {
+      "typ": "betrifft",
+      "label": "Für gesetzlich Versicherte",
+      "titel": "Das zahlst du selbst.",
+      "punkte": [
+       {
+        "kopf": "Medikament: 7,50 bis 15 Euro",
+        "text": "Pro Packung, bisher 5 bis 10 Euro."
+       },
+       {
+        "kopf": "Krankenhaus: 15 Euro am Tag",
+        "text": "Bisher 10 Euro."
+       },
+       {
+        "kopf": "Physiotherapie: 15 Euro",
+        "text": "Je Verordnung, bisher 10 Euro. Dazu kommen 10 Prozent der Kosten."
+       }
+      ],
+      "quelle": "§ 61 SGB V, Bundesgesetzblatt 2026 I Nr. 228; AOK, 22.12.2026"
+     },
+     {
+      "typ": "zahl",
+      "label": "Ein Rechenbeispiel",
+      "zahl": "90 Euro",
+      "text": "mehr im Jahr: bei drei Medikamenten im Monat für je 25 Euro. Ohne Befreiung zahlst du 270 statt 180 Euro.",
+      "quelle": "Eigene Rechnung nach § 61 SGB V: 36 Packungen mal 7,50 Euro statt 5 Euro"
+     },
+     {
+      "typ": "cover",
+      "titel": "Bis 31. Dezember eingelöst: Es gilt der alte Betrag",
+      "kicker": "Rezept schon da?",
+      "bild": {
+       "url": "cover-zuzahlung-stichtag-2026-12-25.jpg"
+      }
+     },
+     {
+      "typ": "betrifft",
+      "label": "So zahlst du nicht zu viel",
+      "titel": "Es gibt eine Obergrenze.",
+      "punkte": [
+       {
+        "kopf": "2 Prozent vom Einkommen",
+        "text": "Brutto, pro Haushalt und Jahr. Bei schwerer chronischer Krankheit 1 Prozent."
+       },
+       {
+        "kopf": "Befreiung beantragen",
+        "text": "Bei der Krankenkasse, jedes Jahr neu."
+       },
+       {
+        "kopf": "Kinder unter 18",
+        "text": "Keine Zuzahlung für Medikamente."
+       }
+      ],
+      "quelle": "Bundesregierung, 22.12.2026; Verbraucherzentrale; § 31 SGB V"
+     },
+     {
+      "typ": "vergleich",
+      "labelA": "Zahnersatz: bisher",
+      "behauptung": "Die Kasse zahlt 60 Prozent der Standardlösung, mit Bonusheft bis zu 75 Prozent.",
+      "labelB": "Ab 1. Januar",
+      "fakt": "50 Prozent, mit Bonusheft bis zu 65. Vorher bewilligt? Dann gilt der alte Satz.",
+      "quelle": "§ 55 SGB V, Bundesgesetzblatt 2026 I Nr. 228; Gemeinsamer Bundesausschuss, 18.12.2026"
+     },
+     {
+      "typ": "cta",
+      "frage": "Was ändert sich für dich?",
+      "zeilen": [
+       "Schick das jemandem mit Rezept.",
+       "Folge uns: Wir erklären, was sich ändert."
+      ]
+     }
+    ]
+   }
+  ],
   "storys": [
    {
     "zusatz": true,
@@ -52,6 +140,27 @@ window.BRIEFINGS = [
      }
     ],
     "quelle": "t-online/dpa, nau.ch, infranken.de, 24.12.2026 · Mit KI erstellt"
+   },
+   {
+    "zusatz": true,
+    "art": "nachricht",
+    "band": "Erklärt",
+    "kicker": "Gesundheit · Geld",
+    "titel": "Dein Rezept: Ab Januar zahlst du bis zu 15 Euro",
+    "rot": "15 Euro",
+    "text": "Pro Packung, bisher höchstens 10 Euro. Bis 31. Dezember eingelöst gilt der alte Betrag. Mehr im Karussell, Link in der Bio.",
+    "quelle": "Bundesgesetzblatt 2026 I Nr. 228; LAV · Mit KI erstellt",
+    "theme": "dark",
+    "bild": {
+     "url": "bild-zuzahlung-2026-12-25.jpg",
+     "karte": true,
+     "fokus": 0.5,
+     "unter": "Quelle: Bundesgesetzblatt 2026 I Nr. 228; LAV · Mit KI erstellt",
+     "urheber": "Rhoda Baer, National Cancer Institute",
+     "lizenz": "gemeinfrei",
+     "quelle": "Wikimedia Commons",
+     "seite": "https://commons.wikimedia.org/wiki/File:Man_consults_with_pharmacist.jpg"
+    }
    }
   ]
  },
