@@ -24,7 +24,103 @@ window.BRIEFINGS = [
    ]
   },
   "abend": null,
-  "karussells": [],
+  "karussells": [
+   {
+    "zusatz": true,
+    "thema": "Neue Straße vor der Tür: Wann musst du zahlen?",
+    "caption": "Vor deinem Haus wird gebaut? Dann kommt es auf ein Wort an: erster Bau oder Erneuerung.\n\nErster Bau: Wird eine Straße zum ersten Mal fertiggestellt, zahlen die Eigentümer in der Regel einen Erschließungsbeitrag. Das gilt in ganz Deutschland. Die Gemeinde trägt in der Regel mindestens 10 Prozent der anrechenbaren Kosten, in Baden-Württemberg 5 Prozent.\n\nErneuerung: Wird eine vorhandene Straße grundlegend erneuert oder verbessert, geht es um den Straßenausbaubeitrag. Er hängt von deinem Bundesland ab.\nKein Beitrag: Baden-Württemberg, Bayern, Berlin, Brandenburg, Hamburg, Mecklenburg-Vorpommern, Nordrhein-Westfalen, Sachsen-Anhalt, Thüringen. Für ältere Baustellen kann es Ausnahmen geben.\nDie Gemeinde entscheidet: Bremen, Hessen, Niedersachsen, Saarland, Sachsen, Schleswig-Holstein.\nPflicht: Rheinland-Pfalz. Dort soll der Beitrag schrittweise bis 2030 wegfallen.\n\nDu wohnst zur Miete? Ein Beitrag für den Straßenbau gehört in der Regel nicht in deine Nebenkostenabrechnung.\n\nEinen Bescheid solltest du schnell prüfen, die Frist steht meist am Ende des Schreibens. Das hier ist keine Rechtsberatung. Schick das jemandem mit eigenem Haus. Folge uns: Wir erklären, was du zahlst. Quellen auf unserer Website, Link in der Bio.",
+    "hashtags": "#doytschlandtv #strassenausbaubeitrag #eigenheim #hausbesitzer #kommune",
+    "slides": [
+     {
+      "typ": "cover",
+      "titel": "Neue Straße vor der Tür: Wann musst du zahlen?",
+      "kicker": "Wohnen · Eigentum",
+      "bild": {
+       "url": "cover-strassenbeitrag-2026-12-25.jpg"
+      }
+     },
+     {
+      "typ": "betrifft",
+      "label": "Zwei Beiträge, zwei Regeln",
+      "titel": "Zum ersten Mal gebaut oder erneuert?",
+      "punkte": [
+       {
+        "kopf": "Erster Bau",
+        "text": "Erschließungsbeitrag: Eigentümer zahlen in der Regel mit, in jedem Bundesland."
+       },
+       {
+        "kopf": "Erneuerung",
+        "text": "Straßenausbaubeitrag: Es kommt auf dein Bundesland an."
+       },
+       {
+        "kopf": "Kleine Reparatur",
+        "text": "Schlagloch geflickt? Das zahlt die Gemeinde."
+       }
+      ],
+      "quelle": "§§ 127, 128 Baugesetzbuch; Bund der Steuerzahler, Oktober 2026"
+     },
+     {
+      "typ": "zahl",
+      "label": "Der erste Bau",
+      "zahl": "90 %",
+      "text": "der anrechenbaren Kosten zahlen Eigentümer höchstens. Mindestens 10 Prozent trägt die Gemeinde. Ausnahme Baden-Württemberg: Dort sind es 95 und 5 Prozent.",
+      "quelle": "§ 129 Baugesetzbuch; § 23 Kommunalabgabengesetz Baden-Württemberg"
+     },
+     {
+      "typ": "hook",
+      "kicker": "Die Erneuerung",
+      "titel": "Zahlst du mit? In 9 Ländern: nein.",
+      "rot": "nein",
+      "bild": {
+       "url": "grafik-strassenbeitrag-laender-2026-12-25.jpg",
+       "unter": "Bund der Steuerzahler, Oktober 2026 · Ausnahmen für ältere Baustellen möglich"
+      }
+     },
+     {
+      "typ": "fakten",
+      "label": "Sonderfall Rheinland-Pfalz",
+      "titel": "Die Pflicht soll wegfallen",
+      "text": "Noch müssen Gemeinden dort Beiträge erheben, meist wiederkehrende. Ab Oktober 2027 sollen sie selbst entscheiden, ab 2030 soll der Beitrag enden. Das gilt für neue Aufträge. Das Gesetz muss dafür noch geändert werden.",
+      "quelle": "Innenministerium Rheinland-Pfalz, 14.12.2026; § 10a Kommunalabgabengesetz Rheinland-Pfalz"
+     },
+     {
+      "typ": "betrifft",
+      "label": "Bescheid im Briefkasten",
+      "titel": "Was du jetzt tun kannst",
+      "punkte": [
+       {
+        "kopf": "Frist prüfen",
+        "text": "Meist hast du einen Monat für Widerspruch oder Klage."
+       },
+       {
+        "kopf": "Trotzdem zahlen",
+        "text": "Widerspruch oder Klage stoppen die Zahlung in der Regel nicht."
+       },
+       {
+        "kopf": "Zu viel auf einmal?",
+        "text": "Frag früh nach Raten, am besten bevor die Zahlung fällig ist."
+       }
+      ],
+      "quelle": "§§ 70, 74, 80 Verwaltungsgerichtsordnung; § 135 Baugesetzbuch; Abgabengesetze der Länder"
+     },
+     {
+      "typ": "einordnung",
+      "label": "Beide Seiten",
+      "titel": "Ist der Ausbaubeitrag fair?",
+      "text": "Dafür: Der Beitrag ist zulässig, weil die Straße den Grundstücken daran einen besonderen Vorteil bringt, sagt das Bundesverwaltungsgericht. Dagegen: Bescheide können fünf- oder sechsstellig sein, und Eigentümer entscheiden kaum mit, kritisiert der Bund der Steuerzahler.",
+      "quelle": "BVerwG, 21.6.2018, 9 C 2.17; Bund der Steuerzahler Niedersachsen, Oktober 2026"
+     },
+     {
+      "typ": "cta",
+      "frage": "Wer soll die neue Straße bezahlen?",
+      "zeilen": [
+       "Schick das jemandem mit eigenem Haus.",
+       "Folge uns: Wir erklären, was du zahlst."
+      ]
+     }
+    ]
+   }
+  ],
   "storys": [
    {
     "zusatz": true,
@@ -52,6 +148,21 @@ window.BRIEFINGS = [
      }
     ],
     "quelle": "t-online/dpa, nau.ch, infranken.de, 24.12.2026 · Mit KI erstellt"
+   },
+   {
+    "zusatz": true,
+    "art": "nachricht",
+    "band": "Erklärt",
+    "kicker": "Wohnen · Eigentum",
+    "titel": "Neue Straße: Wann zahlst du mit?",
+    "rot": "zahlst",
+    "text": "Erster Bau: Eigentümer zahlen in der Regel mit. Erneuerung: In 9 Ländern kein Beitrag, in 6 entscheidet die Gemeinde, in Rheinland-Pfalz ist er Pflicht.",
+    "quelle": "Baugesetzbuch; Bund der Steuerzahler, Oktober 2026",
+    "theme": "dark",
+    "bild": {
+     "url": "bild-strassenbeitrag-2026-12-25.jpg",
+     "hinweis": "Illustration, KI-generiert, kein Foto"
+    }
    }
   ]
  },
