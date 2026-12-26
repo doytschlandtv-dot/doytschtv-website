@@ -27,13 +27,13 @@ window.BRIEFINGS = [
   "karussells": [
    {
     "zusatz": true,
-    "thema": "Paket verschicken: Am Schalter bis zu 2 Euro teurer",
-    "caption": "Ab 1. Januar 2027 kosten DHL-Päckchen und -Pakete am Schalter mehr. Neu ist: Dieselbe Sendung kostet weniger, wenn du die Marke online oder in der Post & DHL App kaufst.\n\nInnerhalb Deutschlands, Schalter / online (bisher):\nPäckchen S: 5,19 / 4,49 Euro (4,19)\nPäckchen M: 5,79 / 5,19 Euro (5,19)\nPaket bis 2 Kilo: 6,79 / 6,19 Euro (6,19, gab es nur online)\nPaket bis 5 Kilo: 8,29 / 7,69 Euro (7,69)\nPaket bis 10 Kilo: 12,49 / 11,49 Euro (10,49)\nPaket bis 20 Kilo: 20,99 / 19,99 Euro (18,99)\n\nAchtung beim Gewicht: Päckchen dürfen nur noch 1 statt 2 Kilo wiegen, Päckchen S nur noch 5 statt 10 Zentimeter hoch sein. Dafür sind Sendungsverfolgung und 20 Euro Haftung dabei. Alles darüber ist ein Paket.\n\nDu hast noch gekaufte Marken? Sie gelten weiter, aber mit den neuen Maßen und Gewichten. Die Bundesnetzagentur hat die Preise vorläufig genehmigt.\n\nSchick es jemandem, der am Schalter zahlt. Folge uns: Wir erklären regelmäßig, was sich für dich ändert. Quellen auf unserer Website, Link in der Bio.\n\nMit KI erstellt und automatisch veröffentlicht.",
+    "thema": "Paket bis 10 Kilo: Am Schalter 2 Euro teurer",
+    "caption": "Ab 1. Januar 2027 kosten DHL-Päckchen und -Pakete am Schalter mehr. Neu ist: Dieselbe Sendung kostet weniger, wenn du die Marke online oder in der Post & DHL App kaufst.\n\nInnerhalb Deutschlands, Schalter / online (bisher):\nPäckchen S: 5,19 / 4,49 Euro (4,19)\nPäckchen M: 5,79 / 5,19 Euro (5,19)\nPaket bis 2 Kilo: 6,79 / 6,19 Euro (6,19, gab es nur online)\nPaket bis 5 Kilo: 8,29 / 7,69 Euro (7,69)\nPaket bis 10 Kilo: 12,49 / 11,49 Euro (10,49)\nPaket bis 20 Kilo: 20,99 / 19,99 Euro (18,99)\n\nAchtung beim Gewicht: Im Inland dürfen Päckchen nur noch 1 statt 2 Kilo wiegen, Päckchen S nur noch 5 statt 10 Zentimeter hoch sein. Dafür sind Sendungsverfolgung und 20 Euro Haftung dabei. Wiegt deine Sendung mehr als 1 Kilo, ist sie ein Paket. Ist sie nur höher als 5 Zentimeter, geht oft noch Päckchen M.\n\nDu hast noch gekaufte Marken? Sie gelten weiter, aber mit den neuen Maßen und Gewichten. Die Bundesnetzagentur hat die Preise vorläufig genehmigt.\n\nSchick es jemandem, der am Schalter zahlt. Folge uns: Wir erklären regelmäßig, was sich für dich ändert. Quellen auf unserer Website, Link in der Bio.",
     "hashtags": "#doytschlandtv #paket #dhl #porto #januar2027",
     "slides": [
      {
       "typ": "cover",
-      "titel": "Paket verschicken: Am Schalter bis zu 2 Euro teurer",
+      "titel": "Paket bis 10 Kilo: Am Schalter 2 Euro teurer",
       "kicker": "DHL · Inland ab 1. Januar",
       "bild": {
        "url": "cover-paketpreise-2026-12-26.jpg"
@@ -63,7 +63,7 @@ window.BRIEFINGS = [
       "typ": "zahl",
       "label": "Achtung beim Gewicht",
       "zahl": "2,60 Euro",
-      "text": "mehr für ein kleines Geschenk mit 1,5 Kilo am Schalter. Denn: Ein Päckchen darf nur noch 1 Kilo wiegen, bisher 2. Dein Geschenk wird zum Paket.",
+      "text": "mehr für ein kleines Geschenk mit 1,5 Kilo am Schalter. Denn: Im Inland darf ein Päckchen nur noch 1 Kilo wiegen, bisher 2. Dein Geschenk wird zum Paket.",
       "quelle": "Eigene Rechnung nach Deutsche Post: Paket bis 2 Kilo 6,79 Euro statt Päckchen S 4,19 Euro"
      },
      {
@@ -152,7 +152,7 @@ window.BRIEFINGS = [
     "art": "nachricht",
     "band": "Erklärt",
     "kicker": "DHL · Inland ab 1. Januar",
-    "titel": "Paket am Schalter: Bald bis zu 2 Euro teurer",
+    "titel": "Paket bis 10 Kilo: Am Schalter bald 2 Euro teurer",
     "rot": "2 Euro teurer",
     "text": "Mit einer Marke aus der App zahlst du 60 Cent bis 1 Euro weniger, auch in der Filiale. Mehr im Karussell, Link in der Bio.",
     "quelle": "Bundesnetzagentur; Deutsche Post · Mit KI erstellt",
