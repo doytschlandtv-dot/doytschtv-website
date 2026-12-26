@@ -4,4 +4,4 @@ Stimme: ElevenLabs "Cengiz Bozkurt_Deutsch", Modell eleven_v4, ein zusammenhäng
 Cover: `python3 tools/reel2/cover.py` (Texte im Skript anpassen), schreibt nach `cover/`.
 Briefing: Projekt DoytschlandTv, `redaktion/briefing-youtube-videos-baukasten-2026-10-25.md`.
 
-Reels auf Vorrat (Risiko, Gastarbeiter, MERS, 26.12.2026): `vorrat.html` (Szenen), `vorrat_render.py` (Bilder, Cover, Film ohne Ton), `vorrat_ton.sh` (Mischung, rund -20 LUFS). Neue Bildmittel: 7.000-Punkte-Feld, Tisch mit Klappstuhl, Aktenmappe, Suchfeld, 367-Punkte-Raster, Kalenderblatt zum Umklappen, Zeitleiste mit Jahresstrichen.
+Reels auf Vorrat (Risiko, Gastarbeiter, MERS, 26.12.2026): `vorrat.html` (Szenen), `vorrat_render.py` (Bilder, Cover, Film ohne Ton), `vorrat_ton.sh` (Mischung, rund -20 LUFS). Neue Bildmittel: 7.000-Punkte-Feld, Tisch mit Klappstuhl, Aktenmappe, Suchfeld, 367-Punkte-Raster, Kalenderblatt zum Umklappen, Zeitleiste mit Jahresstrichen, Foto mit Beschriftung und Nachweis (`F`, Bilder in `fotos-mers/`, alle von Wikimedia Commons, Nachweise stehen im Bild).
