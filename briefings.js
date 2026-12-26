@@ -1,5 +1,61 @@
 window.BRIEFINGS = [
  {
+  "datum": "2026-12-26",
+  "morgen": {
+   "titel": "Morning Briefing",
+   "audio": null,
+   "dauer": null,
+   "themen": [
+    "Finnland: Russisches Flugzeug soll laut Verteidigungsminister Hakkanen den Luftraum verletzt haben; Untersuchung läuft",
+    "Ukraine: Laut Bürgermeister Klitschko greift Russland Kiew kurz nach Ende der Waffenruhe mit Raketen an",
+    "Chile: Behörden schließen die Kupfermine Los Bronces nach Gewässerverschmutzung; Staatsanwaltschaft ermittelt",
+    "Deutschlandticket: Kostet ab 1. Januar laut Bundesregierung 66,80 statt 63 Euro im Monat",
+    "Heute und diese Woche: Zweiter Weihnachtsfeiertag; ab Montag läuft der CCC-Kongress in Hamburg weiter; am Mittwoch erscheint das Protokoll der US-Notenbank"
+   ],
+   "text": [
+    "Guten Morgen. Hier ist dein Morning Briefing von DoytschlandTv für Samstag, den 26. Dezember.",
+    "Finnland: Finnland meldet zwei Tage nach dem Abschuss eines russischen Marschflugkörpers eine erneute Verletzung seines Luftraums. Ein russisches Militärflugzeug soll am Freitagabend im Finnischen Meerbusen vor Porvoo im Süden des Landes in den finnischen Luftraum eingedrungen sein, teilte Verteidigungsminister Antti Häkkänen mit; eine Untersuchung wurde eingeleitet. Am Mittwoch hatte die finnische Luftwaffe ein aus Russland kommendes Objekt etwa 30 Kilometer von einem Munitionsdepot entfernt abgeschossen. Nach finnischer Einschätzung war es sehr wahrscheinlich ein russischer Marschflugkörper, der laut Luftwaffenchef Timo Herranen direkt auf das Depot zusteuerte. Präsident Alexander Stubb sieht keinen Grund zur Annahme, dass er absichtlich gegen Finnland gerichtet war, warnte aber, die Gefahr einer unbeabsichtigten Eskalation sei real. Finnland bestellte den russischen Botschafter ein; eine Stellungnahme aus Moskau liegt laut tagesschau.de nicht vor (tagesschau.de, 26.12.2026).",
+    "Ukraine: Die 48-stündige Weihnachtswaffenruhe ist am Freitagabend um 22 Uhr deutscher Zeit ausgelaufen. Kurz danach wurde Kiew laut ukrainischen Angaben mit Raketen angegriffen; Bürgermeister Witali Klitschko rief die Einwohner auf, in den Schutzräumen zu bleiben. Während die Ruhe dem Hinterland weitgehend Entlastung brachte, gab es an den Fronten Verstöße: Auf ukrainischer Seite starben am Freitag nach offiziellen Angaben mindestens drei Zivilisten, etwa 15 wurden verletzt. Der ukrainische Generalstab meldet für Freitag 38 russische Angriffsversuche und 2.949 eingesetzte Kamikaze-Drohnen, am Donnerstag seien es rund 4.000 gewesen. Das US-Militärkommando für Europa sprach von weitestgehender Zurückhaltung beider Seiten bei Langstreckenangriffen. Kreml-Sprecher Dmitri Peskow sagte, Moskau habe keine konkreten Vorschläge für eine Verlängerung erhalten. Zwei weitere Waffenruhen sind vereinbart: zum Jahreswechsel und am 6./7. Januar (tagesschau.de, 26.12.2026). Die Angaben der Kriegsparteien lassen sich nicht unabhängig prüfen.",
+    "Chile: Nach wiederholten Gewässerverschmutzungen haben die Behörden die vorläufige Schließung der Kupfermine Los Bronces oberhalb von Santiago angeordnet, die der britische Konzern Anglo American betreibt. Wegen eines Defekts an der Kläranlage floss seit Ende November eine saure, schwermetallhaltige Lösung in den Fluss Mapocho, der einen Teil der Hauptstadt und umliegende Felder mit Wasser versorgt. Bergbauminister Daniel Mas verlängerte den Entzug der Betriebserlaubnis auf unbestimmte Zeit. Die Staatsanwaltschaft ermittelt gegen Führungskräfte; Konzernchef Duncan Wanblad wurde laut örtlichen Medien als Beschuldigter befragt, es gilt die Unschuldsvermutung. Das Unternehmen nennt ungewöhnlich viel Schnee und eine plötzliche Schneeschmelze als Ursache. Chile fördert rund ein Viertel des weltweiten Kupfers (tagesschau.de, 26.12.2026).",
+    "Deutschlandticket: Das Deutschlandticket steigt zum 1. Januar 2027 von 63 auf 66,80 Euro im Monat. Das nennt die Bundesregierung in ihrer Übersicht der Neuregelungen zum Jahreswechsel; mehrere der dort genannten Regelungen stehen laut der Seite noch unter dem Vorbehalt der Veröffentlichung im Bundesgesetzblatt (bundesregierung.de, Stand 22.12.2026).",
+    "Zahl des Tages: 66,80. So viele Euro kostet das Deutschlandticket ab 1. Januar laut Bundesregierung, derzeit sind es 63 Euro.",
+    "Heute: Zweiter Weihnachtsfeiertag. Die dpa-AFX-Wochenvorschau nennt für Samstag und Sonntag keine Termine (dpa-AFX Wochenvorschau, ariva.de).",
+    "Diese Woche: Am Montag, 28. Dezember, läuft der Chaos Communication Congress in Hamburg weiter; er endet am Mittwoch, 30. Dezember. Am Mittwochabend, 20 Uhr MEZ, erscheint das Protokoll der US-Notenbanksitzung vom 9. Dezember. An Silvester ist die Börse Frankfurt geschlossen (dpa-AFX Wochenvorschau, ariva.de)."
+   ]
+  },
+  "abend": null,
+  "karussells": [],
+  "storys": [
+   {
+    "zusatz": true,
+    "art": "nachricht",
+    "typ": "betrifft",
+    "band": "Briefing",
+    "label": "Gestern und zuletzt",
+    "titel": "Was am Freitag wichtig war",
+    "punkte": [
+     {
+      "kopf": "Finnland",
+      "text": "Russisches Flugzeug soll laut Verteidigungsminister den Luftraum verletzt haben."
+     },
+     {
+      "kopf": "Kiew nach Waffenruhe",
+      "text": "Laut Bürgermeister Klitschko Raketenangriff kurz nach Ende der Feuerpause."
+     },
+     {
+      "kopf": "Kupfermine Chile",
+      "text": "Los Bronces nach Gewässerverschmutzung geschlossen; Ermittlungen laufen."
+     },
+     {
+      "kopf": "Deutschlandticket",
+      "text": "Kostet ab 1. Januar laut Bundesregierung 66,80 statt 63 Euro."
+     }
+    ],
+    "quelle": "tagesschau.de, 26.12.2026; bundesregierung.de, Stand 22.12.2026 · Mit KI erstellt"
+   }
+  ]
+ },
+ {
   "datum": "2026-12-25",
   "morgen": {
    "titel": "Morning Briefing",
