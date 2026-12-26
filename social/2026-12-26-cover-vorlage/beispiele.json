@@ -1,0 +1,10 @@
+[
+{"datei":"a1-zahl","variante":"bild","format":"karussell","zahl":"35","zeile":"Gesetze:|Was ab 2027 für dich gilt","foto":"foto-bundesrat-2026-12-19.jpg","fokus":"50% 0%","nachweis":"Foto: Bundesrat, Berlin · Manfred Brückels / CC BY-SA 3.0"},
+{"datei":"a2-datum","variante":"bild","format":"karussell","zahl":"6.","einheit":"Januar","zeile":"Ab dann gibt es Höchstpreise fürs Tanken","foto":"foto-tankstelle-kranenburg.jpg","fokus":"70% 40%","nachweis":"Archivfoto 2022: Fantaglobe11 / CC BY-SA 4.0, Wikimedia Commons"},
+{"datei":"a3-folie","variante":"bild","format":"karussell","art":"folie","zahl":"121","einheit":"Euro","zeile":"brutto mehr im Monat, bei 40 Stunden pro Woche","quelle":"Mindestlohnverordnung (MiLoV5); eigene Rechnung, gerundet","seite":"2/6"},
+{"datei":"a4-reel","variante":"bild","format":"reel","zahl":"14,60","einheit":"Euro","zeile":"Mindestlohn ab 1. Januar 2027","foto":"bild-mindestlohn-2026-12-24.jpg","fokus":"50% 0%","nachweis":"Illustration, KI-generiert, kein Foto"},
+{"datei":"b1-zahl","variante":"plakat","format":"karussell","zahl":"35","zeile":"Gesetze:|Was ab 2027 für dich gilt"},
+{"datei":"b2-datum","variante":"plakat","format":"karussell","zahl":"6.","einheit":"Januar","zeile":"Ab dann gibt es Höchstpreise fürs Tanken"},
+{"datei":"b3-folie","variante":"plakat","format":"karussell","art":"folie","zahl":"121","einheit":"Euro","zeile":"brutto mehr im Monat, bei 40 Stunden pro Woche","quelle":"Mindestlohnverordnung (MiLoV5); eigene Rechnung, gerundet","seite":"2/6"},
+{"datei":"b4-reel","variante":"plakat","format":"reel","zahl":"14,60","einheit":"Euro","zeile":"Mindestlohn ab 1. Januar 2027"}
+]
