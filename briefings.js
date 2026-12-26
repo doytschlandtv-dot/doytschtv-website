@@ -28,7 +28,7 @@ window.BRIEFINGS = [
    {
     "zusatz": true,
     "thema": "Paket verschicken: Am Schalter bis zu 2 Euro teurer",
-    "caption": "Ab 1. Januar 2027 kosten DHL-Päckchen und -Pakete am Schalter mehr. Neu ist: Dieselbe Sendung kostet weniger, wenn du die Marke online oder in der Post & DHL App kaufst.\n\nInnerhalb Deutschlands, Schalter / online (bisher):\nPäckchen S: 5,19 / 4,49 Euro (4,19)\nPäckchen M: 5,79 / 5,19 Euro (5,19)\nPaket bis 2 Kilo: 6,79 / 6,19 Euro (6,19, gab es nur online)\nPaket bis 5 Kilo: 8,29 / 7,69 Euro (7,69)\nPaket bis 10 Kilo: 12,49 / 11,49 Euro (10,49)\nPaket bis 20 Kilo: 20,99 / 19,99 Euro (18,99)\n\nAchtung beim Gewicht: Päckchen dürfen nur noch 1 statt 2 Kilo wiegen, Päckchen S nur noch 5 statt 10 Zentimeter hoch sein. Dafür sind Sendungsverfolgung und 20 Euro Haftung dabei. Alles darüber ist ein Paket.\n\nDu hast noch gekaufte Marken? Sie gelten weiter, aber mit den neuen Maßen und Gewichten. Die Bundesnetzagentur hat die Preise vorläufig genehmigt.\n\nSchick das jemandem, der oft Pakete verschickt. Folge uns: Wir erklären regelmäßig, was sich für dich ändert. Quellen auf unserer Website, Link in der Bio.\n\nMit KI erstellt und automatisch veröffentlicht.",
+    "caption": "Ab 1. Januar 2027 kosten DHL-Päckchen und -Pakete am Schalter mehr. Neu ist: Dieselbe Sendung kostet weniger, wenn du die Marke online oder in der Post & DHL App kaufst.\n\nInnerhalb Deutschlands, Schalter / online (bisher):\nPäckchen S: 5,19 / 4,49 Euro (4,19)\nPäckchen M: 5,79 / 5,19 Euro (5,19)\nPaket bis 2 Kilo: 6,79 / 6,19 Euro (6,19, gab es nur online)\nPaket bis 5 Kilo: 8,29 / 7,69 Euro (7,69)\nPaket bis 10 Kilo: 12,49 / 11,49 Euro (10,49)\nPaket bis 20 Kilo: 20,99 / 19,99 Euro (18,99)\n\nAchtung beim Gewicht: Päckchen dürfen nur noch 1 statt 2 Kilo wiegen, Päckchen S nur noch 5 statt 10 Zentimeter hoch sein. Dafür sind Sendungsverfolgung und 20 Euro Haftung dabei. Alles darüber ist ein Paket.\n\nDu hast noch gekaufte Marken? Sie gelten weiter, aber mit den neuen Maßen und Gewichten. Die Bundesnetzagentur hat die Preise vorläufig genehmigt.\n\nSchick es jemandem, der am Schalter zahlt. Folge uns: Wir erklären regelmäßig, was sich für dich ändert. Quellen auf unserer Website, Link in der Bio.\n\nMit KI erstellt und automatisch veröffentlicht.",
     "hashtags": "#doytschlandtv #paket #dhl #porto #januar2027",
     "slides": [
      {
@@ -61,9 +61,9 @@ window.BRIEFINGS = [
      },
      {
       "typ": "zahl",
-      "label": "Ein Beispiel",
+      "label": "Achtung beim Gewicht",
       "zahl": "2,60 Euro",
-      "text": "mehr am Schalter: für ein kleines Geschenk mit 1,5 Kilo. Päckchen dürfen nur noch 1 statt 2 Kilo wiegen. Aus deinem Päckchen wird ein Paket.",
+      "text": "mehr für ein kleines Geschenk mit 1,5 Kilo am Schalter. Denn: Ein Päckchen darf nur noch 1 Kilo wiegen, bisher 2. Dein Geschenk wird zum Paket.",
       "quelle": "Eigene Rechnung nach Deutsche Post: Paket bis 2 Kilo 6,79 Euro statt Päckchen S 4,19 Euro"
      },
      {
@@ -72,12 +72,12 @@ window.BRIEFINGS = [
       "titel": "So zahlst du weniger.",
       "punkte": [
        {
-        "kopf": "Marke in der App kaufen",
-        "text": "60 Cent bis 1 Euro günstiger."
+        "kopf": "Paketmarke online kaufen",
+        "text": "In der Post & DHL App: 60 Cent bis 1 Euro günstiger."
        },
        {
         "kopf": "QR-Code zeigen",
-        "text": "Die Filiale druckt die Marke für dich aus."
+        "text": "Die Filiale druckt die Marke aus."
        },
        {
         "kopf": "Alte Marken aufheben",
@@ -112,7 +112,7 @@ window.BRIEFINGS = [
       "typ": "cta",
       "frage": "Schalter oder App?",
       "zeilen": [
-       "Schick das jemandem, der oft Pakete packt.",
+       "Schick es jemandem, der am Schalter zahlt.",
        "Folge uns: Wir erklären, was sich ändert."
       ]
      }
