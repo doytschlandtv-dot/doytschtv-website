@@ -28,7 +28,7 @@ window.BRIEFINGS = [
    {
     "zusatz": true,
     "thema": "Paket bis 10 Kilo: Am Schalter 2 Euro teurer",
-    "caption": "Ab 1. Januar 2027 kosten DHL-Päckchen und -Pakete am Schalter mehr. Neu ist: Dieselbe Sendung kostet weniger, wenn du die Marke online oder in der Post & DHL App kaufst.\n\nInnerhalb Deutschlands, Schalter / online (bisher):\nPäckchen S: 5,19 / 4,49 Euro (4,19)\nPäckchen M: 5,79 / 5,19 Euro (5,19)\nPaket bis 2 Kilo: 6,79 / 6,19 Euro (6,19, gab es nur online)\nPaket bis 5 Kilo: 8,29 / 7,69 Euro (7,69)\nPaket bis 10 Kilo: 12,49 / 11,49 Euro (10,49)\nPaket bis 20 Kilo: 20,99 / 19,99 Euro (18,99)\n\nAchtung beim Gewicht: Im Inland dürfen Päckchen nur noch 1 statt 2 Kilo wiegen, Päckchen S nur noch 5 statt 10 Zentimeter hoch sein. Dafür sind Sendungsverfolgung und 20 Euro Haftung dabei. Wiegt deine Sendung mehr als 1 Kilo, ist sie ein Paket. Ist sie nur höher als 5 Zentimeter, geht oft noch Päckchen M.\n\nDu hast noch gekaufte Marken? Sie gelten weiter, aber mit den neuen Maßen und Gewichten. Die Bundesnetzagentur hat die Preise vorläufig genehmigt.\n\nSchick es jemandem, der am Schalter zahlt. Folge uns: Wir erklären regelmäßig, was sich für dich ändert. Quellen auf unserer Website, Link in der Bio.",
+    "caption": "Ab 1. Januar 2027 kosten DHL-Päckchen und -Pakete innerhalb Deutschlands am Schalter mehr. Neu im Inland ist: Dieselbe Sendung kostet weniger, wenn du die Marke online oder in der Post & DHL App kaufst.\n\nInnerhalb Deutschlands, Schalter / online (bisher):\nPäckchen S: 5,19 / 4,49 Euro (4,19)\nPäckchen M: 5,79 / 5,19 Euro (5,19)\nPaket bis 2 Kilo: 6,79 / 6,19 Euro (6,19, gab es nur online)\nPaket bis 5 Kilo: 8,29 / 7,69 Euro (7,69)\nPaket bis 10 Kilo: 12,49 / 11,49 Euro (10,49)\nPaket bis 20 Kilo: 20,99 / 19,99 Euro (18,99)\n\nAchtung beim Gewicht: Im Inland dürfen Päckchen nur noch 1 statt 2 Kilo wiegen, Päckchen S nur noch 5 statt 10 Zentimeter hoch sein. Dafür sind Sendungsverfolgung und 20 Euro Haftung dabei. Wiegt deine Sendung mehr als 1 Kilo, ist sie ein Paket. Ist sie nur höher als 5 Zentimeter, geht oft noch Päckchen M.\n\nDu hast noch gekaufte Marken? Sie gelten weiter, aber mit den neuen Maßen und Gewichten. Die Bundesnetzagentur hat die Preise vorläufig genehmigt.\n\nSchick es jemandem, der am Schalter zahlt. Folge uns: Wir erklären regelmäßig, was sich für dich ändert. Quellen auf unserer Website, Link in der Bio.",
     "hashtags": "#doytschlandtv #paket #dhl #porto #januar2027",
     "slides": [
      {
@@ -73,7 +73,7 @@ window.BRIEFINGS = [
       "punkte": [
        {
         "kopf": "Paketmarke online kaufen",
-        "text": "In der Post & DHL App: 60 Cent bis 1 Euro günstiger."
+        "text": "In der Post & DHL App: im Inland 60 Cent bis 1 Euro günstiger."
        },
        {
         "kopf": "QR-Code zeigen",
@@ -89,7 +89,7 @@ window.BRIEFINGS = [
      {
       "typ": "cover",
       "titel": "An eine Packstation: online noch mal 20 Cent weniger",
-      "kicker": "Versand in Deutschland",
+      "kicker": "Versand in Deutschland, bis 10 Kilo",
       "bild": {
        "url": "cover-packstation-2026-12-26.jpg"
       }
