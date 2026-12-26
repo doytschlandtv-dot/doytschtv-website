@@ -34,7 +34,7 @@ window.BRIEFINGS = [
      {
       "typ": "cover",
       "titel": "Paket verschicken: Am Schalter bis zu 2 Euro teurer",
-      "kicker": "DHL · Ab 1. Januar",
+      "kicker": "DHL · Inland ab 1. Januar",
       "bild": {
        "url": "cover-paketpreise-2026-12-26.jpg"
       }
@@ -151,8 +151,8 @@ window.BRIEFINGS = [
     "zusatz": true,
     "art": "nachricht",
     "band": "Erklärt",
-    "kicker": "DHL · Versand in Deutschland",
-    "titel": "Paket ab Januar: Bis zu 2 Euro teurer am Schalter",
+    "kicker": "DHL · Inland ab 1. Januar",
+    "titel": "Paket am Schalter: Bald bis zu 2 Euro teurer",
     "rot": "2 Euro teurer",
     "text": "Mit einer Marke aus der App zahlst du 60 Cent bis 1 Euro weniger, auch in der Filiale. Mehr im Karussell, Link in der Bio.",
     "quelle": "Bundesnetzagentur; Deutsche Post · Mit KI erstellt",
