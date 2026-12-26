@@ -1015,6 +1015,276 @@ window.DOSSIERS = [
      "alt": "Schwarz-Weiß-Foto: Türkische Arbeiter in Anzügen und Mänteln stehen nachts vor einem Flugzeug, im Hintergrund steigen weitere Männer die Treppe herunter.",
      "unter": "Historisches Foto: Ankunft türkischer Arbeiter, Foto: BPA (Presse- und Informationsamt der Bundesregierung)."
     }
+   },
+   {
+    "id": "wer-deutschland-verlaesst-2026",
+    "datum": "2026-12-26",
+    "titel": "Wer Deutschland verlässt und warum",
+    "teaser": "Knapp 1,25 Millionen Fortzüge zählte die Statistik 2025. Dieses Dossier schaut auf zwei Gruppen, die sich teils überschneiden: Menschen mit deutschem Pass und Menschen, die einmal eingewandert sind.",
+    "kern": [
+     {
+      "z": "1.244.944",
+      "l": "Fortzüge ins Ausland zählte das Statistische Bundesamt 2025. Dem standen 1.479.944 Zuzüge gegenüber: Es kamen 235.000 mehr, als gingen."
+     },
+     {
+      "z": "288.579",
+      "l": "Fortzüge entfielen auf Deutsche, 191.890 Deutsche zogen zu. Das Minus von 96.689 ist größer als im Jahr davor (80.879)."
+     },
+     {
+      "z": "58 Prozent",
+      "l": "der befragten ausgewanderten Deutschen nannten den eigenen Beruf als Grund. 17 Prozent nannten Unzufriedenheit mit dem Leben in Deutschland (Studie GERPS, Umzüge 2017 und 2018, mehrere Antworten möglich)."
+     },
+     {
+      "z": "39 Prozent",
+      "l": "der befragten Eingewanderten, die gegangen sind, nannten Partnerschaft oder Familie, 32 Prozent aufwendige Bürokratie (IAB, 2026, 403 Befragte, mehrere Antworten möglich)."
+     }
+    ],
+    "abschnitte": [
+     {
+      "h": "Worum es geht",
+      "t": [
+       "Über Einwanderung wird oft gestritten. Aber auch das Weggehen gehört dazu: Seit 2022 zählt die Statistik jedes Jahr mehr als 1,2 Millionen Fortzüge. Die meisten entfielen 2025 auf Menschen, die im Ausland geboren sind.",
+       "Dieses Dossier stellt drei Fragen: Wer geht? Warum? Und was sagen die Zahlen nicht?"
+      ]
+     },
+     {
+      "h": "Wer geht: die Zahlen für 2025",
+      "t": [
+       "Von den 1.244.944 Fortzügen entfielen 288.579 auf Deutsche, also knapp jeder vierte. Rund 956.000 entfielen auf Menschen ohne deutschen Pass.",
+       "Zum Beispiel gab es 173.613 Fortzüge von Menschen mit rumänischem Pass, 97.581 mit ukrainischem, 76.423 mit polnischem und 44.882 mit türkischem Pass.",
+       "Bei Menschen mit polnischem Pass überwogen 2025 die Fortzüge um 14.856. Bei Menschen mit türkischem Pass überwogen die Zuzüge um 21.499, im Jahr davor waren es 36.334."
+      ]
+     },
+     {
+      "h": "Wohin Deutsche ziehen",
+      "t": [
+       "Die meisten Fortzüge von Deutschen gingen 2025 in die Schweiz (22.730), nach Österreich (13.549), nach Spanien (9.676) und in die USA (8.860).",
+       "Es kommen auch Deutsche zurück: Rechnet man die Zuzüge aus den USA dagegen, blieb 2025 ein Minus von knapp 1.400 Deutschen. Bei vielen Fortzügen ist das Zielland nicht erfasst. Die Zahlen für einzelne Länder können deshalb zu niedrig sein."
+      ]
+     },
+     {
+      "h": "Warum Deutsche gehen",
+      "t": [
+       "Die wichtigste Quelle ist die Studie GERPS. Sie befragte rund 11.000 Deutsche zwischen 20 und 70 Jahren, die zwischen Juli 2017 und Juni 2018 ausgewandert oder zurückgekehrt waren. Die Antworten sind also einige Jahre alt.",
+       "58 Prozent der Ausgewanderten nannten den eigenen Beruf, 46 Prozent den Lebensstil, 29 Prozent den Beruf des Partners oder der Partnerin. Mehrere Antworten waren möglich.",
+       "Unzufriedenheit mit dem Leben in Deutschland nannten 17 Prozent. Der Forscher Marcel Erlinghagen spricht von einer kleineren Minderheit.",
+       "Etwa drei Viertel der Ausgewanderten hatten einen Hochschulabschluss. In der Bevölkerung, die nicht umzog, war es etwa ein Viertel.",
+       "Für rund zwei Drittel war der Umzug nur auf einige Jahre angelegt. Wer zurückkam, nannte oft die Familie (40 Prozent)."
+      ]
+     },
+     {
+      "h": "Warum Eingewanderte wieder gehen",
+      "t": [
+       "Das Institut für Arbeitsmarkt- und Berufsforschung (IAB) hat Eingewanderte zwischen 18 und 65 Jahren zweimal befragt: von Dezember 2024 bis April 2025 und von November 2025 bis Februar 2026. Alle waren bis Anfang April 2024 eingereist und bei der Bundesagentur für Arbeit registriert. Zwischen beiden Befragungen zogen 2,6 Prozent weg, hochgerechnet 260.000 Menschen.",
+       "Am häufigsten nannten sie Partnerschaft und Familie (39 Prozent). Danach kamen aufwendige Bürokratie (32 Prozent), persönliche Vorlieben wie Klima oder Lebensart (30 Prozent), der eigene Beruf (29 Prozent) und der Wohnungsmarkt (27 Prozent). Auch Sprachprobleme und Diskriminierung wurden genannt.",
+       "60 Prozent gingen in ihr Herkunftsland zurück, 40 Prozent zogen in ein anderes Land weiter.",
+       "Viele wären gern geblieben: 53 Prozent hätten rückblickend gern länger oder für immer hier gelebt. 57 Prozent haben schon über eine Rückkehr nach Deutschland nachgedacht."
+      ]
+     },
+     {
+      "h": "Was die Zahlen nicht sagen",
+      "t": [
+       "Fortzüge sind keine Köpfe: Wer in einem Jahr zweimal wegzieht, zählt zweimal. Und die Statistik fragt nicht, warum jemand geht oder ob er bleibt.",
+       "Gezählt wird, was die Meldebehörden erfassen. Viele melden sich nicht ab. Fortzüge sind deshalb schlechter erfasst als Zuzüge.",
+       "Seit 2016 zählen auch Deutsche mit, deren neuer Wohnort unbekannt ist. Der Unterschied ist groß: 2016 waren es mit ihnen 281.000 Fortzüge, ohne sie 131.000. Ein Vergleich mit Jahren vor 2016 führt deshalb in die Irre.",
+       "Unter den Deutschen, die gehen, können auch Eingebürgerte sein, die in ihr früheres Land zurückkehren. Wie viele es sind, lässt sich laut Institut der deutschen Wirtschaft (IW) nicht eindeutig feststellen.",
+       "Die beiden Umfragen lassen sich nicht direkt vergleichen. Sie stammen aus verschiedenen Jahren und haben verschiedene Menschen befragt. Die Gründe der Eingewanderten beruhen auf nur 403 Befragten. Wie es Geflüchteten geht, wertet der IAB-Bericht nicht eigens aus."
+      ]
+     },
+     {
+      "h": "Verlust oder Austausch? Zwei Sichtweisen",
+      "t": [
+       "Die eine Sicht: Deutschland verliert Menschen, die es braucht. Das IAB verweist auf Prognosen, nach denen der Bedarf langfristig auf 270.000 bis 400.000 Menschen pro Jahr steigt, die unter dem Strich zuziehen müssten. 2025 waren es 235.000. Das IW warnt, dass Engpässe größer werden können, wenn Hochqualifizierte gehen.",
+       "Die andere Sicht: Weggehen gehört zu einem offenen Land. Der IW-Forscher Wido Geis-Thöne sagt, Hochqualifizierte gingen typischerweise auf Zeit, und spricht von einem Austausch von Ideen. Ein Problem wäre es aus seiner Sicht, wenn mehr wichtige Fachkräfte dauerhaft gehen."
+      ]
+     },
+     {
+      "h": "Was die Politik plant",
+      "t": [
+       "Die Bundesregierung will Verfahren für ausländische Fachkräfte einfacher machen. Im November 2025 beschloss sie Eckpunkte für eine „Work-and-Stay-Agentur“: Anträge sollen über eine digitale Plattform laufen, Unterlagen nur einmal eingereicht werden.",
+       "Der Normenkontrollrat berät die Bundesregierung beim Abbau von Bürokratie. In einer früheren Stellungnahme nannte er die Plattform einen „ersten wichtigen Schritt“, forderte aber, auch Zuständigkeiten zu bündeln. Am 26. November 2026 kritisierte er: Verfahren würden digital, aber die Zuständigkeiten blieben verteilt.",
+       "Das IAB sieht Ansatzpunkte vor Ort, etwa bei Beratungsstellen und Arbeitgebern, aber auch beim Bund. Die Hälfte der Weggezogenen hätte sich mehr Hilfe bei Arbeit und Karriere gewünscht, je 34 Prozent beim Deutschlernen und bei der Wohnungssuche."
+      ]
+     },
+     {
+      "h": "Gut zu wissen, wenn du selbst gehst",
+      "t": [
+       "Wer aus seiner Wohnung auszieht und in Deutschland keine neue bezieht, muss sich abmelden: innerhalb von zwei Wochen nach dem Auszug, frühestens eine Woche vorher. So steht es in Paragraf 17 des Bundesmeldegesetzes."
+      ]
+     },
+     {
+      "h": "Unsere Einordnung",
+      "t": [
+       "Belegt ist: Es kommen weiter mehr Menschen, als gehen. Belegt ist auch, dass bei Deutschen seit Jahren mehr Fortzüge als Zuzüge gezählt werden und das Minus 2025 wieder gewachsen ist.",
+       "Nicht belegt ist, dass die meisten aus Enttäuschung gehen. In beiden Umfragen stehen Beruf oder Familie vorn. Bei den Eingewanderten folgt die Bürokratie gleich danach. Anders als private Gründe lassen sich Verfahren politisch ändern. Ob dann weniger Menschen gehen, belegt die Umfrage nicht."
+      ]
+     }
+    ],
+    "quellen": [
+     {
+      "titel": "Statistisches Bundesamt: Wanderungen nach Staatsangehörigkeit 2020 bis 2025",
+      "url": "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Wanderungen/Tabellen/wanderungen-nach-staatsangehoerigkeiten-jahr-03.html"
+     },
+     {
+      "titel": "Statistisches Bundesamt: Wanderungen nach Geburtsstaaten 2022 bis 2025",
+      "url": "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Wanderungen/Tabellen/wanderungen-nach-geburtsstaaten-jahr-05.html"
+     },
+     {
+      "titel": "Statistisches Bundesamt, Juni 2026: Nettozuwanderung 2025 deutlich gesunken (mit Hinweisen zur Zählung)",
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/06/PD26_184_12411.html"
+     },
+     {
+      "titel": "Statistisches Bundesamt, 9.6.2026: 8 900 Deutsche zogen 2025 in die Vereinigten Staaten",
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/Zahl-der-Woche/2026/PD26_24_p002.html"
+     },
+     {
+      "titel": "Deutsche im Ausland e. V.: Top-Ziele 2025 nach Daten des Statistischen Bundesamts",
+      "url": "https://www.deutsche-im-ausland.org/news/news-details/aktuelle-top-ziele-deutscher-auswanderer.html"
+     },
+     {
+      "titel": "Statistisches Bundesamt, 2018: Migration 2016 (Änderung der Zählung bei Deutschen)",
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2018/03/PD18_088_127.html"
+     },
+     {
+      "titel": "IAB-Kurzbericht 10/2026, 2.7.2026: Wer bleibt, wer geht",
+      "url": "https://doku.iab.de/kurzber/2026/kb2026-10.pdf"
+     },
+     {
+      "titel": "Universität Duisburg-Essen, 4.12.2019: Studie GERPS zu Auswanderung und Rückkehr",
+      "url": "https://www.uni-due.de/2019-12-04-german-emigration-and-remigration-panel-study"
+     },
+     {
+      "titel": "Bundeszentrale für politische Bildung (Marcel Erlinghagen), 23.8.2024: Auswanderung aus Deutschland",
+      "url": "https://www.bpb.de/themen/migration-integration/regionalprofile/deutschland/550949/auswanderung-aus-deutschland/"
+     },
+     {
+      "titel": "Institut der deutschen Wirtschaft (Wido Geis-Thöne), 28.7.2026: Migrationswende",
+      "url": "https://www.iwkoeln.de/studien/wido-geis-thoene-migrationswende-mehrere-entwicklungen-spielen-zusammen.html"
+     },
+     {
+      "titel": "IW-Kurzbericht 2026: Migrationswende (Langfassung, Hinweise zu Zielländern)",
+      "url": "https://www.iwkoeln.de/fileadmin/user_upload/Studien/Kurzberichte/PDF/2026/IW-Kurzbericht_2026-Migrationswende.pdf"
+     },
+     {
+      "titel": "web.de, 30.7.2026: Talentabwanderung (mit Wido Geis-Thöne)",
+      "url": "https://web.de/magazine/politik/talentabwanderung-wirtschaft-bedroht-42535082"
+     },
+     {
+      "titel": "Bundesregierung, 5.11.2025: Eckpunkte zur Work-and-Stay-Agentur",
+      "url": "https://www.bundesregierung.de/breg-de/aktuelles/kabinett-work-and-stay-agentur-2391978"
+     },
+     {
+      "titel": "Dr. Web, 27.11.2026: Normenkontrollrat kritisiert Work-and-Stay-Agentur",
+      "url": "https://www.drweb.de/work-and-stay-agentur-nkr-kritik/"
+     },
+     {
+      "titel": "Normenkontrollrat, 2026: Stellungnahme zur Work-and-Stay-Agentur (veröffentlicht bei Table.Media)",
+      "url": "https://table.media/assets/berlin/nkr_wsa.pdf"
+     },
+     {
+      "titel": "Bundesmeldegesetz, Paragraf 17: Anmeldung, Abmeldung",
+      "url": "https://www.gesetze-im-internet.de/bmg/__17.html"
+     }
+    ],
+    "stand": "26.12.2026",
+    "karussell": {
+     "thema": "Wer Deutschland verlässt und warum",
+     "caption": "Knapp 1,25 Millionen Fortzüge aus Deutschland zählte das Statistische Bundesamt 2025. Zugleich gab es rund 1,48 Millionen Zuzüge. Es kamen also mehr Menschen, als gingen.\n\nWer geht? Knapp jeder vierte Fortzug entfiel auf Deutsche. Bei ihnen wurden 2025 rund 97.000 mehr Fortzüge als Zuzüge gezählt. Mitgezählt werden seit 2016 auch Deutsche, deren neuer Wohnort unbekannt ist.\n\nWarum? Deutsche nannten in einer Studie vor allem den Beruf (Umzüge 2017 und 2018). Eingewanderte nannten 2025/26 vor allem Familie und Partnerschaft, danach Bürokratie. Diese Gründe beruhen auf 403 Befragten.\n\nKennst du jemanden, der gegangen ist? Schick es weiter. Folge uns: Wir erklären Zahlen, über die viele streiten. Das ganze Dossier mit allen Quellen steht auf unserer Website, Link in der Bio.\n\nTitelbild: Illustration, KI-generiert.",
+     "hashtags": "#doytschlandtv #auswandern #migration #deutschland #dossier",
+     "slides": [
+      {
+       "typ": "cover",
+       "titel": "1,25 Millionen Fortzüge: Wer geht und warum?",
+       "kicker": "Dossier · Deutschland 2025",
+       "bild": {
+        "url": "cover-auswandern-2026-12-26.jpg"
+       }
+      },
+      {
+       "typ": "betrifft",
+       "label": "Statistik für 2025",
+       "titel": "Mehr kamen, als gingen.",
+       "punkte": [
+        {
+         "kopf": "1,48 Millionen Zuzüge",
+         "text": "Menschen aller Nationalitäten."
+        },
+        {
+         "kopf": "1,25 Millionen Fortzüge",
+         "text": "Knapp jeder vierte entfiel auf Deutsche."
+        },
+        {
+         "kopf": "235.000 mehr Zuzüge",
+         "text": "Im Jahr davor waren es 430.000."
+        }
+       ],
+       "quelle": "Statistisches Bundesamt, Wanderungen 2025, gerundet"
+      },
+      {
+       "typ": "zahl",
+       "label": "Menschen mit deutschem Pass",
+       "zahl": "97.000",
+       "text": "mehr Fortzüge als Zuzüge von Deutschen, 2025. Häufigstes erfasstes Ziel ist die Schweiz, dann kommen Österreich und Spanien.",
+       "quelle": "Statistisches Bundesamt, 2026, gerundet"
+      },
+      {
+       "typ": "fakten",
+       "label": "Warum Deutsche gehen",
+       "titel": "Der Beruf steht vorn.",
+       "text": "58 Prozent nannten den eigenen Beruf, 46 Prozent den Lebensstil. Unzufriedenheit mit dem Leben in Deutschland nannten 17 Prozent.",
+       "quelle": "Studie GERPS, Umzüge 2017/18, mehrere Antworten möglich; Uni Duisburg-Essen, bpb"
+      },
+      {
+       "typ": "betrifft",
+       "label": "Eingewanderte, die wieder gingen",
+       "titel": "Erst Familie, dann Amt.",
+       "punkte": [
+        {
+         "kopf": "39 Prozent: Familie",
+         "text": "Oder die Partnerschaft."
+        },
+        {
+         "kopf": "32 Prozent: Bürokratie",
+         "text": "Aufwendige Verfahren."
+        },
+        {
+         "kopf": "30 Prozent: Vorlieben",
+         "text": "Zum Beispiel Klima oder Lebensart."
+        }
+       ],
+       "quelle": "IAB-Kurzbericht 10/2026, 403 Befragte, mehrere Antworten möglich"
+      },
+      {
+       "typ": "zahl",
+       "label": "Der Koffer hat Wurzeln",
+       "zahl": "53 %",
+       "text": "der weggezogenen Eingewanderten hätten rückblickend gern länger oder für immer in Deutschland gelebt.",
+       "quelle": "IAB-Kurzbericht 10/2026, 403 Befragte"
+      },
+      {
+       "typ": "einordnung",
+       "label": "Vorsicht bei Rekorden",
+       "titel": "Was die Zahl nicht sagt.",
+       "text": "Seit 2016 zählen auch Deutsche mit, deren neuer Wohnort unbekannt ist. Vergleiche mit Jahren vor 2016 führen in die Irre. Und viele gehen nur für einige Jahre.",
+       "quelle": "Statistisches Bundesamt, 2018; Uni Duisburg-Essen, 2019"
+      },
+      {
+       "typ": "cta",
+       "frage": "Was müsste sich ändern, damit mehr Menschen bleiben?",
+       "zeilen": [
+        "Schick es jemandem, der gegangen ist.",
+        "Das ganze Dossier: Link in der Bio."
+       ]
+      }
+     ]
+    },
+    "bild": {
+     "src": "bild-auswandern-2026-12-26.jpg",
+     "w": 1200,
+     "h": 1000,
+     "alt": "Illustration: Ein roter Koffer steht auf einem Bahnsteig, aus seinem Boden wachsen Wurzeln in die Erde.",
+     "unter": "Illustration, KI-generiert, kein Foto."
+    }
    }
   ],
   "motiv": "koffer"
