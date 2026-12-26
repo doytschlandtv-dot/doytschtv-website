@@ -24,7 +24,101 @@ window.BRIEFINGS = [
    ]
   },
   "abend": null,
-  "karussells": [],
+  "karussells": [
+   {
+    "zusatz": true,
+    "thema": "Paket verschicken: Am Schalter bis zu 2 Euro teurer",
+    "caption": "Ab 1. Januar 2027 kosten DHL-Päckchen und -Pakete am Schalter mehr. Neu ist: Dieselbe Sendung kostet weniger, wenn du die Marke online oder in der Post & DHL App kaufst.\n\nInnerhalb Deutschlands, Schalter / online (bisher):\nPäckchen S: 5,19 / 4,49 Euro (4,19)\nPäckchen M: 5,79 / 5,19 Euro (5,19)\nPaket bis 2 Kilo: 6,79 / 6,19 Euro (6,19, gab es nur online)\nPaket bis 5 Kilo: 8,29 / 7,69 Euro (7,69)\nPaket bis 10 Kilo: 12,49 / 11,49 Euro (10,49)\nPaket bis 20 Kilo: 20,99 / 19,99 Euro (18,99)\n\nAchtung beim Gewicht: Päckchen dürfen nur noch 1 statt 2 Kilo wiegen, Päckchen S nur noch 5 statt 10 Zentimeter hoch sein. Dafür sind Sendungsverfolgung und 20 Euro Haftung dabei. Alles darüber ist ein Paket.\n\nDu hast noch gekaufte Marken? Sie gelten weiter, aber mit den neuen Maßen und Gewichten. Die Bundesnetzagentur hat die Preise vorläufig genehmigt.\n\nSchick das jemandem, der oft Pakete verschickt. Folge uns: Wir erklären regelmäßig, was sich für dich ändert. Quellen auf unserer Website, Link in der Bio.\n\nMit KI erstellt und automatisch veröffentlicht.",
+    "hashtags": "#doytschlandtv #paket #dhl #porto #januar2027",
+    "slides": [
+     {
+      "typ": "cover",
+      "titel": "Paket verschicken: Am Schalter bis zu 2 Euro teurer",
+      "kicker": "DHL · Ab 1. Januar",
+      "bild": {
+       "url": "cover-paketpreise-2026-12-26.jpg"
+      }
+     },
+     {
+      "typ": "betrifft",
+      "label": "Versand in Deutschland",
+      "titel": "Das zahlst du am Schalter.",
+      "punkte": [
+       {
+        "kopf": "Päckchen S: 5,19 Euro",
+        "text": "Bisher 4,19 Euro."
+       },
+       {
+        "kopf": "Paket bis 5 Kilo: 8,29 Euro",
+        "text": "Bisher 7,69 Euro."
+       },
+       {
+        "kopf": "Paket bis 10 Kilo: 12,49 Euro",
+        "text": "Bisher 10,49 Euro."
+       }
+      ],
+      "quelle": "Bundesnetzagentur, 18.12.2026; Deutsche Post, Preise ab 1.1.2027"
+     },
+     {
+      "typ": "zahl",
+      "label": "Ein Beispiel",
+      "zahl": "2,60 Euro",
+      "text": "mehr am Schalter: für ein kleines Geschenk mit 1,5 Kilo. Päckchen dürfen nur noch 1 statt 2 Kilo wiegen. Aus deinem Päckchen wird ein Paket.",
+      "quelle": "Eigene Rechnung nach Deutsche Post: Paket bis 2 Kilo 6,79 Euro statt Päckchen S 4,19 Euro"
+     },
+     {
+      "typ": "betrifft",
+      "label": "Gleiche Filiale, kleinerer Preis",
+      "titel": "So zahlst du weniger.",
+      "punkte": [
+       {
+        "kopf": "Marke in der App kaufen",
+        "text": "60 Cent bis 1 Euro günstiger."
+       },
+       {
+        "kopf": "QR-Code zeigen",
+        "text": "Die Filiale druckt die Marke für dich aus."
+       },
+       {
+        "kopf": "Alte Marken aufheben",
+        "text": "Sie gelten weiter, mit neuen Maßen und Gewichten."
+       }
+      ],
+      "quelle": "Deutsche Post, Preise ab 1.1.2027; DHL, Mobile Paketmarke und Hilfe-Seite"
+     },
+     {
+      "typ": "cover",
+      "titel": "An eine Packstation: online noch mal 20 Cent weniger",
+      "kicker": "Versand in Deutschland",
+      "bild": {
+       "url": "cover-packstation-2026-12-26.jpg"
+      }
+     },
+     {
+      "typ": "fakten",
+      "label": "Für Familie im Ausland",
+      "titel": "Paket in die Türkei: 35,99 Euro",
+      "text": "Am Schalter, bis 5 Kilo. Bisher sind es 32,99 Euro. Online zahlst du 30,99 Euro. In EU-Länder bleiben die Preise gleich.",
+      "quelle": "DHL, Preisliste ab 1.1.2027 (Zone 3) und Länderzonen; Deutsche Post"
+     },
+     {
+      "typ": "einordnung",
+      "label": "Hintergrund",
+      "titel": "Warum wird es teurer?",
+      "text": "DHL nennt höhere Kosten für Löhne und Energie. Die Bundesnetzagentur hat die Preise vorläufig genehmigt. Endgültig entscheiden kann sie im Frühjahr.",
+      "quelle": "DHL Group, 13.11.2026; Bundesnetzagentur, 18.12.2026"
+     },
+     {
+      "typ": "cta",
+      "frage": "Schalter oder App?",
+      "zeilen": [
+       "Schick das jemandem, der oft Pakete packt.",
+       "Folge uns: Wir erklären, was sich ändert."
+      ]
+     }
+    ]
+   }
+  ],
   "storys": [
    {
     "zusatz": true,
@@ -52,6 +146,27 @@ window.BRIEFINGS = [
      }
     ],
     "quelle": "tagesschau.de, 26.12.2026; bundesregierung.de, Stand 22.12.2026 · Mit KI erstellt"
+   },
+   {
+    "zusatz": true,
+    "art": "nachricht",
+    "band": "Erklärt",
+    "kicker": "DHL · Versand in Deutschland",
+    "titel": "Paket ab Januar: Bis zu 2 Euro teurer am Schalter",
+    "rot": "2 Euro teurer",
+    "text": "Mit einer Marke aus der App zahlst du 60 Cent bis 1 Euro weniger, auch in der Filiale. Mehr im Karussell, Link in der Bio.",
+    "quelle": "Bundesnetzagentur; Deutsche Post · Mit KI erstellt",
+    "theme": "dark",
+    "bild": {
+     "url": "bild-paketpreise-2026-12-26.jpg",
+     "karte": true,
+     "fokus": 0.5,
+     "unter": "Quelle: Deutsche Post · Foto: Meanwell Packaging, CC BY 2.0 · Mit KI erstellt",
+     "urheber": "Meanwell Packaging",
+     "lizenz": "CC BY 2.0",
+     "quelle": "Flickr über Wikimedia Commons",
+     "seite": "https://commons.wikimedia.org/wiki/File:Handing_a_package_over_for_delivery.jpg"
+    }
    }
   ]
  },
