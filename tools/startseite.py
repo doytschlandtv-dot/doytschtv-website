@@ -64,6 +64,12 @@ def beitraege(B):
     """Alle Karussells, neueste zuerst."""
     return [(d["datum"], k) for d in B for k in reversed(d.get("karussells") or []) if not k["thema"].startswith("Morning Briefing")]
 
+def neueste(B, D):
+    """Startseite: Karussells und Dossiers mit Karussell gemischt, neueste zuerst; am selben Tag steht das Dossier vorn. (Karussell, Adresse)"""
+    o = [(f["datum"], f["karussell"], f'/dossier/{f["id"]}.html') for r in D for f in r.get("folgen") or [] if f.get("karussell")]
+    o += [(d, k, beitrag_pfad(d, k["thema"])) for d, k in beitraege(B)]
+    return [x[1:] for x in sorted(o, key=lambda x: x[0], reverse=True)]
+
 def satz(k):
     """Erster vollständiger Satz der Beschreibung für das große Titelbild, höchstens 120 Zeichen."""
     import re
@@ -78,13 +84,13 @@ def kurzwort(kicker, sonst, i=0):
     w = (kicker or "").split(" · ")[i].strip()
     return w if 0 < len(w) <= 18 else sonst
 
-def kachel(datum, k, NW, art=""):
+def kachel(k, url, NW, art=""):
     img, nw = titelbild(k, NW); ki = "KI-" in nw
     ressort = kurzwort(k["slides"][0].get("kicker"), "Nachrichten")
     foto = f'<span class="foto{" karte" if img and not img.startswith("start/") else ""}"><img src="{e(img)}" alt="" {"fetchpriority=high" if art == "held" else "loading=lazy"}>' + ('<i class="ki">KI-Bild</i>' if ki else "") + "</span>" if img else '<span class="foto leer" aria-hidden="true"><i>D</i></span>'
     vor = f'<span class="vor">{e(satz(k))}</span>' if art and satz(k) else ""
     nw_ = f'<small>{e(nw.split(", Wikimedia")[0].split(" · Statistisches")[0])}</small>' if nw and not ki else ""
-    return f'<a class="kachel {art}" href="{beitrag_pfad(datum, k["thema"])}">{foto}<span class="wort"><span class="res">{e(ressort)}</span><b>{e(k["thema"])}</b>{vor}{nw_}</span></a>'
+    return f'<a class="kachel {art}" href="{e(url)}">{foto}<span class="wort"><span class="res">{e(ressort)}</span><b>{e(k["thema"])}</b>{vor}{nw_}</span></a>'
 
 def zeile(titel, info, url): return f'<li><a href="{e(url)}"><span><b>{e(titel)}</b><small>{e(info)}</small></span>{PFEIL}</a></li>'
 def kopf(t, url, wort="Alle"): return f'<div class="reihe"><h2>{t}</h2><a href="{url}">{wort}<span class="sr"> {t}</span></a></div>'
@@ -121,7 +127,7 @@ def briefing(B, T):
     return o, "Tagesrückblick" if art == "abend" else "Morning Briefing", url
 
 def start(B, K, E, D, T):
-    NW = nachweise(B); L = beitraege(B); tag = B[0]
+    NW = nachweise(B); L = neueste(B, D); tag = B[0]
     storys = [s for s in tag.get("storys") or []]
     (ROOT/"storys-heute.js").write_text("/* Von tools/startseite.py geschrieben, nicht von Hand ändern. */\nwindow.BRIEFINGS = " + json.dumps([{"datum": tag["datum"], "storys": storys}], ensure_ascii=False) + ";\n", encoding="utf-8")
     ringe = ""
@@ -134,7 +140,7 @@ def start(B, K, E, D, T):
     o = f'<div class="ringe" id="ringe" data-datum="{tag["datum"]}" hidden>{ringe}</div>'
     o += '<section class="buehne" aria-label="Neueste Beiträge"><div class="top"><div class="topband" id="topnews" tabindex="0" role="group" aria-label="Neueste Beiträge, seitlich wischen">' + "".join(kachel(*x, NW, "held" if not i else "held spaeter") for i, x in enumerate(L[:TOP])) + f'</div><div class="punkte" id="punkte" hidden><button type="button" aria-label="Vorherige Nachricht">{PFEIL}</button><span aria-live="polite"></span><button type="button" aria-label="Nächste Nachricht">{PFEIL}</button></div></div>' + "".join(kachel(*x, NW) for x in L[TOP:TOP + 2]) + "</section>"
     o += f'<section class="kurz" id="kurz"><div class="reihe"><h2>Kurz gemeldet</h2><span class="zaehl"></span><button type="button" id="kurz-p" aria-label="Automatisches Weiterblättern anhalten" hidden></button><button type="button" id="kurz-w" aria-label="Nächste Meldung">{PFEIL}</button></div><div class="meldungen" id="meldungen" tabindex="0" aria-label="Meldungen, seitlich wischen">{kurz}</div><a class="knopf bknopf" href="{bl}">{MOND if "blick" in ausgabe else SONNE}<span><b>{ausgabe}</b><small>{"Nach Tagen" if ausgabe == "Alle Briefings" else datum_lang(tag["datum"])}</small></span>{PFEIL}</a><small>Mit KI erstellt und automatisch veröffentlicht.</small></section>'
-    o += "<section>" + kopf("Nachrichten", "nachrichten.html") + '<div class="gitter">' + "".join(kachel(d, k, NW) for d, k in L[TOP + 2:TOP + 6]) + "</div></section>"
+    o += "<section>" + kopf("Nachrichten", "nachrichten.html") + '<div class="gitter">' + "".join(kachel(*x, NW) for x in L[TOP + 2:TOP + 6]) + "</div></section>"
     o += f'<section id="stimmt" hidden>{kopf("Stimmt das?", "stimmt-das.html")}<div class="frage" id="frage"></div></section>'
     o += "<section>" + kopf("Dossiers", "dossiers.html") + f'<div class="dosw">{dossiers(D, NW)}</div></section>'
     o += "<section>" + kopf("Erklärt", "erklaert.html") + '<ul class="liste">' + "".join(zeile(a["titel"], f'{a["min"]} Minuten', "erklaert.html#" + a["id"]) for a in er[:3]) + "</ul></section>"

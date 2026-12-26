@@ -167,6 +167,21 @@ window.BRIEFINGS = [
      "quelle": "Flickr über Wikimedia Commons",
      "seite": "https://commons.wikimedia.org/wiki/File:Handing_a_package_over_for_delivery.jpg"
     }
+   },
+   {
+    "zusatz": true,
+    "art": "nachricht",
+    "band": "Erklärt",
+    "kicker": "Dossier · Auswandern",
+    "titel": "1,25 Millionen Fortzüge: Wer geht und warum?",
+    "rot": "1,25 Millionen",
+    "text": "2025 kamen aber mehr Menschen, als gingen. Deutsche nannten in einer Studie vor allem den Beruf, Eingewanderte vor allem Familie und Partnerschaft. Das ganze Dossier: Link in der Bio.",
+    "quelle": "Destatis 2025; GERPS, Umzüge 2017/18; IAB 2026",
+    "theme": "dark",
+    "bild": {
+     "url": "bild-auswandern-2026-12-26.jpg",
+     "hinweis": "Illustration, KI-generiert, kein Foto"
+    }
    }
   ]
  },
