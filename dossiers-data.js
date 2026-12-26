@@ -1189,7 +1189,7 @@ window.DOSSIERS = [
     "stand": "26.12.2026",
     "karussell": {
      "thema": "Wer Deutschland verlässt und warum",
-     "caption": "Knapp 1,25 Millionen Fortzüge aus Deutschland zählte das Statistische Bundesamt 2025. Zugleich gab es rund 1,48 Millionen Zuzüge. Es kamen also mehr Menschen, als gingen.\n\nWer geht? Knapp jeder vierte Fortzug entfiel auf Deutsche. Bei ihnen wurden 2025 rund 97.000 mehr Fortzüge als Zuzüge gezählt. Mitgezählt werden seit 2016 auch Deutsche, deren neuer Wohnort unbekannt ist.\n\nWarum? Deutsche nannten in einer Studie vor allem den Beruf (Umzüge 2017 und 2018). Eingewanderte nannten 2025/26 vor allem Familie und Partnerschaft, danach Bürokratie. Diese Gründe beruhen auf 403 Befragten.\n\nKennst du jemanden, der gegangen ist? Schick es weiter. Folge uns: Wir erklären Zahlen, über die viele streiten. Das ganze Dossier mit allen Quellen steht auf unserer Website, Link in der Bio.\n\nTitelbild: Illustration, KI-generiert.",
+     "caption": "Knapp 1,25 Millionen Fortzüge aus Deutschland zählte das Statistische Bundesamt 2025. Zugleich gab es rund 1,48 Millionen Zuzüge. Es kamen also mehr Menschen, als gingen.\n\nWer geht? Knapp jeder vierte Fortzug entfiel auf Deutsche. Bei ihnen wurden 2025 rund 97.000 mehr Fortzüge als Zuzüge gezählt. Mitgezählt werden seit 2016 auch Deutsche, deren neuer Wohnort unbekannt ist.\n\nWarum? Deutsche nannten in einer Studie vor allem den Beruf (Umzüge 2017 und 2018). Eingewanderte nannten 2025/26 vor allem Familie und Partnerschaft, danach Bürokratie. Diese Gründe beruhen auf 403 Befragten.\n\nKennst du jemanden, der gegangen ist? Schick es weiter. Folge uns: Wir erklären Zahlen, über die viele streiten. Das ganze Dossier mit allen Quellen steht auf unserer Website, Link in der Bio.\n\nTitelbild: Illustration, KI-generiert. Fotos: Raimond Spekking (CC BY-SA 4.0), Angelo DeSantis (CC BY 2.0), beide Wikimedia Commons, bearbeitet.",
      "hashtags": "#doytschlandtv #auswandern #migration #deutschland #dossier",
      "slides": [
       {
@@ -1228,6 +1228,14 @@ window.DOSSIERS = [
        "quelle": "Statistisches Bundesamt, 2026, gerundet"
       },
       {
+       "typ": "cover",
+       "titel": "22.730 Fortzüge von Deutschen in die Schweiz",
+       "kicker": "Häufigstes erfasstes Ziel 2025",
+       "bild": {
+        "url": "cover-auswandern-schweiz-2026-12-26.jpg"
+       }
+      },
+      {
        "typ": "fakten",
        "label": "Warum Deutsche gehen",
        "titel": "Der Beruf steht vorn.",
@@ -1253,6 +1261,14 @@ window.DOSSIERS = [
         }
        ],
        "quelle": "IAB-Kurzbericht 10/2026, 403 Befragte, mehrere Antworten möglich"
+      },
+      {
+       "typ": "cover",
+       "titel": "60 Prozent gingen zurück, 40 Prozent zogen weiter",
+       "kicker": "Eingewanderte, die wieder gingen",
+       "bild": {
+        "url": "cover-auswandern-abflug-2026-12-26.jpg"
+       }
       },
       {
        "typ": "zahl",
