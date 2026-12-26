@@ -28,16 +28,16 @@ window.BRIEFINGS = [
    "audio": null,
    "dauer": null,
    "themen": [
-    "Ukraine: Nach der Weihnachtspause wieder Angriffe auf Kiew; Selenskyj erwartet laut ZDFheute einen größeren Angriff",
+    "Ukraine: Nach der Weihnachtspause wieder Angriffe auf Kiew; Selenskyj hält einen Großangriff vor Neujahr für möglich",
     "Flughafen München: Ministerium bestätigt Zurückweisung von Mutter und Kind nach Syrien; Pro Asyl widerspricht",
     "Südamerika: Laut Behörden mindestens 17 Tote bei Erdrutschen in Ecuador; UN erwarten El-Niño-Höhepunkt im Januar"
    ],
    "text": [
     "Guten Abend. Hier ist dein Tagesrückblick von DoytschlandTv, Samstag, 26. Dezember.",
-    "Erstens: Ukraine. Nach dem Ende der zweitägigen, von den USA vermittelten Weihnachtswaffenruhe hat Russland die Ukraine wieder mit ballistischen Raketen und Kampfdrohnen angegriffen. Kiews Bürgermeister Witali Klitschko meldete Explosionen und eine unterbrochene Wasserversorgung; laut Zivilschutz starb ein Mensch, 13 wurden verletzt. Das russische Verteidigungsministerium erklärt, die Waffenruhe sei eingehalten worden. Das US-Militärkommando Eucom berichtete von keinen großen Langstreckenangriffen beider Seiten während der Feuerpause. Für die Front nennen beide Seiten Verstöße: Russland spricht von 5.924, der ukrainische Generalstab von 7.383. Eine Korrektur zum Morning Briefing: Dort standen mindestens drei getötete Zivilisten auf ukrainischer Seite; ZDFheute nennt nach offiziellen ukrainischen Angaben inzwischen mindestens vier an Weihnachten. Präsident Selenskyj erwartet laut ZDFheute-Newsticker einen großen russischen Angriff, möglicherweise wenige Tage vor Neujahr. Weitere Feuerpausen sind für die Nacht zu Silvester sowie für den 6. und 7. Januar vereinbart. Die Angaben der Kriegsparteien lassen sich nicht unabhängig prüfen (dpa-AFX, 26.12.2026; ZDFheute, 26.12.2026).",
-    "Zweitens: Flughafen München. Das Bundesinnenministerium hat bestätigt, dass eine Syrerin und ihre vierjährige Tochter aus dem Transitbereich des Münchner Flughafens nach Syrien zurückgewiesen wurden. Die beiden waren laut Verwaltungsgericht am 14. November ohne gültige Papiere eingetroffen; sie wollten laut ihrer Anwältin zum Vater, der in Deutschland lebt. Nach Angaben des Ministeriums wurde der Asylantrag abgelehnt und dies mehrfach gerichtlich bestätigt. Der UN-Ausschuss für die Rechte des Kindes hatte zuvor gefordert, die Rückführung auszusetzen. Pro Asyl spricht von einem „Akt der Unmenschlichkeit“ und einem Völkerrechtsbruch; das ist die Bewertung der Organisation. Kritik kam auch von Abgeordneten von SPD, Grünen und Linken. Der SPD-Abgeordnete Hakan Demir hält die Zurückweisung rechtlich womöglich für korrekt, moralisch aber nicht. Unsere Einordnung: Ob eine Rückführung rechtmäßig ist, entscheiden Gerichte; bei einem vierjährigen Kind verdient die Aufforderung des UN-Kinderrechtsausschusses aber eine öffentliche Antwort der Bundesregierung (ZDFheute, 26.12.2026; dpa über Tagesspiegel, 26.12.2026).",
-    "Drittens: Unwetter in Südamerika. Bei Überschwemmungen und Erdrutschen im Nordwesten Ecuadors sind laut Behörden mindestens 17 Menschen gestorben, teilte Infrastrukturminister Roberto Luque mit; die Zahlen in den Meldungen sind nicht einheitlich. Präsident Daniel Noboa hatte Mitte Dezember einen 90-tägigen Notstand ausgerufen. Die UN erwarten laut ZDFheute, dass das aktuelle El-Niño-Phänomen im Januar seinen Höhepunkt erreicht; der Artikel betont, dass nicht jedes Unwetter allein darauf zurückgeht (ZDFheute, 26.12.2026).",
-    "Morgen: Sonntag, 27. Dezember. Die dpa-AFX-Wochenvorschau nennt für Sonntag keine Termine. Laut ZDFheute-Newsticker wollen zwei Astronauten am Sonntag um 13:30 Uhr MEZ den Kühlsystem-Defekt an der Raumstation ISS reparieren. Am Montag läuft der Kongress des Chaos Computer Clubs in Hamburg weiter (dpa-AFX Wochenvorschau, Stand 18.12.2026).",
+    "Erstens: Ukraine. Nach dem Ende der zweitägigen, von den USA vermittelten Weihnachtswaffenruhe hat Russland die Ukraine wieder mit ballistischen Raketen und Kampfdrohnen angegriffen. Kiews Bürgermeister Witali Klitschko meldete Explosionen und eine unterbrochene Wasserversorgung; laut Zivilschutz starb ein Mensch, 13 wurden verletzt. Das russische Verteidigungsministerium erklärt, die Waffenruhe sei eingehalten worden. Das US-Militärkommando Eucom berichtete von keinen großen Langstreckenangriffen beider Seiten während der Feuerpause. Für die Front nennen beide Seiten Verstöße: Russland spricht von 5.924, der ukrainische Generalstab von 7.383. An den Weihnachtstagen starben nach offiziellen ukrainischen Angaben mindestens vier Zivilisten auf ukrainischer Seite. Präsident Selenskyj warnte, wenige Tage vor Neujahr könne es einen massiven russischen Angriff geben. Vereinbart sind eine weitere zweitägige Feuerpause ab der Nacht zu Silvester und eine am 6. und 7. Januar. Die Angaben der Kriegsparteien lassen sich nicht unabhängig prüfen (dpa-AFX, 26.12.2026; ZDFheute, 26.12.2026).",
+    "Zweitens: Flughafen München. Das Bundesinnenministerium hat bestätigt, dass eine Syrerin und ihre vierjährige Tochter aus dem Transitbereich des Münchner Flughafens nach Syrien zurückgewiesen wurden. Die beiden waren laut Verwaltungsgericht am 14. November ohne gültige Papiere eingetroffen; sie wollten laut ihrer Anwältin zum Vater, der in Deutschland lebt. Nach Angaben des Ministeriums wurde der Asylantrag abgelehnt und dies mehrfach gerichtlich bestätigt. Der UN-Ausschuss für die Rechte des Kindes hatte zuvor gefordert, die Rückführung auszusetzen. Zur Aufforderung des UN-Ausschusses äußerte sich das Ministerium inhaltlich nicht und verwies auf das laufende Verfahren. Pro Asyl spricht von einem „Akt der Unmenschlichkeit“ und einem Völkerrechtsbruch; das ist die Bewertung der Organisation. Kritik kam auch von Abgeordneten von SPD, Grünen und Linken. Der SPD-Abgeordnete Hakan Demir hält die Zurückweisung rechtlich womöglich für korrekt, moralisch aber nicht (ZDFheute, 26.12.2026; dpa über Tagesspiegel, 26.12.2026; nordbayern.de, 26.12.2026).",
+    "Drittens: Unwetter in Südamerika. Bei Überschwemmungen und Erdrutschen im Nordwesten Ecuadors sind laut Behörden mindestens 17 Menschen gestorben, teilte Infrastrukturminister Roberto Luque mit. Präsident Daniel Noboa hatte Mitte Dezember einen 90-tägigen Notstand ausgerufen. Die UN erwarten laut ZDFheute, dass das aktuelle El-Niño-Phänomen im Januar seinen Höhepunkt erreicht; der Artikel betont, dass nicht jedes Unwetter allein darauf zurückgeht (ZDFheute, 26.12.2026).",
+    "Morgen: Sonntag, 27. Dezember. In Hamburg beginnt der Chaos Communication Congress, er dauert bis Mittwoch. An der Raumstation ISS wollen zwei Astronauten frühestens ab 13:30 Uhr MEZ die Reparatur des Kühlsystems fortsetzen; ein weiterer Einsatz ist laut NASA möglich (NASA, 24.12.2026; EDRi).",
     "Das war der Tagesrückblick. Einen guten Abend wünscht dir DoytschlandTv."
    ],
    "quellen": [
@@ -51,7 +51,13 @@ window.BRIEFINGS = [
      "titel": "Tagesspiegel (dpa), 26.12.2026"
     },
     {
-     "titel": "dpa-AFX Wochenvorschau, Stand 18.12.2026"
+     "titel": "nordbayern.de, 26.12.2026"
+    },
+    {
+     "titel": "NASA, 24.12.2026"
+    },
+    {
+     "titel": "EDRi"
     }
    ]
   },
