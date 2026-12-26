@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><title>Reel Ausweis</title>
+<style>
+@font-face{font-family:"Inter";src:url(../../fonts/inter-latin-wght-normal.woff2);font-weight:100 900}
+@font-face{font-family:"Bodoni Moda";src:url(../../fonts/bodoni-moda-latin-opsz-normal.woff2);font-weight:400 900}
+@font-face{font-family:"Playfair Display";src:url(../../fonts/playfair-display-latin-wght-normal.woff2);font-weight:400 900}
+*{box-sizing:border-box;margin:0;padding:0;font-variation-settings:"opsz" 11 !important;font-optical-sizing:none !important}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#f8f7f2}
+#st{position:relative;width:1080px;height:1920px;overflow:hidden;background:#f8f7f2;font-family:Inter,sans-serif;color:#0a0a0a}
+.abs{position:absolute}.sc{position:absolute;inset:0;opacity:0}
+.kick{position:absolute;left:70px;top:210px;font:700 34px/1 Inter;letter-spacing:.16em;text-transform:uppercase;color:#b2231c}
+.h1{position:absolute;left:70px;right:70px;top:285px;font:700 116px/1.04 "Bodoni Moda",serif;letter-spacing:-.01em}
+.h1 b,.rot{font-weight:700;color:#b2231c}
+.q{position:absolute;left:70px;right:150px;font:500 34px/1.35 Inter;color:#5e5b53}
+.card{position:absolute;background:#fff;border-radius:40px;box-shadow:0 30px 80px rgba(0,0,0,.14)}
+.chip{display:inline-block;background:#0a0a0a;color:#f8f7f2;border-radius:16px;padding:16px 26px;font:700 34px/1 Inter;letter-spacing:.12em}
+.tab{position:absolute;left:70px;right:120px;height:136px;border-radius:26px;background:#fff;border:4px solid #0a0a0a;display:flex;align-items:center;gap:34px;padding:0 40px;font:700 58px/1 Inter}
+.tab u{text-decoration:none;font:700 66px/1 "Bodoni Moda",serif;color:#b2231c;width:56px}
+.stamp{position:absolute;font:800 92px/1 Inter;letter-spacing:.05em;padding:26px 44px;border-radius:22px;border:11px solid #b2231c;color:#b2231c;background:rgba(255,255,255,.88);white-space:nowrap}
+#end{inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:50px;opacity:0;background:#f8f7f2}
+#end img{width:760px}
+#end .cl{font:700 34px/1.2 Inter;letter-spacing:.16em;text-transform:uppercase;color:#5e5b53}
+#end .cta{font:700 104px/1.06 "Bodoni Moda",serif;text-align:center}
+#end .sm{font:500 42px/1.3 Inter;color:#3b3a36;margin-top:-16px}
+#end .hd{font:700 44px Inter;color:#b2231c}
+.ring{width:200px;height:200px;border-radius:50%;background:#b2231c;display:grid;place-items:center;color:#fff;font:700 120px/1 "Bodoni Moda",serif}
+svg{position:absolute;overflow:visible}
+</style></head><body><div id="st"></div>
+<script>
+const P=new URLSearchParams(location.search);
+const ST=document.getElementById("st");
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),seg=(t,a,b)=>cl((t-a)/(b-a));
+const eo=x=>1-Math.pow(1-x,3),eio=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2,eb=x=>{const c=1.6;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const E=(h,p=ST)=>{const d=document.createElement("div");d.innerHTML=h.trim();p.appendChild(d.firstElementChild);return p.lastElementChild};
+const $=(s,p=ST)=>p.querySelector(s);
+const inn=(el,t,a,dy=50)=>{const k=eo(seg(t,a,a+.45));el.style.opacity=k;el.style.transform=`translateY(${(1-eo(seg(t,a,a+.5)))*dy}px)`};
+const win=(el,t,a,b)=>{el.style.opacity=Math.min(eo(seg(t,a,a+.4)),1-seg(t,b-.3,b))};
+
+/* Ausweis ohne lesbare Daten, Mass 460x290 */
+const ID=(x,y,r=0,s=1)=>`<g transform="translate(${x} ${y}) rotate(${r}) scale(${s})"><rect x="6" y="12" width="460" height="290" rx="26" fill="#000" opacity=".28"/><rect width="460" height="290" rx="26" fill="#b2231c"/><rect x="34" y="78" width="138" height="172" rx="14" fill="#f8f7f2"/><circle cx="103" cy="142" r="32" fill="#b2231c"/><path d="M52 250c0-46 22-68 51-68s51 22 51 68z" fill="#b2231c"/><rect x="34" y="32" width="210" height="20" rx="10" fill="#f8f7f2" opacity=".9"/><g fill="#f8f7f2" opacity=".75"><rect x="204" y="92" width="210" height="18" rx="9"/><rect x="204" y="134" width="160" height="18" rx="9"/><rect x="204" y="176" width="190" height="18" rx="9"/><rect x="204" y="218" width="120" height="18" rx="9"/></g></g>`;
+/* Schublade von oben, Innenmass 900 breit, h hoch. Kanten: aussen schwarz, Boden creme-grau */
+const KRAM=`<g stroke-linecap="round" stroke-linejoin="round" fill="none">
+ <g transform="translate(690 120) rotate(20)" stroke="#5e5b53" stroke-width="16"><circle cx="0" cy="0" r="42"/><path d="M42 0H190M150 0v34M184 0v40"/></g>
+ <g transform="translate(110 470) rotate(-12)"><rect width="250" height="34" rx="8" fill="#0a0a0a"/><path d="M250 0l46 17-46 17z" fill="#cfcdc4"/></g>
+ <g transform="translate(620 430)"><rect width="78" height="150" rx="10" fill="#5e5b53"/><rect x="24" y="-14" width="30" height="16" rx="4" fill="#5e5b53"/><rect y="96" width="78" height="54" rx="10" fill="#0a0a0a"/></g>
+ <path d="M740 390c90-20 90 70 20 70s-60 90 30 70" stroke="#0a0a0a" stroke-width="13"/>
+ <path d="M96 90c60-40 110 10 70 50s-90-10-50-40 120 0 100 60" stroke="#5e5b53" stroke-width="12"/></g>`;
+const LADE=(h,idx,idy,idr,ids)=>`<rect x="0" y="-700" width="900" height="${h+700}" fill="#0a0a0a"/><rect x="26" y="-700" width="848" height="${h+674}" fill="#e4e1d6"/>${KRAM}${ID(idx,idy,idr,ids)}<g class="front"><rect x="-24" y="${h-4}" width="948" height="116" rx="14" fill="#0a0a0a"/><rect x="350" y="${h+40}" width="200" height="30" rx="15" fill="#cfcdc4"/></g>`;
+let n=0;
+/* Rahmen: oben die Kommode, darunter faehrt die Lade heraus (clip an der Kante) */
+const KOMM=(par,top,h)=>{const id="c"+(n++);const w=E(`<div class="abs" style="left:0;top:${top}px;width:1080px;height:${h+200}px"><svg width="1080" height="${h+200}" style="left:0;top:0"><defs><clipPath id="${id}"><rect x="0" y="40" width="1080" height="${h+400}"/></clipPath></defs><g clip-path="url(#${id})"><g class="lade">${LADE(h,250,170,-7,.98)}</g></g><rect x="40" y="0" width="1000" height="62" rx="12" fill="#5e5b53"/><rect x="40" y="46" width="1000" height="16" fill="#0a0a0a" opacity=".35"/></svg></div>`,par);const L=w.querySelector(".lade");return {w,set:(auf,wx=0)=>L.setAttribute("transform",`translate(${90+wx} ${50-(1-auf)*(h-8)})`)}};
+</script>
+<script>
+if(P.get("cover")){
+ ST.style.background="#f8f7f2";
+ E(`<svg width="1080" height="1920" style="left:0;top:0"><rect width="1080" height="1920" fill="#5e5b53"/><g transform="translate(0 -90)"><rect x="50" y="-10" width="980" height="1130" fill="#0a0a0a"/><rect x="86" y="-10" width="908" height="1100" fill="#e4e1d6"/><g transform="translate(90 250) scale(1)">${KRAM}</g>${ID(222,430,-8,1.42)}<rect x="0" y="1090" width="1080" height="930" fill="#0a0a0a"/><rect x="400" y="1130" width="280" height="38" rx="19" fill="#cfcdc4"/></g></svg>`);
+ E(`<div class="abs" style="left:70px;right:70px;top:1105px;color:#f8f7f2;font:800 122px/1.04 'Playfair Display',serif;letter-spacing:-.01em">Ausweis vergessen.<br><span style="color:#ff5a52">Und jetzt?</span></div>`);
+ E(`<div class="abs" style="left:70px;top:1560px;display:flex;align-items:center;gap:22px;color:#f8f7f2;font:700 40px 'Playfair Display',serif"><span style="width:70px;height:70px;border-radius:50%;background:#b2231c;display:grid;place-items:center;font:700 44px/1 'Bodoni Moda',serif">D</span><span>Doytschland<span style="color:#ff5a52">Tv</span></span></div>`);
+}else{
+ const x=new XMLHttpRequest();x.open("GET",P.get("cfg")||"beispiele/reel-ausweis.json",false);x.send();const C=JSON.parse(x.responseText).cue;
+ /* 1 Strasse und Hosentasche */
+ const s1=E(`<div class="sc"><div class="kick">Alltag · Recht</div><div class="h1" style="font-size:128px">Ausweis vergessen. <b class="t">Teuer?</b></div>
+ <svg width="1080" height="1920" style="left:0;top:0"><g fill="#e4e1d6"><path d="M0 1500V1010l110-90 110 90v490zM220 1500V900h190v600zM410 1500v-430l130-100 130 100v430zM670 1500V860h200v640zM870 1500v-460l105-90 105 90v460z"/></g><g fill="#f8f7f2"><rect x="70" y="1080" width="80" height="100"/><rect x="255" y="960" width="50" height="90"/><rect x="325" y="960" width="50" height="90"/><rect x="705" y="930" width="55" height="90"/><rect x="785" y="930" width="55" height="90"/><rect x="940" y="1110" width="70" height="100"/></g><rect y="1500" width="1080" height="10" fill="#0a0a0a"/>
+ <g><path d="M330 780h420v190H330z" fill="#b2231c"/><path d="M330 955h420l26 545H590l-50-390-50 390H304z" fill="#0a0a0a"/><rect x="330" y="955" width="420" height="34" fill="#5e5b53"/><rect x="512" y="950" width="56" height="44" rx="8" fill="#cfcdc4"/><path d="M250 1500h240v44H236c-10-26 0-40 14-44zM590 1500h240c14 4 24 18 14 44H590z" fill="#5e5b53"/>
+ <path d="M334 1010l104 22M746 1010l-104 22" stroke="#5e5b53" stroke-width="10"/>
+ <g class="p1"><path d="M326 1012l106 20-14 150c-6 44-84 40-96-6z" fill="#fff" stroke="#0a0a0a" stroke-width="7"/></g><g class="p2"><path d="M754 1012l-106 20 14 150c6 44 84 40 96-6z" fill="#fff" stroke="#0a0a0a" stroke-width="7"/></g>
+ <path d="M330 790c-70 50-96 130-70 226M750 790c70 50 96 130 70 226" stroke="#b2231c" stroke-width="66" fill="none" stroke-linecap="round"/><circle cx="262" cy="1030" r="35" fill="#e0b48f"/><circle cx="818" cy="1030" r="35" fill="#e0b48f"/></g></svg></div>`);
+ /* 2 Signatur */
+ const s2=E(`<div class="sc"><div class="h1 a" style="top:640px;font-size:100px">Lass mich das mal erklären</div><div class="h1 b rot" style="top:900px;font-size:196px;line-height:1">auf<br>Doytsch.</div><div class="abs l" style="left:70px;top:1330px;height:14px;width:640px;background:#0a0a0a;transform-origin:0 0"></div></div>`);
+ /* 3 Schublade */
+ const s3=E(`<div class="sc"><div class="kick">Ab 16 · Deutsche</div><div class="h1 u" style="font-size:104px">Ab 16:<br><b>gültiger Ausweis</b></div><div class="h1 a" style="font-size:106px;white-space:nowrap">Besitzen: <b>ja.</b></div><div class="h1 b" style="top:410px;font-size:106px;white-space:nowrap">Dabeihaben: <b>nein.</b></div><div class="h1 v" style="font-size:92px">Personalausweis <b>oder Reisepass</b></div><div class="q" style="top:1560px">§ 1 Personalausweisgesetz. In der Regel, Ausnahmen gleich.</div></div>`);
+ const k3=KOMM(s3,640,680);
+ /* 4 Kontrolle */
+ const s4=E(`<div class="sc"><div class="kick">Der Haken</div><div class="h1" style="font-size:108px">Die Schublade <b>klemmt.</b></div></div>`);
+ const k4=KOMM(s4,590,680);
+ const a4=E(`<div class="card" style="left:70px;right:70px;top:1040px;padding:54px 56px 50px"><span class="chip">KONTROLLE</span><div style="font:700 66px/1.14 Inter;margin-top:36px">Identität nicht feststellbar:<br><span class="rot">mit zur Wache.</span></div><div style="font:500 34px/1.35 Inter;color:#5e5b53;margin-top:30px">Möglich, wenn die Polizei prüfen darf.<br>§§ 163b, 163c StPO</div></div>`,s4);
+ /* 5 Liste */
+ const s5=E(`<div class="sc"><div class="kick">Bei der Arbeit</div><div class="h1">Hier muss <b>er mit.</b></div>${["Bau","Restaurant","Friseur","Lieferdienst","Taxi"].map((x,i)=>`<div class="tab" style="top:${470+i*164}px"><u>${i+1}</u><span>${x}</span></div>`).join("")}<div class="abs bg" style="left:70px;top:1322px;background:#b2231c;color:#fff;border-radius:26px;padding:34px 42px;font:700 54px/1 Inter">Sonst droht ein Bußgeld.</div><div class="q" style="top:1480px">Liste nicht vollständig.<br>§ 2a Schwarzarbeitsbekämpfungsgesetz</div></div>`);
+ const tabs=[...s5.querySelectorAll(".tab")];
+ /* 6 Ablaufdatum */
+ const s6=E(`<div class="sc"><div class="kick">Schau aufs Datum</div><div class="h1" style="font-size:104px">Kein gültiger Ausweis oder Pass: <b>Bußgeld möglich</b></div><div class="card a" style="left:70px;right:70px;top:760px;height:560px;padding:60px"><div style="font:700 34px/1 Inter;letter-spacing:.14em;color:#5e5b53">GÜLTIG BIS</div><div style="font:700 148px/1 'Bodoni Moda',serif;margin-top:34px;white-space:nowrap">14.03.2025</div><div style="margin-top:56px;height:22px;width:560px;border-radius:11px;background:#e4e1d6"></div><div style="margin-top:28px;height:22px;width:400px;border-radius:11px;background:#e4e1d6"></div></div><div class="stamp" style="left:190px;top:1130px">ABGELAUFEN</div><div class="q" style="top:1420px">Erfundenes Datum als Beispiel.<br>§ 32 Personalausweisgesetz</div></div>`);
+ /* 7 Frage */
+ const s7=E(`<div class="sc"><div class="kick">Deine Antwort</div><div class="h1" style="font-size:132px">Wo ist deiner <b>gerade?</b></div></div>`);
+ const k7=KOMM(s7,640,680);
+ const end=E(`<div id="end" class="abs"><div class="ring"><span>D</span></div><img src="../../logo.png" alt=""><p class="cl">Deutschland. Auf den Punkt.</p><p class="cta">Wo ist deiner<br><span class="rot">gerade?</span></p><p class="sm">Schreib es in die Kommentare.</p><p class="hd">@doytschlandtv · doytschtv.de</p></div>`);
+ window.render=t=>{
+  s1.style.opacity=1-seg(t,C.sig-.3,C.sig);
+  $(".t",s1).style.opacity=eo(seg(t,C.teuer-.1,C.teuer+.35));
+  const p=eb(seg(t,C.zuhause-.1,C.zuhause+.45));
+  $(".p1",s1).setAttribute("transform",`translate(380 1022) scale(1 ${Math.max(.02,p)}) translate(-380 -1022)`);$(".p2",s1).setAttribute("transform",`translate(700 1022) scale(1 ${Math.max(.02,p)}) translate(-700 -1022)`);
+  win(s2,t,C.sig,C.ab16);inn($(".a",s2),t,C.sig);inn($(".b",s2),t,C.doytsch);$(".l",s2).style.transform=`scaleX(${eo(seg(t,C.doytsch+.3,C.doytsch+1))})`;
+  win(s3,t,C.ab16,C.kontrolle);k3.set(.02+.98*eio(seg(t,C.ab16+.2,C.ab16+1.5))-.4*eio(seg(t,C.haken-.5,C.haken+.4)));
+  $(".u",s3).style.opacity=Math.min(eo(seg(t,C.ab16+.2,C.ab16+.6)),1-seg(t,C.perso-.3,C.perso-.05));const v=$(".v",s3);v.style.opacity=Math.min(eo(seg(t,C.perso-.05,C.perso+.35)),1-seg(t,C.besitzen-.45,C.besitzen-.1));
+  inn($(".a",s3),t,C.besitzen);inn($(".b",s3),t,C.dabei);
+  win(s4,t,C.kontrolle,C.jobs);
+  const o=eio(seg(t,C.kontrolle+.1,C.kontrolle+.8)),w=seg(t,C.kontrolle+.8,C.kontrolle+1.5);k4.set(.02+.6*o,w>0&&w<1?Math.sin(w*Math.PI*6)*14*(1-w):0);
+  inn(a4,t,C.wache,120);
+  win(s5,t,C.jobs,C.auch);tabs.forEach((e,i)=>{const k=eo(seg(t,C.items[i]-.1,C.items[i]+.35));e.style.opacity=t>=C.items[i]-.1?1:0;e.style.transform=`translateX(${(1-k)*900}px)`});inn($(".bg",s5),t,C.sonst);
+  win(s6,t,C.auch,C.frage);inn($(".a",s6),t,C.auch+.2,100);
+  const z=$(".stamp",s6),sk=seg(t,C.stempel,C.stempel+.28);z.style.opacity=seg(t,C.stempel,C.stempel+.1);z.style.transform=`rotate(${-7+(1-sk)*4}deg) scale(${1+1.1*(1-eo(sk))})`;
+  win(s7,t,C.frage,C.war-.05);k7.set(1-.98*eio(seg(t,C.frage+.5,C.war-.45)));
+  end.style.opacity=eo(seg(t,C.war-.1,C.war+.4));
+ };
+ render(0);
+}
+</script></body></html>
