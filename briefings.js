@@ -199,6 +199,99 @@ window.BRIEFINGS = [
       ]
      }
     ]
+   },
+   {
+    "zusatz": true,
+    "thema": "Kriegsdienst verweigern: 3 Unterlagen, 1 Adresse",
+    "caption": "Kriegsdienst verweigern: Wie geht das eigentlich? Wir erklären den Weg. Ob du ihn gehst, ist deine Entscheidung.\n\nSo läuft der Antrag:\n1. Drei Unterlagen: ein kurzes, unterschriebenes Anschreiben mit Verweis auf Artikel 4 Absatz 3 Grundgesetz, ein vollständiger tabellarischer Lebenslauf und deine ausführliche persönliche Begründung. Mustertexte und KI-Texte zählen laut Bundesamt nicht als eigene Beweggründe.\n2. Eine Adresse: Bundesamt für das Personalmanagement der Bundeswehr, Wehrersatzbehörde, Militärringstraße 1000, 50737 Köln. Schriftlich oder zur Niederschrift, also vor Ort zu Protokoll.\n3. Die Entscheidung trifft ein anderes Amt: das Bundesamt für Familie und zivilgesellschaftliche Aufgaben. Schick den Antrag nicht dorthin, es darf ihn nicht annehmen und nicht weiterleiten.\n\nGut zu wissen: Wer noch nicht gedient hat, kann den Antrag grundsätzlich frühestens sechs Monate vor dem 18. Geburtstag stellen. Grundsätzlich gehört eine Musterung dazu. Wer nicht gedient hat und vor dem 1. Januar 2010 geboren ist, dessen Antrag kann auch ohne Musterung weitergeleitet werden. Dann soll spätestens neun Monate nach Eingang bei der Bundeswehr entschieden sein. Fehlt etwas, hast du nach der Aufforderung einen Monat Zeit, sonst wird der Antrag abgelehnt.\n\nDer Antrag befreit nicht vom Fragebogen und nicht von der Musterung. Der Wehrdienst ist zurzeit freiwillig.\n\nStand: 27.12.2026. Wer schon gedient hat, soll den Antrag bald beim Karrierecenter der Bundeswehr stellen. Das hat der Bundestag im Dezember beschlossen, in Kraft ist es noch nicht. Bis dahin gilt die Kölner Adresse für alle.\n\nSchick das jemandem, der gerade 18 wird. Folge uns: Wir erklären, wie es geht. Quellen auf unserer Website, Link in der Bio. Text und Titelbild mit KI erstellt.",
+    "hashtags": "#doytschlandtv #kriegsdienstverweigerung #wehrdienst #bundeswehr #grundgesetz",
+    "slides": [
+     {
+      "typ": "cover",
+      "titel": "Kriegsdienst verweigern: 3 Unterlagen, 1 Adresse",
+      "kicker": "So läuft der Antrag",
+      "bild": {
+       "url": "cover-kriegsdienst-antrag-2026-12-27.jpg"
+      }
+     },
+     {
+      "typ": "betrifft",
+      "label": "Was hineingehört",
+      "titel": "Drei Unterlagen gehören in den Umschlag.",
+      "punkte": [
+       {
+        "kopf": "Anschreiben",
+        "text": "Kurz, unterschrieben, mit Verweis auf Artikel 4 Absatz 3 Grundgesetz."
+       },
+       {
+        "kopf": "Lebenslauf",
+        "text": "Tabellarisch und vollständig."
+       },
+       {
+        "kopf": "Begründung",
+        "text": "Ausführlich, persönlich, selbst geschrieben. KI-Texte zählen nicht."
+       }
+      ],
+      "quelle": "§ 2 Kriegsdienstverweigerungsgesetz (KDVG); Bundesamt BAFzA, Abruf 27.12.2026"
+     },
+     {
+      "typ": "fakten",
+      "label": "Wohin damit",
+      "titel": "Der Antrag geht an die Bundeswehr.",
+      "text": "Bundesamt für das Personalmanagement der Bundeswehr, Wehrersatzbehörde, Militärringstraße 1000, 50737 Köln. Schriftlich oder vor Ort zu Protokoll.",
+      "quelle": "§ 2 KDVG; BAFzA, Abruf 27.12.2026"
+     },
+     {
+      "typ": "betrifft",
+      "label": "Wer entscheidet",
+      "titel": "Entscheiden darf ein anderes Amt.",
+      "punkte": [
+       {
+        "kopf": "Bundeswehr",
+        "text": "Bestätigt den Eingang und leitet den Antrag weiter."
+       },
+       {
+        "kopf": "Bundesamt BAFzA",
+        "text": "Entscheidet. Direkt annehmen darf es den Antrag nicht."
+       },
+       {
+        "kopf": "Fehlt etwas?",
+        "text": "Ein Monat Zeit nach der Aufforderung, sonst Ablehnung."
+       }
+      ],
+      "quelle": "§§ 2 und 7 KDVG; BAFzA (Bundesamt für Familie und zivilgesellschaftliche Aufgaben)"
+     },
+     {
+      "typ": "cover",
+      "titel": "Das Recht zu verweigern steht im Grundgesetz",
+      "kicker": "Seit 1949",
+      "bild": {
+       "url": "cover-kriegsdienst-artikel4-2026-12-27.jpg"
+      }
+     },
+     {
+      "typ": "zahl",
+      "label": "Wie lange es dauert",
+      "zahl": "9 Monate",
+      "text": "soll es höchstens dauern, wenn der Antrag ohne Musterung weitergeht. Das ist möglich, wenn du nicht gedient hast und vor 2010 geboren bist.",
+      "quelle": "§ 13 KDVG"
+     },
+     {
+      "typ": "einordnung",
+      "label": "Was er nicht ändert",
+      "titel": "Der Fragebogen bleibt Pflicht.",
+      "text": "Deutsche Männer ab Jahrgang 2008 müssen ihn auch mit Antrag ausfüllen. Und wer zur Musterung geladen wird, muss hingehen. Der Wehrdienst selbst ist zurzeit freiwillig.",
+      "quelle": "Bundeswehr, Abruf 26.12.2026; § 3 KDVG"
+     },
+     {
+      "typ": "cta",
+      "frage": "Kanntest du die Adresse?",
+      "zeilen": [
+       "Ob du den Antrag stellst, entscheidest du.",
+       "Folge uns: Wir erklären, wie es geht."
+      ]
+     }
+    ]
    }
   ],
   "storys": [
@@ -269,6 +362,24 @@ window.BRIEFINGS = [
      "lizenz": "CC BY-SA 3.0 de",
      "quelle": "Wikimedia Commons",
      "seite": "https://commons.wikimedia.org/wiki/File:2015-12_SPD_Bundesparteitag_by_Olaf_Kosinsky-13.jpg"
+    }
+   },
+   {
+    "zusatz": true,
+    "art": "nachricht",
+    "band": "Erklärt",
+    "kicker": "Kriegsdienst verweigern: der Antrag",
+    "titel": "3 Unterlagen, 1 Adresse",
+    "rot": "1 Adresse",
+    "text": "Der Antrag geht an die Bundeswehr. Entscheiden darf ein anderes Amt. Mehr im Karussell, Link in der Bio.",
+    "quelle": "§ 2 KDVG; BAFzA · Mit KI erstellt",
+    "theme": "dark",
+    "bild": {
+     "url": "bild-kriegsdienst-antrag-2026-12-27.jpg",
+     "karte": true,
+     "fokus": 0.2,
+     "unter": "Quelle: § 2 KDVG; BAFzA · Mit KI erstellt · Illustration, KI-generiert, kein Foto",
+     "hinweis": "Illustration, KI-generiert, kein Foto"
     }
    }
   ]
