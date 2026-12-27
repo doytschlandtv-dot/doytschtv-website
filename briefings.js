@@ -9,18 +9,18 @@ window.BRIEFINGS = [
     "Serbien: Das Land wählt heute einen neuen Präsidenten; Vucics Partei SNS ruft laut Stuttgarter Zeitung zum Boykott auf",
     "Migration: Laut Bundesinnenministerium sind eine Syrerin und ihre vierjährige Tochter aus dem Münchner Flughafen-Transit nach Syrien zurückgewiesen worden",
     "Gesundheit: Ab 1. Januar zahlen gesetzlich Versicherte laut vdek mehr dazu, im Krankenhaus 15 statt 10 Euro pro Tag",
-    "Libanon: Israel meldet einen Angriff nahe Beirut; ob der Hisbollah-Generalstabschef getötet wurde, ist laut Militär unklar",
-    "Heute und diese Woche: Heute wählt Serbien; am Montag läuft der CCC-Kongress in Hamburg weiter; am Mittwoch erscheint das Protokoll der US-Notenbank"
+    "Libanon: Die Hisbollah bestätigt den Tod eines hochrangigen Kommandeurs bei einem israelischen Angriff südlich von Beirut",
+    "Heute und diese Woche: Serbien wählt; in Hamburg beginnt der CCC-Kongress; am Mittwoch erscheint das Protokoll der US-Notenbank"
    ],
    "text": [
     "Guten Morgen. Hier ist dein Morning Briefing von DoytschlandTv für Sonntag, den 27. Dezember.",
-    "Serbien: Das Land wählt heute einen neuen Präsidenten. Das Amt ist frei, seit Aleksandar Vucic im September zurückgetreten ist, um als Ministerpräsident zu kandidieren; eine weitere Kandidatur als Präsident wäre ihm wegen der Amtszeitbegrenzung nicht erlaubt gewesen. Als einziger namentlich genannter Kandidat tritt der Chemieprofessor Radomir Saicic für die Studentenliste an. Vucic ruft zum Boykott der Wahl auf, seine Partei SNS stellt keinen eigenen Kandidaten auf und nennt die Wahl laut Stuttgarter Zeitung eine Farce. (SRF, 07.12.2026; Stuttgarter Zeitung, 03.12.2026)",
+    "Serbien: Das Land wählt heute einen neuen Präsidenten. Das Amt ist frei, seit Aleksandar Vucic im September zurückgetreten ist, um als Ministerpräsident zu kandidieren; eine weitere Kandidatur als Präsident wäre ihm wegen der Amtszeitbegrenzung nicht erlaubt gewesen. Drei Kandidaten treten an: der Chemieprofessor Radomir Saicic für die Studentenliste, der Sozialistenchef Ivica Dacic und der Unternehmer Bogoljub Karic. Vucic ruft zum Boykott der Wahl auf, seine Partei SNS stellt keinen eigenen Kandidaten auf und nennt die Wahl laut Stuttgarter Zeitung eine Farce. (SRF, 07.12.2026; Stuttgarter Zeitung, 03.12.2026; Al Jazeera, 26.12.2026; Euronews, 26.12.2026)",
     "Migration: Das Bundesinnenministerium bestätigt, dass eine Syrerin und ihre vierjährige Tochter aus dem Transitbereich des Münchner Flughafens nach Syrien zurückgewiesen wurden. Die beiden waren am 14. November ohne gültige Papiere in München gelandet. Laut dpa lehnte das Bundesamt für Migration und Flüchtlinge die Asylanträge als offensichtlich unbegründet ab; Klage und Eilantrag der Mutter scheiterten vor dem Verwaltungsgericht München, das die Unterbringung im Transit für rechtmäßig hielt. Der Bayerische Flüchtlingsrat hatte sie als haftähnlich kritisiert, das Innenministerium hält die Vorgaben für erfüllt. Ein erster Abschiebeversuch per Linienflug war zuvor abgebrochen worden. (ZDFheute Newsticker, 26.12.2026; dpa über news.de, 21.12.2026)",
     "Gesundheit: Zum Jahreswechsel steigen mehrere Zuzahlungen für gesetzlich Versicherte. Laut dem Ersatzkassenverband vdek (Stand 22.12.2026) kosten Arzneimittel ab 1. Januar 10 Prozent des Preises, mindestens 7,50 und höchstens 15 Euro; bisher lag die Spanne bei 5 bis 10 Euro. Im Krankenhaus werden 15 statt 10 Euro pro Tag fällig, nach dpa weiter für höchstens 28 Tage im Kalenderjahr. Der Festzuschuss für Zahnersatz sinkt von 60 auf 50 Prozent, mit lückenlos geführtem Bonusheft über fünf Jahre von 70 auf 60 Prozent; für Menschen mit geringem Einkommen gibt es eine Härtefallregelung. (vdek, 22.12.2026; dpa über Ökotest, 21.12.2026)",
-    "Libanon: Israel meldet einen Luftangriff im Libanon, bei dem der Generalstabschef der Hisbollah getötet worden sein könnte. Laut ZDFheute ist nach Angaben des israelischen Militärs noch unklar, ob er tot ist. Eine unabhängige Bestätigung liegt in den gelesenen Quellen nicht vor; es handelt sich um Angaben einer Konfliktpartei. (ZDFheute Newsticker, 26.12.2026)",
+    "Libanon: Die Hisbollah hat am frühen Sonntag bestätigt, dass ihr hochrangiger Kommandeur Abu Issa bei einem israelischen Luftangriff südlich von Beirut getötet wurde. Ein israelischer Militärvertreter nennt ihn den Generalstabschef der Miliz. Der Angriff am Samstag war laut Reuters der nächste an der Hauptstadt seit der Waffenruhe vom Juni. (AFP über Arab News, 27.12.2026; Reuters über Al-Monitor, 27.12.2026)",
     "Zahl des Tages: 15. So viele Euro beträgt ab 1. Januar die Zuzahlung pro Krankenhaustag für Erwachsene, bisher sind es 10 Euro (vdek, Stand 22.12.2026).",
-    "Heute: Serbien wählt einen neuen Präsidenten. Laut ZDFheute sollen zwei Astronauten am Sonntag ein defektes Kühlsystem der Raumstation ISS reparieren. Die dpa-AFX-Wochenvorschau nennt für Sonntag keine weiteren Termine (ariva.de).",
-    "Diese Woche: Am Montag, 28. Dezember, läuft der Chaos Communication Congress in Hamburg weiter; er endet am Mittwoch, 30. Dezember. Am Mittwochabend, 20 Uhr MEZ, erscheint das Protokoll der US-Notenbanksitzung vom 9. Dezember. An Silvester ist die Börse Frankfurt geschlossen, am Neujahrstag sind die Börsen weltweit geschlossen (dpa-AFX Wochenvorschau, ariva.de)."
+    "Heute: Serbien wählt einen neuen Präsidenten. In Hamburg beginnt heute der Chaos Communication Congress, er dauert bis Mittwoch, 30. Dezember (events.ccc.de). Zwei Astronauten sollen heute bei einem zweiten Außeneinsatz weiter am defekten Kühlsystem der Raumstation ISS arbeiten; ein dritter Einsatz ist möglich (Starlust; NASA-Blog, 24.12.2026).",
+    "Diese Woche: Am Mittwochabend, 30. Dezember, 20 Uhr MEZ, erscheint das Protokoll der US-Notenbanksitzung vom 9. Dezember. An Silvester ist die Börse Frankfurt geschlossen, am Neujahrstag sind die Börsen weltweit geschlossen (dpa-AFX Wochenvorschau, ariva.de)."
    ]
   },
   "abend": null,
@@ -48,10 +48,10 @@ window.BRIEFINGS = [
      },
      {
       "kopf": "Libanon",
-      "text": "Israel meldet Angriff; ob der Hisbollah-Stabschef tot ist, ist laut Militär unklar."
+      "text": "Hisbollah bestätigt: Kommandeur bei israelischem Angriff südlich von Beirut getötet."
      }
     ],
-    "quelle": "ZDFheute 26.12.2026; vdek 22.12.2026; Stuttgarter Zeitung 03.12.2026 · Mit KI erstellt"
+    "quelle": "ZDFheute 26.12.2026; vdek 22.12.2026; StZ 03.12.2026; AFP 27.12.2026 · Mit KI erstellt"
    }
   ]
  },
