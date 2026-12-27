@@ -122,7 +122,7 @@ window.BRIEFINGS = [
    {
     "zusatz": true,
     "thema": "Kriegsdienst verweigern: 3 Unterlagen, 1 Adresse",
-    "caption": "Kriegsdienst verweigern: Wie geht das eigentlich? Wir erklären den Weg. Ob du ihn gehst, ist deine Entscheidung.\n\nSo läuft der Antrag:\n1. Drei Unterlagen: ein kurzes, unterschriebenes Anschreiben mit Verweis auf Artikel 4 Absatz 3 Grundgesetz, ein vollständiger tabellarischer Lebenslauf und deine ausführliche persönliche Begründung. Mustertexte und KI-Texte zählen laut Bundesamt nicht als eigene Beweggründe.\n2. Eine Adresse: Bundesamt für das Personalmanagement der Bundeswehr, Wehrersatzbehörde, Militärringstraße 1000, 50737 Köln. Schriftlich oder zur Niederschrift, also vor Ort zu Protokoll.\n3. Die Entscheidung trifft ein anderes Amt: das Bundesamt für Familie und zivilgesellschaftliche Aufgaben. Schick den Antrag nicht dorthin, es darf ihn nicht annehmen und nicht weiterleiten.\n\nGut zu wissen: Wer noch nicht gedient hat, kann den Antrag frühestens sechs Monate vor dem 18. Geburtstag stellen. Grundsätzlich gehört eine Musterung dazu. Wer nicht gedient hat und vor dem 1. Januar 2010 geboren ist, dessen Antrag kann auch ohne Musterung weitergeleitet werden. Dann soll nach spätestens neun Monaten entschieden sein.\n\nDer Antrag befreit nicht vom Fragebogen und nicht von der Musterung. Der Wehrdienst ist zurzeit freiwillig.\n\nSchick das jemandem, der gerade 18 wird. Folge uns: Wir erklären, wie es geht. Quellen auf unserer Website, Link in der Bio. Bild und Text mit KI erstellt.",
+    "caption": "Kriegsdienst verweigern: Wie geht das eigentlich? Wir erklären den Weg. Ob du ihn gehst, ist deine Entscheidung.\n\nSo läuft der Antrag:\n1. Drei Unterlagen: ein kurzes, unterschriebenes Anschreiben mit Verweis auf Artikel 4 Absatz 3 Grundgesetz, ein vollständiger tabellarischer Lebenslauf und deine ausführliche persönliche Begründung. Mustertexte und KI-Texte zählen laut Bundesamt nicht als eigene Beweggründe.\n2. Eine Adresse: Bundesamt für das Personalmanagement der Bundeswehr, Wehrersatzbehörde, Militärringstraße 1000, 50737 Köln. Schriftlich oder zur Niederschrift, also vor Ort zu Protokoll.\n3. Die Entscheidung trifft ein anderes Amt: das Bundesamt für Familie und zivilgesellschaftliche Aufgaben. Schick den Antrag nicht dorthin, es darf ihn nicht annehmen und nicht weiterleiten.\n\nGut zu wissen: Wer noch nicht gedient hat, kann den Antrag grundsätzlich frühestens sechs Monate vor dem 18. Geburtstag stellen. Grundsätzlich gehört eine Musterung dazu. Wer nicht gedient hat und vor dem 1. Januar 2010 geboren ist, dessen Antrag kann auch ohne Musterung weitergeleitet werden. Dann soll spätestens neun Monate nach Eingang bei der Bundeswehr entschieden sein. Fehlt etwas, hast du nach der Aufforderung einen Monat Zeit, sonst wird der Antrag abgelehnt.\n\nDer Antrag befreit nicht vom Fragebogen und nicht von der Musterung. Der Wehrdienst ist zurzeit freiwillig.\n\nStand: 27.12.2026. Wer schon gedient hat, soll den Antrag bald beim Karrierecenter der Bundeswehr stellen. Das hat der Bundestag im Dezember beschlossen, in Kraft ist es noch nicht.\n\nSchick das jemandem, der gerade 18 wird. Folge uns: Wir erklären, wie es geht. Quellen auf unserer Website, Link in der Bio. Text und Titelbild mit KI erstellt.",
     "hashtags": "#doytschlandtv #kriegsdienstverweigerung #wehrdienst #bundeswehr #grundgesetz",
     "slides": [
      {
@@ -175,7 +175,7 @@ window.BRIEFINGS = [
        },
        {
         "kopf": "Fehlt etwas?",
-        "text": "Nach der Aufforderung hast du einen Monat Zeit."
+        "text": "Ein Monat Zeit nach der Aufforderung, sonst Ablehnung."
        }
       ],
       "quelle": "§§ 2 und 7 KDVG; BAFzA (Bundesamt für Familie und zivilgesellschaftliche Aufgaben)"
@@ -199,14 +199,14 @@ window.BRIEFINGS = [
       "typ": "einordnung",
       "label": "Was er nicht ändert",
       "titel": "Der Fragebogen bleibt Pflicht.",
-      "text": "Männer ab Jahrgang 2008 müssen ihn auch mit Antrag ausfüllen. Und wer zur Musterung geladen wird, muss hingehen. Der Wehrdienst selbst ist zurzeit freiwillig.",
+      "text": "Deutsche Männer ab Jahrgang 2008 müssen ihn auch mit Antrag ausfüllen. Und wer zur Musterung geladen wird, muss hingehen. Der Wehrdienst selbst ist zurzeit freiwillig.",
       "quelle": "Bundeswehr, Abruf 26.12.2026; § 3 KDVG"
      },
      {
       "typ": "cta",
       "frage": "Kanntest du die Adresse?",
       "zeilen": [
-       "Schick es jemandem, der gerade 18 wird.",
+       "Ob du den Antrag stellst, entscheidest du.",
        "Folge uns: Wir erklären, wie es geht."
       ]
      }
