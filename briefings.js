@@ -46,11 +46,11 @@ window.BRIEFINGS = [
       "punkte": [
        {
         "kopf": "1 Woche",
-        "text": "hat die 116117, um dir einen Termin zu vermitteln."
+        "text": "hat der Terminservice 116117, um dir einen Termin zu vermitteln."
        },
        {
         "kopf": "4 Wochen",
-        "text": "darfst du auf diesen Termin höchstens warten."
+        "text": "darf die Wartezeit auf diesen Termin höchstens dauern."
        },
        {
         "kopf": "3 Wochen",
@@ -58,6 +58,26 @@ window.BRIEFINGS = [
        }
       ],
       "quelle": "§ 75 Abs. 1a SGB V; Kassenärztliche Bundesvereinigung (KBV), Bericht 2025"
+     },
+     {
+      "typ": "betrifft",
+      "label": "So gehst du vor",
+      "titel": "Dein Weg zum Termin.",
+      "punkte": [
+       {
+        "kopf": "Code holen",
+        "text": "12 Zeichen auf der Überweisung. Frag die Praxis, die dich überweist."
+       },
+       {
+        "kopf": "116117 kontaktieren",
+        "text": "Online jederzeit, am Telefon montags bis samstags."
+       },
+       {
+        "kopf": "Termin annehmen",
+        "text": "Eine Wunschpraxis kannst du nicht verlangen."
+       }
+      ],
+      "quelle": "KBV, Terminvermittlung; § 75 Abs. 1a SGB V; Bundesgesundheitsministerium, 3.9.2026"
      },
      {
       "typ": "zahl",
@@ -75,26 +95,6 @@ window.BRIEFINGS = [
       }
      },
      {
-      "typ": "betrifft",
-      "label": "So gehst du vor",
-      "titel": "Dein Weg zum Termin.",
-      "punkte": [
-       {
-        "kopf": "Code holen",
-        "text": "12 Zeichen auf der Überweisung. Frag in der Praxis danach."
-       },
-       {
-        "kopf": "116117 kontaktieren",
-        "text": "Online jederzeit, am Telefon montags bis samstags."
-       },
-       {
-        "kopf": "Termin annehmen",
-        "text": "Eine Wunschpraxis kannst du nicht verlangen."
-       }
-      ],
-      "quelle": "KBV, Terminvermittlung; § 75 Abs. 1a SGB V; Bundesgesundheitsministerium, 3.9.2026"
-     },
-     {
       "typ": "cover",
       "titel": "Augenarzt, Frauenarzt, Kinderarzt: Termin ohne Code",
       "kicker": "Ohne Überweisung",
@@ -107,7 +107,7 @@ window.BRIEFINGS = [
       "label": "Nur geplant",
       "titel": "Und die Sieben-Tage-Garantie?",
       "text": "Sie soll für besonders dringende Fälle gelten, gerechnet in Werktagen. Ende 2027 soll sie in zwei bis drei Bundesländern starten. Noch ist das ein Plan.",
-      "quelle": "Bundesgesundheitsministerium, 3.12.2026; KBV, 3.12.2026"
+      "quelle": "Bundesgesundheitsministerium und KBV, 3.12.2026"
      },
      {
       "typ": "cta",
