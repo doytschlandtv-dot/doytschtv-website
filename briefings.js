@@ -28,18 +28,18 @@ window.BRIEFINGS = [
    "audio": null,
    "dauer": null,
    "themen": [
-    "Serbien: Saičić gilt nach der Präsidentenwahl bei niedriger Beteiligung als Sieger, ein amtliches Endergebnis steht aus",
+    "Serbien: Saičić gewinnt laut Teilergebnissen die Präsidentenwahl bei niedriger Beteiligung, ein amtliches Endergebnis steht aus",
     "Libanon: Israel tötet den Hisbollah-Generalstabschef, Präsident Aoun spricht von gefährlicher Eskalation",
     "Migration: Syrerin und Tochter nach Damaskus zurückgebracht, Pro Asyl spricht von Völkerrechtsbruch",
     "Sachsen-Anhalt: SPD warnt die CDU vor Unterstützung für Vorhaben der AfD-Minderheitsregierung"
    ],
    "text": [
     "Guten Abend. Hier ist dein Tagesrückblick von DoytschlandTv, Sonntag, 27. Dezember.",
-    "Serbien: Bei der Präsidentenwahl, die wir heute Morgen angekündigt haben, galt Radomir Saičić von der Studentenliste als fast sicherer Sieger. Die Beteiligung blieb niedrig: Laut Wahlkommission hatten bis 16 Uhr knapp 25 Prozent abgestimmt, eine Stunde vor Wahlschluss waren es laut Südtirol News 31 Prozent; bei der Parlamentswahl im Oktober lag die Endbeteiligung bei knapp 70 Prozent. Die Partei SNS von Aleksandar Vucic hat keinen eigenen Kandidaten aufgestellt und boykottiert die Wahl. Laut der Wahlbeobachtungsorganisation CRTA erhielt Saičić 83,7 Prozent, eine Stichwahl wäre damit nicht nötig. Ein amtliches Endergebnis lag in den von uns gelesenen Quellen noch nicht vor. (IntelliNews, 27.12.2026; Südtirol News, 27.12.2026; Der Standard, 27.12.2026)",
-    "Libanon: Bei dem israelischen Luftangriff vom Samstagabend auf ein Wohngebiet in Dohat al-Hoss südlich von Beirut wurde der Hisbollah-Generalstabschef Bilal Abu Issa getötet. Inzwischen hat neben der Hisbollah auch Israels Militär seinen Tod bestätigt. Nach Angaben des libanesischen Gesundheitsministeriums starben drei Menschen, darunter eine Frau; eine weitere Frau und ein Kind wurden verletzt. Die israelische Armee spricht von einer unmittelbaren Bedrohung, die beseitigt worden sei, und nennt keine Details; das ist eine Eigenangabe. Präsident Joseph Aoun nannte den Angriff eine gefährliche Eskalation und einen Verstoß gegen den Rahmen der Waffenruhe. Es war der erste israelische Angriff nahe Beirut seit der Waffenruhe im Juni. Am Sonntag griff Israel nach einer Warnung an die Bewohner eines Gebäudes zudem in der Bekaa-Ebene an. Die Hisbollah setzte Straßenblockaden und Proteste für die Trauerfeier am Sonntagnachmittag aus. (t-online nach dpa, 27.12.2026)",
+    "Serbien: Radomir Saičić von der Studentenliste hat die Präsidentenwahl, die wir heute Morgen angekündigt haben, laut Teilergebnissen klar gewonnen. Die Beteiligung blieb niedrig: Laut Wahlkommission hatten bis 16 Uhr knapp 25 Prozent abgestimmt, eine Stunde vor Wahlschluss waren es laut Südtirol News 31 Prozent; bei der Parlamentswahl im Oktober lag die Endbeteiligung bei knapp 70 Prozent. Die Partei SNS von Aleksandar Vucic hat keinen eigenen Kandidaten aufgestellt und boykottiert die Wahl. Laut Teilergebnissen der Wahlbeobachtungsorganisation CRTA erhielt Saičić 83,7 Prozent, eine Stichwahl wäre damit nicht nötig. Die Studentenliste erklärt ihn zum Sieger und nennt mehr als 86 Prozent. Ein amtliches Endergebnis lag in den von uns gelesenen Quellen noch nicht vor. (IntelliNews, 27.12.2026; Südtirol News, 27.12.2026; Der Standard, 27.12.2026; ORF, 27.12.2026; AFP über Stuttgarter Zeitung, 27.12.2026)",
+    "Libanon: Bei dem israelischen Luftangriff vom Samstagabend auf ein Wohngebiet in Dohat al-Hoss südlich von Beirut wurde der Hisbollah-Generalstabschef Bilal Abu Issa getötet. Inzwischen hat neben der Hisbollah auch Israels Militär seinen Tod bestätigt. Nach Angaben des libanesischen Gesundheitsministeriums starben drei Menschen, darunter eine Frau; eine weitere Frau und ein Kind wurden verletzt. Die israelische Armee spricht von einer unmittelbaren Bedrohung, die beseitigt worden sei, und wirft Abu Issa vor, den militärischen Wiederaufbau der Hisbollah vorangetrieben zu haben; das sind Angaben Israels. Präsident Joseph Aoun nannte die Angriffe auf das Wohngebiet bei Beirut und in der Bekaa-Ebene eine gefährliche Eskalation und einen Verstoß gegen den Rahmen der Waffenruhe. Es war der erste israelische Angriff nahe Beirut seit der Waffenruhe im Juni. Am Sonntag griff Israel nach einer Warnung an die Bewohner eines Gebäudes zudem in der Bekaa-Ebene an. Die Hisbollah setzte Straßenblockaden und Proteste für die Trauerfeier am Sonntagnachmittag aus. (t-online nach dpa, 27.12.2026; Al Jazeera, 27.12.2026; ORF, 27.12.2026)",
     "Migration: Die Syrerin und ihre vierjährige Tochter, über die wir heute Morgen berichtet haben, wurden am Samstag nach Syrien zurückgebracht; ein Flug der Syrian Airlines startete laut ZDFheute am Morgen in München. Das Bundesinnenministerium bestätigt die Zurückweisung von zwei Personen aus der Transiteinrichtung und verweist darauf, der Asylantrag sei abgelehnt und das mehrfach gerichtlich bestätigt worden. Pro Asyl spricht von einem Bruch des Völkerrechts und hält vorläufige Schutzmaßnahmen des UN-Kinderrechtsausschusses für bindend; der Ausschuss hatte Deutschland laut ZDFheute am Donnerstag aufgefordert, von der Rückführung abzusehen. Die Linken-Abgeordnete Clara Bünger nennt die Abschiebung einen Skandal und verweist auf die Reisewarnung des Auswärtigen Amts. (ZDFheute, 26.12.2026)",
     "Sachsen-Anhalt: SPD-Generalsekretär Tim Klüssendorf hat die CDU im Land davor gewarnt, Vorhaben der AfD-Minderheitsregierung zu unterstützen. Gegenüber dem Redaktionsnetzwerk Deutschland sagte er laut dpa-AFX, eine Zusammenarbeit sei auch in einzelnen Sachfragen nicht möglich; die Bundes-CDU müsse ihren Einfluss nutzen. Anlass ist eine Strategiekommission der CDU Sachsen-Anhalt, die in der zweiten Januarhälfte unter Leitung des früheren Landesinnenministers Holger Stahlknecht starten soll und unter anderem die Abgrenzung zu AfD und Linken beraten will. Die AfD regiert dort als Minderheitsregierung und ist auf Stimmen anderer Fraktionen angewiesen. (dpa-AFX über ariva.de, 27.12.2026)",
-    "Morgen: Laut dpa-AFX sind für Montag, 28. Dezember, keine Termine aus Politik oder Justiz aufgeführt, nur Konjunkturdaten wie die japanische Industrieproduktion für November; die Börsen in Großbritannien und Australien bleiben geschlossen. Offen bleibt das amtliche Endergebnis der Präsidentenwahl in Serbien. (dpa-AFX Wochenvorschau und Tagesvorschau über finanznachrichten.de)",
+    "Morgen: In Hamburg geht der Chaos Communication Congress weiter, er dauert bis Mittwoch. Aus Japan kommen Zahlen zur Industrieproduktion im November; die Börsen in Großbritannien und Australien bleiben geschlossen. Offen bleibt das amtliche Endergebnis der Präsidentenwahl in Serbien. (dpa-AFX Wochenvorschau über finanznachrichten.de)",
     "Das war der Tagesrückblick. Einen guten Abend wünscht dir DoytschlandTv."
    ],
    "quellen": [
@@ -63,6 +63,15 @@ window.BRIEFINGS = [
     },
     {
      "titel": "dpa-AFX Wochenvorschau, finanznachrichten.de"
+    },
+    {
+     "titel": "ORF, 27.12.2026"
+    },
+    {
+     "titel": "AFP über Stuttgarter Zeitung, 27.12.2026"
+    },
+    {
+     "titel": "Al Jazeera, 27.12.2026"
     }
    ]
   },

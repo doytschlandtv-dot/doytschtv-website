@@ -2,7 +2,7 @@
    Format: {z: Zeitpunkt der Quelle (ISO), t: Meldung in einem Satz, q: Quelle, u: Link}.
    Meldungen, die älter als 24 Stunden sind, blendet die Startseite von selbst aus. stand = letzte Durchsicht. */
 window.TICKER = {
- "stand": "2026-12-27T21:33:00+01:00",
+ "stand": "2026-12-27T21:45:00+01:00",
  "items": [
   {
    "z": "2026-12-27T10:13:00+01:00",
@@ -17,10 +17,10 @@ window.TICKER = {
    "u": "https://www.t-online.de/nachrichten/ausland/id_101593416/israel-toetet-hisbollah-militaerchef-libanon-unter-druck.html"
   },
   {
-   "z": "2026-12-27T20:20:00+01:00",
-   "t": "Bei der Präsidentenwahl in Serbien lag die Beteiligung laut Südtirol News eine Stunde vor Wahlschluss bei 31 Prozent; Radomir Saičić gilt als fast sicherer Sieger",
-   "q": "Südtirol News",
-   "u": "https://www.suedtirolnews.it/politik/geringe-beteiligung-bei-serbischer-praesidentenwahl"
+   "z": "2026-12-27T21:23:00+01:00",
+   "t": "Radomir Saičić von der Studentenliste gewinnt laut Teilergebnissen der Wahlbeobachter von CRTA die Präsidentenwahl in Serbien mit 83,7 Prozent; das amtliche Endergebnis steht aus",
+   "q": "ORF",
+   "u": "https://orf.at/stories/3452162"
   }
  ]
 };
