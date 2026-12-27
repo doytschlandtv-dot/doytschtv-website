@@ -122,7 +122,7 @@ window.BRIEFINGS = [
    {
     "zusatz": true,
     "thema": "Sıla Yolu: Mindestens zwei Tage und Nächte bis Istanbul",
-    "caption": "Sıla Yolu, der Heimatweg. So nannten viele Familien die Europastraße 5: von München über Salzburg, Graz, Zagreb, Belgrad, Sofia und Edirne nach Istanbul.\n\nDie Fahrt dauerte ab München mindestens zwei Tage und zwei Nächte. Wer weiter nach Ostanatolien wollte, brauchte drei oder vier Tage.\n\nWarum mit dem Auto? Es passte mehr hinein, als die Fluggesellschaften an Gepäck erlaubten. Es machte unabhängig. Und es zeigte den Verwandten, was man sich erarbeitet hatte.\n\nDie Strecke war auch gefährlich. Allein auf der zwölf Kilometer langen Umfahrung von Leoben in Österreich starben von 1965 bis 1975 laut Universalmuseum Joanneum 62 Menschen. Es gab wenig Autobahn, kaum Stellen zum Überholen und viele übermüdete Fahrer.\n\nSpäter wurden Flüge billiger und bequemer. 1991 schnitt der Krieg in Jugoslawien die Strecke ab.\n\nBist du als Kind mitgefahren, oder deine Eltern? Schick das jemandem, der dabei war, und erzähl uns davon. Folge uns für mehr Geschichte auf Doytsch.\n\nQuellen auf unserer Website, Link in der Bio. Titelbild: Illustration, KI-generiert, kein Foto.",
+    "caption": "Sıla Yolu, der Heimatweg. So nannten viele Familien die Strecke, die als Europastraße 5 bekannt war: von München über Salzburg, Graz, Zagreb, Belgrad, Sofia und Edirne nach Istanbul.\n\nDie Fahrt dauerte ab München mindestens zwei Tage und zwei Nächte. Wer weiter nach Ostanatolien wollte, konnte drei oder vier Tage brauchen.\n\nWarum mit dem Auto? Flugtickets für die ganze Familie waren vielen zu teuer. Ins Auto passte mehr, als die Fluggesellschaften an Gepäck erlaubten. Das eigene Auto machte unabhängig. Und es zeigte den Verwandten, was man sich erarbeitet hatte.\n\nDie Strecke war auch gefährlich. Allein auf der zwölf Kilometer langen Umfahrung von Leoben in Österreich starben von 1965 bis 1975 laut Universalmuseum Joanneum 62 Menschen. Es gab wenig Autobahn, kaum Stellen zum Überholen und viele übermüdete Fahrer.\n\nIn den 1980ern wurden Flüge billiger und bequemer. 1991 schnitt der Krieg in Jugoslawien die Strecke ab.\n\nBist du als Kind mitgefahren, oder deine Eltern? Schick das jemandem, der dabei war, und erzähl uns davon. Folge uns für mehr Geschichte auf Doytsch.\n\nQuellen auf unserer Website, Link in der Bio. Titelbild: Illustration, KI-generiert, kein Foto. Foto Folie 6: Peanut99 (Flickr), bearbeitet, CC BY-SA 2.0: creativecommons.org/licenses/by-sa/2.0",
     "hashtags": "#doytschlandtv #silayolu #gastarbeiter #almanya #türkei",
     "slides": [
      {
@@ -160,22 +160,22 @@ window.BRIEFINGS = [
      {
       "typ": "betrifft",
       "label": "Warum nicht fliegen?",
-      "titel": "Das Auto konnte mehr.",
+      "titel": "Das Auto war praktischer.",
       "punkte": [
+       {
+        "kopf": "Preis",
+        "text": "Flugtickets für die ganze Familie waren vielen zu teuer."
+       },
        {
         "kopf": "Platz",
         "text": "Geschenke und Hausgeräte: Im Flugzeug war das Gepäck begrenzt."
-       },
-       {
-        "kopf": "Freiheit",
-        "text": "Mit dem eigenen Auto war man unabhängig."
        },
        {
         "kopf": "Stolz",
         "text": "Der Wagen aus Deutschland galt bei Verwandten als Zeichen des Erfolgs."
        }
       ],
-      "quelle": "Kahn, Foreign in Two Homelands, Cambridge University Press"
+      "quelle": "Kahn, Foreign in Two Homelands, Cambridge University Press; Maviblau"
      },
      {
       "typ": "zahl",
@@ -203,7 +203,7 @@ window.BRIEFINGS = [
       "typ": "einordnung",
       "label": "Was sich änderte",
       "titel": "Dann wurde Fliegen einfacher.",
-      "text": "Ab Mitte der 1980er wurden Flüge billiger und bequemer. 1991 schnitt der Krieg in Jugoslawien die alte Strecke ab.",
+      "text": "In den 1980ern wurden Flüge billiger und bequemer. 1991 schnitt der Krieg in Jugoslawien die alte Strecke ab.",
       "quelle": "Kahn, Foreign in Two Homelands, Cambridge University Press"
      },
      {
