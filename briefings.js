@@ -118,6 +118,103 @@ window.BRIEFINGS = [
       ]
      }
     ]
+   },
+   {
+    "zusatz": true,
+    "thema": "Sıla Yolu: Mindestens zwei Tage und Nächte bis Istanbul",
+    "caption": "Sıla Yolu, der Heimatweg. So nannten viele Familien die Europastraße 5: von München über Salzburg, Graz, Zagreb, Belgrad, Sofia und Edirne nach Istanbul.\n\nDie Fahrt dauerte ab München mindestens zwei Tage und zwei Nächte. Wer weiter nach Ostanatolien wollte, brauchte drei oder vier Tage.\n\nWarum mit dem Auto? Es passte mehr hinein, als die Fluggesellschaften an Gepäck erlaubten. Es machte unabhängig. Und es zeigte den Verwandten, was man sich erarbeitet hatte.\n\nDie Strecke war auch gefährlich. Allein auf der zwölf Kilometer langen Umfahrung von Leoben in Österreich starben von 1965 bis 1975 laut Universalmuseum Joanneum 62 Menschen. Es gab wenig Autobahn, kaum Stellen zum Überholen und viele übermüdete Fahrer.\n\nSpäter wurden Flüge billiger und bequemer. 1991 schnitt der Krieg in Jugoslawien die Strecke ab.\n\nBist du als Kind mitgefahren, oder deine Eltern? Schick das jemandem, der dabei war, und erzähl uns davon. Folge uns für mehr Geschichte auf Doytsch.\n\nQuellen auf unserer Website, Link in der Bio. Titelbild: Illustration, KI-generiert, kein Foto.",
+    "hashtags": "#doytschlandtv #silayolu #gastarbeiter #almanya #türkei",
+    "slides": [
+     {
+      "typ": "cover",
+      "titel": "Sıla Yolu: Mindestens zwei Tage und Nächte bis Istanbul",
+      "kicker": "Mit dem Auto in die Heimat",
+      "bild": {
+       "url": "cover-sila-yolu-2026-12-27.jpg"
+      }
+     },
+     {
+      "typ": "betrifft",
+      "label": "Die Strecke ab München",
+      "titel": "Vier Länder bis Istanbul.",
+      "punkte": [
+       {
+        "kopf": "Österreich",
+        "text": "Salzburg, Graz, Grenze Spielfeld."
+       },
+       {
+        "kopf": "Jugoslawien",
+        "text": "Zagreb, Belgrad."
+       },
+       {
+        "kopf": "Bulgarien",
+        "text": "Sofia. Türkische Reisende hatten nur zwölf Stunden für die Durchfahrt."
+       },
+       {
+        "kopf": "Türkei",
+        "text": "Edirne, dann Istanbul."
+       }
+      ],
+      "quelle": "Kahn, Foreign in Two Homelands, Cambridge University Press; Universalmuseum Joanneum"
+     },
+     {
+      "typ": "betrifft",
+      "label": "Warum nicht fliegen?",
+      "titel": "Das Auto konnte mehr.",
+      "punkte": [
+       {
+        "kopf": "Platz",
+        "text": "Geschenke und Hausgeräte: Im Flugzeug war das Gepäck begrenzt."
+       },
+       {
+        "kopf": "Freiheit",
+        "text": "Mit dem eigenen Auto war man unabhängig."
+       },
+       {
+        "kopf": "Stolz",
+        "text": "Der Wagen aus Deutschland galt bei Verwandten als Zeichen des Erfolgs."
+       }
+      ],
+      "quelle": "Kahn, Foreign in Two Homelands, Cambridge University Press"
+     },
+     {
+      "typ": "zahl",
+      "label": "Die gefährliche Seite",
+      "zahl": "62 Tote",
+      "text": "auf nur zwölf Kilometern: So viele Menschen starben von 1965 bis 1975 auf der Umfahrung von Leoben in Österreich.",
+      "quelle": "Universalmuseum Joanneum, Graz"
+     },
+     {
+      "typ": "einordnung",
+      "label": "Warum so gefährlich?",
+      "titel": "Müde Fahrer, wenig Autobahn.",
+      "text": "Überholen ging selten, manche Autos hatten technische Mängel. Dazu kam der Stau: Weihnachten 1974 reichte er an der Grenze Spielfeld 70 Kilometer weit.",
+      "quelle": "Universalmuseum Joanneum, Graz"
+     },
+     {
+      "typ": "cover",
+      "titel": "In Kapıkule küssten manche den Boden",
+      "kicker": "Endlich über der Grenze",
+      "bild": {
+       "url": "cover-sila-yolu-kapikule-2026-12-27.jpg"
+      }
+     },
+     {
+      "typ": "einordnung",
+      "label": "Was sich änderte",
+      "titel": "Dann wurde Fliegen einfacher.",
+      "text": "Ab Mitte der 1980er wurden Flüge billiger und bequemer. 1991 schnitt der Krieg in Jugoslawien die alte Strecke ab.",
+      "quelle": "Kahn, Foreign in Two Homelands, Cambridge University Press"
+     },
+     {
+      "typ": "cta",
+      "frage": "Seid ihr auch gefahren?",
+      "zeilen": [
+       "Schick es jemandem, der dabei war.",
+       "Folge uns: Geschichte auf Doytsch."
+      ]
+     }
+    ]
    }
   ],
   "storys": [
@@ -167,6 +264,24 @@ window.BRIEFINGS = [
      "lizenz": "CC0",
      "quelle": "Wikimedia Commons",
      "seite": "https://commons.wikimedia.org/wiki/File:Doctor_office_waiting_room.jpg"
+    }
+   },
+   {
+    "zusatz": true,
+    "art": "nachricht",
+    "band": "Erklärt",
+    "kicker": "Mit dem Auto in die Heimat",
+    "titel": "Sıla Yolu: Der Heimatweg",
+    "rot": "Sıla Yolu",
+    "text": "Von München nach Istanbul dauerte es mindestens zwei Tage und zwei Nächte. Warum viele trotzdem fuhren: im Karussell, Link in der Bio.",
+    "quelle": "Kahn, Cambridge University Press",
+    "theme": "dark",
+    "bild": {
+     "url": "bild-sila-yolu-2026-12-27.jpg",
+     "karte": true,
+     "fokus": 0.25,
+     "unter": "Quelle: Kahn, Cambridge University Press · Illustration, KI-generiert, kein Foto",
+     "hinweis": "Illustration, KI-generiert, kein Foto"
     }
    }
   ]
