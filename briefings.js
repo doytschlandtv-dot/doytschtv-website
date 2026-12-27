@@ -122,7 +122,7 @@ window.BRIEFINGS = [
    {
     "zusatz": true,
     "thema": "SPD und Ukraine: Was steht wirklich im Antrag?",
-    "caption": "In den Nachrichten heißt es: Die SPD ändert ihren Kurs in der Außenpolitik. Wir haben den Antrag selbst gelesen. Er heißt PV02, kommt vom Parteivorstand und steht im Antragsbuch ab Seite 42.\n\nWas klingt neu?\nEuropa soll selbst diplomatische Initiativen starten, mit einer gemeinsamen Verhandlungsstrategie. Gesprächskanäle sollen offen bleiben, damit Missverständnisse nicht eskalieren. Ähnliches stand aber schon im Februar 2026 in einem Beschluss des Parteivorstands.\n\nWas bleibt?\nDie Ukraine soll weiter militärische Hilfe bekommen, „ohne Wenn und Aber“. Die Bundeswehr soll weiter wachsen. Weniger Sanktionen kommen erst infrage, wenn Russland ernsthafte Schritte zu einem gerechten Frieden macht.\n\nGut zu wissen: Noch ist nichts beschlossen. Der Parteitag ist am 16. und 17. Januar in Bremen, bis dahin kann sich der Text ändern. Die Antragskommission empfiehlt, ihn mit einigen Änderungen anzunehmen.\n\nSchick das jemandem, der nur die Schlagzeile gelesen hat. Folge uns: Wir lesen nach. Quellen auf unserer Website, Link in der Bio.",
+    "caption": "In den Nachrichten heißt es: Die SPD kündigt einen Kurswechsel in der Außenpolitik an. Wir haben den Antrag selbst gelesen. Er heißt PV02, kommt vom Parteivorstand und steht im Antragsbuch ab Seite 42.\n\nWas klingt neu?\nEuropa soll selbst diplomatische Initiativen starten, mit einer gemeinsamen Verhandlungsstrategie. Gesprächskanäle sollen offen bleiben. Verlässliche Kontakte sollen Eskalation vorbeugen. Ähnliches zur Diplomatie stand aber schon im Februar 2026 in einem Beschluss des Parteivorstands.\n\nWas bleibt?\nDie Ukraine soll weiter militärische Hilfe bekommen, „ohne Wenn und Aber“. Die Bundeswehr soll weiter wachsen. Für mehr Sanktionen gegen Russland will die SPD international werben. Weniger Sanktionen kommen erst infrage, wenn Russland ernsthafte Schritte zu einem gerechten Frieden macht.\n\nGut zu wissen: Noch ist nichts beschlossen. Der Parteitag ist am 16. und 17. Januar in Bremen, bis dahin kann sich der Text ändern. Die Antragskommission empfiehlt, ihn mit einigen Änderungen anzunehmen.\n\nSchick das jemandem, der nur die Schlagzeile gelesen hat. Folge uns: Wir lesen nach. Quellen auf unserer Website, Link in der Bio.",
     "hashtags": "#doytschlandtv #spd #ukraine #diplomatie #politik",
     "slides": [
      {
@@ -158,7 +158,7 @@ window.BRIEFINGS = [
         "text": "Sie soll weiter wachsen, bei Personal und Material."
        }
       ],
-      "quelle": "SPD-Antragsbuch 2027, Antrag PV02, S. 43 und 45; zum Vergleich: SPD-Parteitag 2023, SPD-Parteivorstand 8.2.2026"
+      "quelle": "SPD-Antragsbuch 2027, Antrag PV02, S. 43, 45; zum Vergleich: SPD-Parteitage 2023 und 2025, SPD-Vorstand 8.2.2026"
      },
      {
       "typ": "cover",
@@ -173,21 +173,21 @@ window.BRIEFINGS = [
       "labelA": "SPD-Vorstand, Februar 2026",
       "behauptung": "Europa soll diplomatische Initiativen „aus einer Position der Stärke aktiv mitgestalten“.",
       "labelB": "Ähnlich im neuen Antrag",
-      "fakt": "Gespräche mit Russland „aus einer Position der Einigkeit, Stärke und Verteidigungsfähigkeit“.",
+      "fakt": "Gespräche mit Russland „aus einer Position der Einigkeit, Stärke und Verteidigungsfähigkeit“",
       "quelle": "SPD-Parteivorstand, 8.2.2026; SPD-Antragsbuch 2027, Antrag PV02, S. 43"
      },
      {
       "typ": "einordnung",
       "label": "Die Bedingungen",
       "titel": "Erst müssen die Waffen schweigen.",
-      "text": "Über dauerhaften Frieden soll mit Moskau erst verhandelt werden, wenn der Angriffskrieg beendet ist. Weniger Sanktionen kommen erst infrage, wenn Russland ernsthafte Schritte zum gerechten Frieden macht.",
-      "quelle": "SPD-Antragsbuch 2027, Antrag PV02, S. 47 und 49"
+      "text": "Reden soll Europa schon jetzt. Über dauerhaften Frieden mit Moskau aber erst, wenn der Angriffskrieg beendet ist. Weniger Sanktionen kommen erst infrage, wenn Russland ernsthafte Schritte zum gerechten Frieden macht.",
+      "quelle": "SPD-Antragsbuch 2027, Antrag PV02, S. 46, 47 und 49"
      },
      {
       "typ": "einordnung",
       "label": "Auch in der SPD",
       "titel": "Andere Anträge gehen weiter.",
-      "text": "Der Vorstand der AG 60 plus will die Militärausgaben fünf Jahre einfrieren. Zwei Ortsvereine lehnen fünf Prozent der Wirtschaftsleistung für Rüstung ab. Die Antragskommission empfiehlt, beide Anträge als erledigt zu behandeln.",
+      "text": "Der Vorstand der AG 60 plus will die Militärausgaben fünf Jahre einfrieren. Zwei Ortsvereine lehnen fünf Prozent der Wirtschaftsleistung für Rüstung ab. Die Antragskommission empfiehlt, beide durch den Leitantrag als erledigt zu behandeln.",
       "quelle": "SPD-Antragsbuch 2027, A01 und A02, S. 58 und 60"
      },
      {
@@ -264,7 +264,7 @@ window.BRIEFINGS = [
      "url": "bild-spd-ukraine-antrag-2026-12-27.jpg",
      "karte": true,
      "fokus": 0.55,
-     "unter": "Quelle: SPD-Antragsbuch · Archivfoto 2015: Olaf Kosinsky, CC BY-SA 3.0 de",
+     "unter": "SPD-Antragsbuch · Archivfoto 2015, bearbeitet: Olaf Kosinsky, CC BY-SA 3.0 de",
      "urheber": "Olaf Kosinsky",
      "lizenz": "CC BY-SA 3.0 de",
      "quelle": "Wikimedia Commons",
