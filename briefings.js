@@ -24,7 +24,102 @@ window.BRIEFINGS = [
    ]
   },
   "abend": null,
-  "karussells": [],
+  "karussells": [
+   {
+    "zusatz": true,
+    "thema": "Facharzttermin in höchstens 35 Tagen: So geht es",
+    "caption": "Du bist gesetzlich versichert und wartest auf einen Facharzttermin? Dafür gibt es schon heute Fristen im Gesetz.\n\nSo geht es:\n1. Lass dir eine Überweisung mit Vermittlungscode geben. Der Code hat 12 Zeichen. Ob es dringend ist, entscheidet die Praxis, die dich überweist.\n2. Melde dich bei der 116117: auf 116117-termine.de, in der App oder am Telefon. Nicht jede Fachrichtung kannst du online buchen, dann ruf an.\n3. Die Terminservicestelle hat eine Woche Zeit, dir einen Termin zu vermitteln. Auf den Termin darfst du dann höchstens vier Wochen warten, in der Radiologie drei.\n\nOhne Überweisung und Code geht es beim Augenarzt, Frauenarzt, Hausarzt, Kinderarzt und für das Erstgespräch zur Psychotherapie.\n\nGut zu wissen: Eine Wunschpraxis kannst du nicht verlangen, und der Weg kann länger sein. Findet die 116117 in der Frist nichts, muss sie dir einen ambulanten Termin im Krankenhaus anbieten. Das gilt nicht für verschiebbare Routineuntersuchungen und Bagatellen. Du kannst doch nicht? Sag den Termin ab, dann wird er für andere frei.\n\nDie Sieben-Tage-Garantie, über die gerade alle reden, ist noch ein Plan.\n\nBei Lebensgefahr immer 112 rufen.\n\nSchick das jemandem, der auf einen Termin wartet. Folge uns: Wir erklären regelmäßig, was dir zusteht. Quellen auf unserer Website, Link in der Bio. Mit KI erstellt und automatisch veröffentlicht.",
+    "hashtags": "#doytschlandtv #facharzt #arzttermin #116117 #krankenkasse",
+    "slides": [
+     {
+      "typ": "cover",
+      "titel": "Facharzttermin in höchstens 35 Tagen: So geht es",
+      "kicker": "Mit dringender Überweisung",
+      "bild": {
+       "url": "cover-facharzttermin-2026-12-27.jpg"
+      }
+     },
+     {
+      "typ": "betrifft",
+      "label": "Das gilt heute",
+      "titel": "1 Woche plus 4 Wochen: höchstens 35 Tage.",
+      "punkte": [
+       {
+        "kopf": "1 Woche",
+        "text": "hat die 116117, um dir einen Termin zu vermitteln."
+       },
+       {
+        "kopf": "4 Wochen",
+        "text": "darfst du auf diesen Termin höchstens warten."
+       },
+       {
+        "kopf": "3 Wochen",
+        "text": "sind es in der Radiologie."
+       }
+      ],
+      "quelle": "§ 75 Abs. 1a SGB V; Kassenärztliche Bundesvereinigung (KBV), Bericht 2025"
+     },
+     {
+      "typ": "zahl",
+      "label": "So lief es 2025",
+      "zahl": "10 Tage",
+      "text": "dauerte die Vermittlung über die 116117 im Schnitt aller Fachrichtungen. Aber: Nur 46 Prozent der Anfragen führten zu einer Vermittlung.",
+      "quelle": "KBV, Bericht 116117-Terminservicestellen 2025; 46 Prozent ohne Schleswig-Holstein"
+     },
+     {
+      "typ": "cover",
+      "titel": "Dann muss dir die 116117 einen Termin im Krankenhaus anbieten",
+      "kicker": "Nichts frei in der Frist?",
+      "bild": {
+       "url": "cover-facharzttermin-krankenhaus-2026-12-27.jpg"
+      }
+     },
+     {
+      "typ": "betrifft",
+      "label": "So gehst du vor",
+      "titel": "Dein Weg zum Termin.",
+      "punkte": [
+       {
+        "kopf": "Code holen",
+        "text": "12 Zeichen auf der Überweisung. Frag in der Praxis danach."
+       },
+       {
+        "kopf": "116117 kontaktieren",
+        "text": "Online jederzeit, am Telefon montags bis samstags."
+       },
+       {
+        "kopf": "Termin annehmen",
+        "text": "Eine Wunschpraxis kannst du nicht verlangen."
+       }
+      ],
+      "quelle": "KBV, Terminvermittlung; § 75 Abs. 1a SGB V; Bundesgesundheitsministerium, 3.9.2026"
+     },
+     {
+      "typ": "cover",
+      "titel": "Augenarzt, Frauenarzt, Kinderarzt: Termin ohne Code",
+      "kicker": "Ohne Überweisung",
+      "bild": {
+       "url": "cover-facharzttermin-augenarzt-2026-12-27.jpg"
+      }
+     },
+     {
+      "typ": "einordnung",
+      "label": "Nur geplant",
+      "titel": "Und die Sieben-Tage-Garantie?",
+      "text": "Sie soll für besonders dringende Fälle gelten, gerechnet in Werktagen. Ende 2027 soll sie in zwei bis drei Bundesländern starten. Noch ist das ein Plan.",
+      "quelle": "Bundesgesundheitsministerium, 3.12.2026; KBV, 3.12.2026"
+     },
+     {
+      "typ": "cta",
+      "frage": "Kanntest du den Code?",
+      "zeilen": [
+       "Schick es jemandem, der lange wartet.",
+       "Folge uns: Wir erklären, was dir zusteht."
+      ]
+     }
+    ]
+   }
+  ],
   "storys": [
    {
     "zusatz": true,
@@ -52,6 +147,27 @@ window.BRIEFINGS = [
      }
     ],
     "quelle": "ZDFheute 26.12.2026; vdek 22.12.2026; StZ 03.12.2026; AFP 27.12.2026 · Mit KI erstellt"
+   },
+   {
+    "zusatz": true,
+    "art": "nachricht",
+    "band": "Erklärt",
+    "kicker": "Für gesetzlich Versicherte",
+    "titel": "In höchstens 35 Tagen zum Facharzt",
+    "rot": "35 Tagen",
+    "text": "Meist mit dringender Überweisung und Code. Den Termin vermittelt die 116117. Mehr im Karussell, Link in der Bio.",
+    "quelle": "§ 75 SGB V; KBV · Mit KI erstellt",
+    "theme": "dark",
+    "bild": {
+     "url": "bild-facharzttermin-2026-12-27.jpg",
+     "karte": true,
+     "fokus": 0.6,
+     "unter": "Quelle: § 75 SGB V; KBV · Symbolfoto: Kurt Kaiser, CC0 · Mit KI erstellt",
+     "urheber": "Kurt Kaiser",
+     "lizenz": "CC0",
+     "quelle": "Wikimedia Commons",
+     "seite": "https://commons.wikimedia.org/wiki/File:Doctor_office_waiting_room.jpg"
+    }
    }
   ]
  },
