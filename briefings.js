@@ -181,7 +181,7 @@ window.BRIEFINGS = [
       "label": "Die Bedingungen",
       "titel": "Erst müssen die Waffen schweigen.",
       "text": "Reden soll Europa schon jetzt. Über dauerhaften Frieden mit Moskau aber erst, wenn der Angriffskrieg beendet ist. Weniger Sanktionen kommen erst infrage, wenn Russland ernsthafte Schritte zum gerechten Frieden macht.",
-      "quelle": "SPD-Antragsbuch 2027, Antrag PV02, S. 46, 47 und 49"
+      "quelle": "SPD-Antragsbuch 2027, PV02, S. 46, 47 und 49"
      },
      {
       "typ": "einordnung",
