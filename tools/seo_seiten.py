@@ -77,7 +77,7 @@ def slide_html(s):
     if t in ("hook", "cover"): return ""
     if t == "fakten": o = f'<h2>{e(s.get("label",""))}</h2><p><strong>{e(s.get("titel",""))}</strong></p><p>{e(s.get("text",""))}</p>'
     elif t == "zahl": o = f'<h2>{e(s.get("label",""))}</h2><p><strong>{e(s.get("zahl",""))}</strong> {e(s.get("text",""))}</p>'
-    elif t == "betrifft": o = f'<h2>{e(s.get("label",""))}: {e(s.get("titel",""))}</h2><ul>' + "".join(f'<li><strong>{e(p.get("kopf",""))}:</strong> {e(p.get("text",""))}</li>' for p in s.get("punkte") or []) + "</ul>"
+    elif t in ("betrifft", "werte"): o = f'<h2>{e(s.get("label",""))}: {e(s.get("titel",""))}</h2><ul>' + "".join(f'<li><strong>{e(p.get("kopf",""))}:</strong> {e(p.get("text",""))}</li>' for p in s.get("punkte") or []) + "</ul>"
     elif t == "einordnung": o = f'<h2>{e(s.get("label",""))}</h2><p><strong>{e(s.get("titel",""))}</strong></p><p>{e(s.get("text",""))}</p>'
     elif t == "vergleich": o = f'<h2>Behauptung und Fakt</h2><p><strong>{e(s.get("labelA",""))}:</strong> {e(s.get("behauptung",""))}</p><p><strong>{e(s.get("labelB",""))}:</strong> {e(s.get("fakt",""))}</p>'
     elif t == "meinung": o = f'<h2>Unsere Meinung</h2><p>{e(s.get("text",""))}</p>' + (f'<p><em>{e(s["handlung"])}</em></p>' if s.get("handlung") else "")
