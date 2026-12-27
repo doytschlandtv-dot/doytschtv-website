@@ -129,7 +129,7 @@
     dark:  { bg: "#101010", fg: "#f9f7f1", mu: "#b9b5aa", ac: "#ff5a52", rule: "#6b675e", soft: "#3a3834" },
     red:   { bg: "#b3151b", fg: "#ffffff", mu: "#f4d3d3", ac: "#ffffff", rule: "#e58a8e", soft: "#d0555a" }
   };
-  var THEME_OF = { hook: "dark", fakten: "light", zahl: "red", betrifft: "light", einordnung: "light", vergleich: "light", meinung: "dark", cta: "light" };
+  var THEME_OF = { hook: "dark", fakten: "light", zahl: "red", betrifft: "light", einordnung: "light", vergleich: "light", meinung: "dark", cta: "light", werte: "light" };
   /* Logo-Marke: weißes D im roten Kreis */
   function mark(ctx, cx, cy, r, ringCol) {
     ctx.save();
@@ -148,10 +148,77 @@
     ctx.fillStyle = "#ffffff"; ctx.textBaseline = "middle"; ctx.fillText(t, xr - w + 22, y + 29);
     ctx.restore(); setLS(ctx, 0); ctx.textBaseline = "top";
   }
+  /* Zahl deutsch: 5.19 -> "5,19", 2531 -> "2.531" */
+  function deZahl(v) {
+    var t = (Math.round(v * 100) / 100), ganz = t === Math.round(t);
+    var a = (ganz ? String(t) : t.toFixed(2)).split(".");
+    return a[0].replace(/\B(?=(\d{3})+$)/g, ".") + (a[1] ? "," + a[1] : "");
+  }
+  /* Folientyp "werte": Der Wert selbst steht gross, nicht eine laufende Nummer. Der Streifen ist massstabsgetreu ab null,
+     gleicher Massstab fuer alle Zeilen: blass = bisher, rot = was dazukommt, gestrichelt = was wegfaellt.
+     { typ:"werte", label, titel, einheit:"Euro", punkte:[{ kopf, neu:5.19, alt:4.19, text }], quelle }. Hoechstens drei Zeilen, nur gleiche Einheit.
+     text ist nur fuer die Webseite (Vorlesen, Suche). */
+  function drawWerte(ctx, s, x, y, mw, bottom, T) {
+    var P = (s.punkte || []).slice(0, 3), eh = s.einheit || "Euro", max = 0;
+    P.forEach(function (p) { max = Math.max(max, p.neu, p.alt); });
+    var top = head(ctx, s.titel, IS, 400, x, y + 80, mw, 200, 104, 70, 1.04, T.fg, null, T.ac, 0.004) + 34;
+    var rowH = Math.min(300, (bottom - top + 10) / Math.max(1, P.length));
+    P.forEach(function (p, k) {
+      var ry = top + k * rowH, d = p.neu - p.alt, sy = ry + rowH - 58, sh = 30, k1 = mw / max;
+      ctx.fillStyle = T.soft; ctx.fillRect(x, ry, mw, 3);
+      ctx.textBaseline = "top"; ctx.font = "700 38px " + SANS; ctx.fillStyle = T.fg; ctx.fillText(p.kopf, x, ry + 20);
+      ctx.textBaseline = "alphabetic"; var gl = sy - 32;
+      ctx.font = "700 " + Math.round(Math.min(112, rowH * 0.4)) + "px " + PF; ctx.fillStyle = T.ac; ctx.fillText(deZahl(p.neu), x - 4, gl);
+      var nw = ctx.measureText(deZahl(p.neu)).width;
+      ctx.font = "400 62px " + IS; ctx.fillStyle = T.fg; ctx.fillText(eh, x + nw + 16, gl);
+      ctx.textAlign = "right";
+      ctx.font = "700 40px " + SANS; ctx.fillStyle = T.ac; ctx.fillText((d < 0 ? "\u2212 " : "+ ") + deZahl(Math.abs(d)) + " " + eh, x + mw, gl - 48);
+      ctx.font = "400 34px " + SANS; ctx.fillStyle = T.mu; ctx.fillText("bisher " + deZahl(p.alt), x + mw, gl);
+      ctx.textAlign = "left"; ctx.textBaseline = "top";
+      var fix = Math.min(p.neu, p.alt) * k1, diff = Math.abs(d) * k1;
+      ctx.fillStyle = T.soft; ctx.fillRect(x, sy, fix, sh);
+      if (d >= 0) { ctx.fillStyle = T.ac; ctx.fillRect(x + fix, sy, diff, sh); }
+      else { ctx.setLineDash([8, 6]); ctx.lineWidth = 3; ctx.strokeStyle = T.ac; ctx.strokeRect(x + fix + 2, sy + 2, Math.max(0, diff - 4), sh - 4); ctx.setLineDash([]); }
+    });
+  }
+  /* Folientyp "andersrum": eine Sache, zwei Blickwinkel. Die zweite Haelfte steht auf dem Kopf wie bei einer Spielkarte,
+     man dreht das Handy. Beide Haelften gleich gross, gleiche Quelle, gleicher Zeitraum.
+     { typ:"andersrum", titel, oben:{ label, zahl, einheit, text }, unten:{ ... }, quelle } */
+  function drawAndersrum(ctx, s, i, n) {
+    var HH = H / 2, mw = W - 2 * PAD;
+    function half(o, T) {
+      ctx.fillStyle = T.bg; ctx.fillRect(0, 0, W, HH + 1);
+      mark(ctx, PAD + 38, 84, 38, null);
+      ctx.font = "700 48px " + PF; ctx.fillStyle = T.fg; ctx.fillText("Doytschland", PAD + 98, 58);
+      var w = ctx.measureText("Doytschland").width;
+      ctx.fillStyle = T.ac; ctx.fillText("Tv", PAD + 98 + w, 58);
+      if (n) { ctx.font = "700 40px " + PF; var c = (i + 1) + "/" + n; ctx.fillText(c, W - PAD - ctx.measureText(c).width, 62); }
+      lab(ctx, o.label, PAD, 172, T.ac, mw);
+      var fs = 236; ctx.font = "700 " + fs + "px " + PF;
+      while (ctx.measureText(o.zahl).width > mw && fs > 120) { fs -= 6; ctx.font = "700 " + fs + "px " + PF; }
+      ctx.textBaseline = "alphabetic"; ctx.fillStyle = T.fg; ctx.fillText(o.zahl, PAD - 8, 402);
+      ctx.textBaseline = "top";
+      head(ctx, o.einheit, IS, 400, PAD, 474, mw, 100, 96, 60, 1.0, T.ac, null, T.ac, 0.01);
+      head(ctx, o.text, SANS, 400, PAD, 582, mw, 46, 34, 26, 1.3, T.fg, null, T.ac, 0);
+      head(ctx, "Quelle: " + s.quelle, SANS, 400, PAD, 628, mw, 32, 24, 20, 1.3, T.mu, null, T.ac, 0);
+    }
+    half(s.oben, TH.light);
+    ctx.save(); ctx.translate(W, H); ctx.rotate(Math.PI); half(s.unten, TH.dark); ctx.restore();
+    /* Naht mit Aufforderung */
+    ctx.font = "700 32px " + SANS;
+    var t = s.hinweis || "Dreh dein Handy um", tw = ctx.measureText(t).width, pw = tw + 116, px = W - PAD - pw, ph = 68, py = HH - ph / 2;
+    ctx.fillStyle = C.red; rr(ctx, px, py, pw, ph, ph / 2); ctx.fill();
+    ctx.fillStyle = "#ffffff"; ctx.textBaseline = "middle"; ctx.fillText(t, px + 80, HH + 2); ctx.textBaseline = "top";
+    var ax = px + 46, r = 15; ctx.strokeStyle = "#ffffff"; ctx.lineWidth = 5; ctx.lineCap = "round";
+    ctx.beginPath(); ctx.arc(ax, HH, r, -0.3, Math.PI * 1.45); ctx.stroke(); ctx.lineCap = "butt";
+    var ex = ax + r * Math.cos(Math.PI * 1.45), ey = HH + r * Math.sin(Math.PI * 1.45);
+    ctx.beginPath(); ctx.moveTo(ex - 2, ey - 11); ctx.lineTo(ex + 13, ey - 1); ctx.lineTo(ex - 1, ey + 11); ctx.closePath(); ctx.fill();
+  }
   function draw(canvas, s, i, n, img) {
     canvas.width = W; canvas.height = H;
     var ctx = canvas.getContext("2d");
     if (s.typ === "cover" && img) { ctx.drawImage(img, 0, 0, W, H); return; }
+    if (s.typ === "andersrum") { ctx.textBaseline = "top"; setLS(ctx, 0); drawAndersrum(ctx, s, i, n); return; }
     var T = TH[s.theme || THEME_OF[s.typ] || "light"];
     var fg = T.fg, mu = T.mu, ac = T.ac;
     ctx.fillStyle = T.bg; ctx.fillRect(0, 0, W, H);
@@ -266,6 +333,10 @@
       }
       ctx.font = "700 30px " + SANS; ctx.fillStyle = mu; ctx.fillText("MEINUNG, KEINE NACHRICHT", x, H - 110);
       counter();
+    } else if (s.typ === "werte") {
+      lab(ctx, s.label || "Alt und neu", x, y, ac);
+      drawWerte(ctx, s, x, y, mw, bottom, T);
+      foot(s.quelle);
     } else if (s.typ === "ausloeser") {
       lab(ctx, s.label || "So funktioniert es", x, y, ac);
       var yA = head(ctx, s.titel, IS, 400, x, y + 80, mw, 200, 104, 70, 1.04, fg, null, ac, 0.004);

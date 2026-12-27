@@ -27,6 +27,8 @@ def slide_text(s):
     for k in ("kicker", "label", "titel", "zahl", "text", "behauptung", "fakt", "frage", "handlung", "quelle"):
         if s.get(k): out.append(("Quelle: " if k == "quelle" else "") + str(s[k]))
     for p in s.get("punkte") or []: out.append(f"{p.get('kopf','')}: {p.get('text','')}")
+    for x in (s.get("oben"), s.get("unten")):
+        if x: out.append(f"{x.get('label','')}: {x.get('zahl','')} {x.get('einheit','')} {x.get('text','')}")
     for z in s.get("zeilen") or []: out.append(z if isinstance(z, str) else " ".join(map(str, z.values())) if isinstance(z, dict) else str(z))
     return out
 def nachrichten():
