@@ -28,7 +28,7 @@ window.BRIEFINGS = [
    {
     "zusatz": true,
     "thema": "Facharzttermin in höchstens 35 Tagen: So geht es",
-    "caption": "Du bist gesetzlich versichert und wartest auf einen Facharzttermin? Dafür gibt es schon heute Fristen im Gesetz.\n\nSo geht es:\n1. Lass dir eine Überweisung mit Vermittlungscode geben. Der Code hat 12 Zeichen. Ob es dringend ist, entscheidet die Praxis, die dich überweist.\n2. Melde dich bei der 116117: auf 116117-termine.de, in der App oder am Telefon. Nicht jede Fachrichtung kannst du online buchen, dann ruf an.\n3. Die Terminservicestelle hat eine Woche Zeit, dir einen Termin zu vermitteln. Auf den Termin darfst du dann höchstens vier Wochen warten, in der Radiologie drei.\n\nOhne Überweisung und Code geht es beim Augenarzt, Frauenarzt, Hausarzt, Kinderarzt und für das Erstgespräch zur Psychotherapie.\n\nGut zu wissen: Eine Wunschpraxis kannst du nicht verlangen, und der Weg kann länger sein. Findet die 116117 in der Frist nichts, muss sie dir einen ambulanten Termin im Krankenhaus anbieten. Das gilt nicht für verschiebbare Routineuntersuchungen und Bagatellen. Du kannst doch nicht? Sag den Termin ab, dann wird er für andere frei.\n\nDie Sieben-Tage-Garantie, über die gerade alle reden, ist noch ein Plan.\n\nBei Lebensgefahr immer 112 rufen.\n\nSchick das jemandem, der auf einen Termin wartet. Folge uns: Wir erklären regelmäßig, was dir zusteht. Quellen auf unserer Website, Link in der Bio. Mit KI erstellt und automatisch veröffentlicht.",
+    "caption": "Du bist gesetzlich versichert und wartest auf einen Facharzttermin? Dafür gibt es schon heute Fristen im Gesetz.\n\nSo geht es:\n1. Lass dir eine Überweisung mit Vermittlungscode geben. Der Code hat 12 Zeichen. Ob es dringend ist, entscheidet die Praxis, die dich überweist.\n2. Melde dich bei der 116117: auf 116117-termine.de, in der App oder am Telefon. Nicht jede Fachrichtung kannst du online buchen, dann ruf an.\n3. Die Terminservicestelle hat eine Woche Zeit, dir einen Termin zu vermitteln. Auf den Termin darfst du dann höchstens vier Wochen warten, in der Radiologie drei. Bei verschiebbaren Routineuntersuchungen und Bagatellen gilt das nicht, dort muss die Frist nur angemessen sein.\n\nOhne Überweisung und Code geht es beim Augenarzt, Frauenarzt, Hausarzt, Kinderarzt und für das Erstgespräch zur Psychotherapie.\n\nGut zu wissen: Eine Wunschpraxis kannst du nicht verlangen, und der Weg kann länger sein. Findet die 116117 in der Frist nichts, muss sie dir einen ambulanten Termin im Krankenhaus anbieten. Auch das gilt nicht für verschiebbare Routineuntersuchungen und Bagatellen. Du kannst doch nicht? Sag den Termin ab, dann wird er für andere frei.\n\nDie Sieben-Tage-Garantie, über die gerade alle reden, ist noch ein Plan.\n\nBei Lebensgefahr immer 112 rufen.\n\nSchick das jemandem, der auf einen Termin wartet. Folge uns: Wir erklären regelmäßig, was dir zusteht. Quellen auf unserer Website, Link in der Bio. Mit KI erstellt und automatisch veröffentlicht.",
     "hashtags": "#doytschlandtv #facharzt #arzttermin #116117 #krankenkasse",
     "slides": [
      {
@@ -50,7 +50,7 @@ window.BRIEFINGS = [
        },
        {
         "kopf": "4 Wochen",
-        "text": "darf die Wartezeit auf diesen Termin höchstens dauern."
+        "text": "darf die Wartezeit darauf höchstens dauern, außer bei Routine und Bagatellen."
        },
        {
         "kopf": "3 Wochen",
@@ -70,14 +70,14 @@ window.BRIEFINGS = [
        },
        {
         "kopf": "116117 kontaktieren",
-        "text": "Online jederzeit, am Telefon montags bis samstags."
+        "text": "Online jederzeit. Die Telefonzeiten sind je nach Region verschieden."
        },
        {
         "kopf": "Termin annehmen",
         "text": "Eine Wunschpraxis kannst du nicht verlangen."
        }
       ],
-      "quelle": "KBV, Terminvermittlung; § 75 Abs. 1a SGB V; Bundesgesundheitsministerium, 3.9.2026"
+      "quelle": "KBV; § 75 Abs. 1a SGB V; Bundesgesundheitsministerium, 3.9.2026; KV Baden-Württemberg"
      },
      {
       "typ": "zahl",
