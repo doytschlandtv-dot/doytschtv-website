@@ -117,6 +117,99 @@ window.BRIEFINGS = [
       ]
      }
     ]
+   },
+   {
+    "zusatz": true,
+    "thema": "US-Angriff auf Kuba: Was wissen wir, was nicht?",
+    "caption": "Die USA haben in der Nacht (Ortszeit) Ziele im Hafen von Havanna angegriffen. Wir trennen, was bestätigt ist, was behauptet wird und was offen ist. Stand: 28.12.2026, 11:30 Uhr. Die Lage kann sich schnell ändern.\n\nBestätigt: Kubas Regierung hat den Angriff bestätigt. Ein Reporter der Nachrichtenagentur AFP hörte in Havanna sechs Explosionen. Ein AFP-Foto zeigt Rauch über einer Lagerhalle einer kubanischen Marinebasis.\n\nBehauptet: US-Präsident Donald Trump sagt, dort seien Angriffsdrohnen gebaut und getestet worden, und alle Angriffswaffen seien zerstört. Unabhängig geprüft ist das nicht. Kuba sagt, es bedrohe die USA nicht.\n\nOffen: Ob es Tote oder Verletzte gibt. Dazu fanden wir bis 11:30 Uhr keine Angaben.\n\nDas Völkerrecht: Die UN-Charta verbietet Gewalt gegen andere Staaten. Ausnahmen sind ein Mandat des Sicherheitsrats und die Selbstverteidigung. Nach ganz herrschender Auffassung muss ein Angriff dafür mindestens unmittelbar bevorstehen. Der Stabschef des Weißen Hauses, Stephen Miller, spricht von einer „klaren und unmittelbaren Gefahr“ für die USA. Kubas Regierung sieht einen Verstoß gegen das Völkerrecht. Ein Gericht hat darüber nicht entschieden.\n\nSchick das jemandem, der heute nur die Schlagzeile gelesen hat. Folge uns: Wir sagen dir, was belegt ist und was nicht. Quellen auf unserer Website, Link in der Bio.\n\nTitelfoto: Archivbild von 2017, Robert Cutts, CC BY 2.0. Foto Sicherheitsrat: 2023, Wikiweeki, CC BY 4.0. Beide über Wikimedia Commons, zugeschnitten.",
+    "hashtags": "#doytschlandtv #kuba #usa #völkerrecht #nachrichten",
+    "slides": [
+     {
+      "typ": "cover",
+      "titel": "US-Angriff auf Kuba: Was wissen wir, was nicht?",
+      "kicker": "Stand 28.12., 11:30 Uhr",
+      "bild": {
+       "url": "cover-kuba-2026-12-28.jpg"
+      }
+     },
+     {
+      "typ": "betrifft",
+      "label": "Bestätigt",
+      "titel": "Das ist belegt.",
+      "punkte": [
+       {
+        "kopf": "Der Angriff",
+        "text": "Die USA melden ihn, Kubas Regierung hat ihn bestätigt."
+       },
+       {
+        "kopf": "Sechs Explosionen",
+        "text": "Ein Reporter der Agentur AFP hörte sie in Havanna."
+       },
+       {
+        "kopf": "Rauch",
+        "text": "Ein AFP-Foto zeigt ihn über einer Lagerhalle der Marine."
+       }
+      ],
+      "quelle": "Tagesschau, 28.12.2026, 11:12 Uhr; AFP, 28.12.2026"
+     },
+     {
+      "typ": "betrifft",
+      "label": "Behauptet, nicht unabhängig geprüft",
+      "titel": "Das sagt Trump.",
+      "punkte": [
+       {
+        "kopf": "Das Ziel",
+        "text": "Kubas Drohnen- und Raketenprogramm. Im Hafen seien Angriffsdrohnen gebaut und getestet worden."
+       },
+       {
+        "kopf": "Der Grund",
+        "text": "Sie hätten die USA bedrohen können. Kuba weist das zurück."
+       },
+       {
+        "kopf": "Das Ergebnis",
+        "text": "Alle Angriffswaffen dort seien zerstört."
+       }
+      ],
+      "quelle": "AFP; The National; Law Commentary, 28.12.2026"
+     },
+     {
+      "typ": "fakten",
+      "label": "Offen",
+      "titel": "Gibt es Opfer?",
+      "text": "Bis 11:30 Uhr fanden wir dazu keine Angaben. Offen ist auch, ob Kuba militärisch reagiert. Trump plant nach eigenen Worten derzeit keine weiteren Angriffe, droht aber für den Fall eines Gegenschlags.",
+      "quelle": "Türkiye Today; Tagesschau, 28.12.2026"
+     },
+     {
+      "typ": "cover",
+      "titel": "Die UN-Charta verbietet Gewalt gegen andere Staaten",
+      "kicker": "Das Völkerrecht",
+      "bild": {
+       "url": "cover-kuba-sicherheitsrat-2026-12-28.jpg"
+      }
+     },
+     {
+      "typ": "einordnung",
+      "label": "Das Völkerrecht",
+      "titel": "Es gibt zwei Ausnahmen.",
+      "text": "Ein Mandat des UN-Sicherheitsrats oder Selbstverteidigung. Für Selbstverteidigung muss ein Angriff nach ganz herrschender Auffassung zumindest unmittelbar bevorstehen. Einen solchen Angriff nannte Trump in seiner Mitteilung nicht. Sein Stabschef spricht von einer „klaren und unmittelbaren Gefahr“.",
+      "quelle": "UN-Charta, Art. 2, 42 und 51; Bundestag, WD 2-029/25; Law Commentary, Reuters, 28.12.2026"
+     },
+     {
+      "typ": "fakten",
+      "label": "Reaktionen in Berlin",
+      "titel": "Auch in der CDU: zwei Meinungen.",
+      "text": "SPD, Grüne und Linke sehen das Völkerrecht gebrochen. Norbert Röttgen (CDU) sieht keine Rechtfertigung. Jürgen Hardt (CDU) sagt, die Sorge vor kubanischen Kampfdrohnen sei ernst zu nehmen.",
+      "quelle": "Deutschlandfunk; Tagesspiegel, 28.12.2026"
+     },
+     {
+      "typ": "cta",
+      "frage": "Was soll Berlin jetzt sagen?",
+      "zeilen": [
+       "Schick das jemandem, der mitreden will.",
+       "Folge uns: Erst prüfen, dann reden."
+      ]
+     }
+    ]
    }
   ],
   "storys": [
@@ -166,6 +259,27 @@ window.BRIEFINGS = [
      "lizenz": "CC0",
      "quelle": "Wikimedia Commons",
      "seite": "https://commons.wikimedia.org/wiki/File:New_year_fireworks_rockets.jpg"
+    }
+   },
+   {
+    "zusatz": true,
+    "art": "nachricht",
+    "band": "Erklärt",
+    "kicker": "Stand 28.12., 11:30 Uhr",
+    "titel": "Kuba: Was ist belegt?",
+    "rot": "belegt",
+    "text": "Kubas Regierung bestätigt den Angriff. Dass alle Angriffswaffen dort zerstört sind, sagt Trump. Unabhängig geprüft ist das nicht. Zu Opfern fanden wir keine Angaben.",
+    "quelle": "Tagesschau; AFP, 28.12.2026",
+    "theme": "dark",
+    "bild": {
+     "url": "bild-kuba-2026-12-28.jpg",
+     "karte": true,
+     "fokus": 0.55,
+     "unter": "Quelle: Tagesschau, AFP · Archivfoto 2017: Robert Cutts, CC BY 2.0, Ausschnitt",
+     "urheber": "Robert Cutts",
+     "lizenz": "CC BY 2.0",
+     "quelle": "Wikimedia Commons",
+     "seite": "https://commons.wikimedia.org/wiki/File:Casablanca,_Havana_(50229466608).jpg"
     }
    }
   ]
