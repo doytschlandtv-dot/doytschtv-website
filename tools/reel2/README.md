@@ -4,3 +4,4 @@ Stimme: ElevenLabs "Cengiz Bozkurt_Deutsch", Modell eleven_v4, ein zusammenhäng
 Cover: `python3 tools/reel2/cover.py` (Texte im Skript anpassen), schreibt nach `cover/`.
 Briefing: Projekt DoytschlandTv, `redaktion/briefing-youtube-videos-baukasten-2026-10-25.md`.
 Reel Rüstungsexporte (28.12.2026): `reel-ruestung.html`, Fotos in `fotos-ruestung/`. Bilder/Cover/Film: `render_ruestung.py ruestung bilder|cover|film ...`, Ton: `vorrat_ton.sh`. Neue Bildmittel: vollflächiges Foto mit Verlauf (`VOLL`), Balkenliste mit Stempel, Verlauf ohne feste Grenze.
+Fassung 3 (28.12.2026, roter Faden Kiste und Schranke, nur Inter): `reel-ruestung-3.html`, Aufruf `render_ruestung.py ruestung3 ...`. Zeiten in `Z` sind geschätzt und nach der Aufnahme zu ersetzen.

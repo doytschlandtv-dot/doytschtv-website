@@ -1,0 +1,71 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><title>Reel Rüstungsexporte, Fassung 3</title><style>
+@font-face{font-family:"Inter";src:url(../../fonts/inter-latin-wght-normal.woff2);font-weight:100 900}
+@font-face{font-family:"Bodoni Moda";src:url(../../fonts/bodoni-moda-latin-opsz-normal.woff2);font-weight:400 900}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#f8f7f2}
+#st{position:relative;width:1080px;height:1920px;overflow:hidden;background:#f8f7f2;font-family:Inter;color:#0a0a0a}
+.s{position:absolute;inset:0;opacity:0}.a{position:absolute}
+/* Fassung 3: nur Inter, weil Bodoni mit seinen duennen Strichen am Handy schlecht lesbar war (Cengiz, 28.12.2026) */
+.b{font-family:Inter,sans-serif;font-weight:800;letter-spacing:-.025em}
+.k{position:absolute;left:70px;top:230px;font:700 32px/1 Inter;letter-spacing:.16em;text-transform:uppercase;color:#b2231c}
+.h{position:absolute;left:70px;right:70px;top:300px;font-size:104px;line-height:1.06}
+.r{color:#b2231c}.g{color:#5e5b53}
+.c{position:absolute;background:#fff;border-radius:40px;box-shadow:0 26px 70px rgba(0,0,0,.13);padding:56px}
+.n{position:absolute;left:70px;right:70px;font:600 36px/1.35 Inter;color:#5e5b53}
+.t{font:600 54px/1.25 Inter}
+.stamp{position:absolute;font:700 46px/1 Inter;letter-spacing:.04em;padding:22px 32px;border-radius:18px;border:7px solid #ff5a52;color:#ff5a52;background:#101010;white-space:nowrap}
+.end{background:#f8f7f2;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:48px;text-align:center}
+.end img{width:700px}
+</style></head><body><div id="st"></div><script>
+const q=new URLSearchParams(location.search),M=q.get("m"),COVER=q.get("cover");
+const cl=x=>Math.min(1,Math.max(0,x)),seg=(t,a,b)=>cl((t-a)/(b-a)),eo=x=>1-Math.pow(1-x,3),eio=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2,eb=x=>1+2.70158*Math.pow(x-1,3)+1.70158*Math.pow(x-1,2);
+const ST=document.getElementById("st"),$=i=>document.getElementById(i);
+const S=(h,c="")=>{const d=document.createElement("div");d.className="s "+c;d.innerHTML=h;ST.appendChild(d);return d};
+// Element i: von a bis b einblenden, optional ausblenden ab c
+const inn=(i,t,a,dy=50,c=1e9)=>{const e=$(i);e.style.opacity=eo(seg(t,a,a+.45))*(1-seg(t,c,c+.35));e.style.transform=`translateY(${(1-eo(seg(t,a,a+.5)))*dy}px)`};
+const sc=(e,t,a,b)=>{e.style.opacity=Math.min(seg(t,a,a+.35),1-seg(t,b-.05,b+.3));e.style.visibility=(t<a-.01||t>b+.31)?"hidden":"visible"};
+const END=(cta,sm)=>S(`<img src="../../logo.png"><p style="font:700 34px/1.2 Inter;letter-spacing:.16em;text-transform:uppercase;color:#5e5b53">Deutschland. Auf den Punkt.</p><p class="b" style="font-size:96px;line-height:1.1;padding:0 70px">${cta}</p><p style="font:500 42px/1.35 Inter;color:#3b3a36;padding:0 100px">${sm}</p><p class="r" style="font:700 44px Inter">@doytschlandtv · doytschtv.de</p><p class="g" style="font:500 32px/1.35 Inter">Quellen in der Beschreibung. Stimme und Musik mit KI erzeugt.</p>`,"end");
+const D=.4; // Stimme startet 0,4 s nach dem Bild
+let R;
+const dots=(cv,w,cols,n,red,g)=>{const x=cv.getContext("2d"),st=w/cols;x.clearRect(0,0,cv.width,cv.height);x.fillStyle="#a3a095";for(let i=0;i<n;i++){x.beginPath();x.arc((i%cols+.5)*st,(Math.floor(i/cols)+.5)*st,st*.32,0,7);x.fill()}
+ red.forEach(([i,k])=>{const X=(i%cols+.5)*st,Y=(Math.floor(i/cols)+.5)*st;if(k<=0)return;x.fillStyle="#f8f7f2";x.beginPath();x.arc(X,Y,g*1.9*k,0,7);x.fill();x.strokeStyle="#b2231c";x.lineWidth=5;x.beginPath();x.arc(X,Y,g*1.7*k,0,7);x.stroke();x.fillStyle="#b2231c";x.beginPath();x.arc(X,Y,g*k,0,7);x.fill()})};
+// Zeiten GESCHAETZT, nach der Aufnahme durch echte Wortzeiten ersetzen
+const Z={firma:0,darf:3.2,ja:4.6,lass:7.2,doytsch:9,mrd:10.6,rekord:15,gen:16,ukr:18.6,einem:21.4,wonach:24.2,regel:26,arbeit:29.4,minister:32,meinung:37,profit:41,industrie:43,wen:48.5,das:51.5,ende:53};
+const RO="#b2231c",HR="#ff5a52",K="#0a0a0a";
+const zoom=(id,v,a,b)=>{$(id).style.transform=`scale(${1+.08*seg(v,a,b)})`};
+const VOLL=(id,f,pos)=>`<div class="a" style="inset:0;background:#0a0a0a;overflow:hidden"><img id="${id}" src="fotos-ruestung/${f}.jpg" style="width:100%;height:100%;object-fit:cover;object-position:${pos}"></div><div class="a" style="inset:0;background:linear-gradient(180deg,rgba(10,10,10,.62) 0,rgba(10,10,10,.12) 26%,rgba(10,10,10,.2) 40%,rgba(10,10,10,.9) 66%,rgba(10,10,10,.96) 100%)"></div>`;
+const CR=(t,c="rgba(255,255,255,.85)")=>`<div class="a" style="left:70px;right:70px;top:1560px;font:500 30px/1.35 Inter;color:${c}">${t}</div>`;
+const slam=(i,v,a,r)=>{const x=seg(v,a,a+.4);$(i).style.opacity=cl(x*3);$(i).style.transform=`rotate(${r}deg) scale(${1.45-.45*eb(x)})`};
+// Roter Faden: dieselbe Kiste an derselben Schranke. Kiste k, Schranke b (Winkel), Stempel st
+const SZ=(p,st)=>`<svg id="${p}" class="a" style="left:0;top:760px" width="1080" height="760" viewBox="0 0 1080 760">
+ <rect x="0" y="640" width="1080" height="10" fill="${K}"/>
+ <g id="${p}k"><rect x="90" y="300" width="470" height="340" rx="14" fill="#d9c9a3" stroke="${K}" stroke-width="10"/><path d="M90 385H560M90 555H560" stroke="${K}" stroke-width="8"/><text x="325" y="497" text-anchor="middle" font-family="Inter" font-weight="800" font-size="78" fill="${K}">RÜSTUNG</text></g>
+ <rect x="700" y="330" width="60" height="310" rx="10" fill="${K}"/>
+ <g id="${p}b"><rect x="560" y="352" width="500" height="50" rx="12" fill="#fff" stroke="${K}" stroke-width="8"/>${[0,1,2,3].map(i=>`<rect x="${590+i*122}" y="356" width="60" height="42" fill="${RO}"/>`).join("")}</g><circle cx="730" cy="377" r="30" fill="${K}"/></svg>
+ ${st?`<div class="stamp" id="${p}s" style="left:165px;top:930px;font-size:150px;font-weight:800;padding:18px 54px;background:#f8f7f2;border-width:14px;border-color:${RO};color:${RO}">${st}</div>`:""}`;
+const bar=(p,g)=>$(p+"b").setAttribute("transform",`rotate(${-g} 730 377)`),kis=(p,x)=>$(p+"k").setAttribute("transform",`translate(${x} 0)`);
+const T=(id,h,sz=132,top=300,c="")=>`<div class="a b" id="${id}" style="left:70px;right:60px;top:${top}px;font-size:${sz}px;line-height:1.06;${c}">${h}</div>`;
+
+const s1=S(`${T("a1","Darf die<br>raus?",170)}${T("a2",`Nur mit <span class="r">Ja</span> der<br>Regierung.`,118)}${SZ("q","JA")}`);
+const s2=S(`${T("b1","Rüstungs&shy;exporte?",150,420)}${T("b2",`auf<br>Doytsch.`,210,900,"color:"+RO)}`);
+const s3=S(`${VOLL("p1","hafen","100% 50%")}${T("c1","",290,860,"color:#f8f7f2")}${T("c2","Milliarden Euro",112,1160,"color:#f8f7f2")}<div class="a t" id="c3" style="left:70px;top:1330px;color:#f8f7f2;font-size:60px;font-weight:700"><span style="background:${RO};border-radius:14px;padding:8px 24px">Rekord</span></div>${CR("genehmigt 2026 bis 3. Dezember, vorläufig · Quelle: dpa<br>Symbolfoto: Hamburger Hafen, Martin Damboldt, CC0, Ausschnitt")}`);
+const s4=S(`${T("d1",`Genehmigt heißt<br><span class="r">nicht geliefert.</span>`,122)}${SZ("w","JA")}`);
+const s5=S(`${T("e1","Am meisten:<br>Ukraine",140)}<div class="a" style="left:70px;top:760px;width:940px;height:250px;border-radius:28px;background:#d5d2c6;overflow:hidden"><div id="e2" style="height:100%;width:0;background:${RO}"></div></div>${T("e3","6,2",130,790,"color:#fff;left:104px")}${T("e4",`von 20,7<br>Milliarden Euro`,92,1050)}${CR("Quelle: dpa, 28.12.2026, vorläufig, gerundet","#5e5b53")}`);
+const s6=S(`${T("f1",`Arbeits&shy;plätze?`,164)}${T("f2",`Dürfen nicht den Ausschlag geben.`,112,730,"color:"+RO)}<div class="c" id="f3" style="left:70px;right:70px;top:1180px;padding:44px 50px"><div class="t" style="font-size:50px;font-weight:700">Gilt für Kriegswaffen an Länder außerhalb von EU, Nato und gleichgestellten Staaten.</div></div>${CR("Politische Grundsätze der Bundesregierung, 2019, III.2","#5e5b53")}`);
+const s7=S(`${VOLL("p6","regierungsviertel","26% 50%")}<div class="a t" id="g1" style="left:70px;right:70px;top:960px;color:#f8f7f2;font-size:56px;font-weight:700">Außenminister Wadephul:</div>${T("g2",`Es geht auch um Sicherheit.`,124,1060,"color:#f8f7f2")}${CR("Sinngemäß. Quelle: dpa, 28.12.2026<br>Reichstag, Archiv 2017: Ansgar Koreng, CC BY-SA 3.0 (DE), Ausschnitt")}`);
+const s8=S(`<div class="a" style="inset:0;background:#101010"></div>${T("h1",`Immer weniger <span style="color:${HR}">politische Moral.</span>`,150,560,"color:#f8f7f2")}${T("h2",`Profit geht<br><span style="color:${HR}">vor Ethik.</span>`,170,560,"color:#f8f7f2")}${T("h3",`Nicht auf Kosten <span style="color:${HR}">hilfloser Menschen.</span>`,140,560,"color:#f8f7f2")}<div class="stamp" id="h4" style="left:70px;top:300px;font-size:52px">MEINUNG, KEINE NACHRICHT</div>`);
+const s9=S(`${T("i1",`Bei wem sagst<br>du <span class="r">Nein?</span>`,132)}${SZ("z","NEIN?")}<img id="i2" class="a" src="../../logo.png" style="left:70px;top:1500px;width:430px"><div class="a g" id="i4" style="left:70px;top:1610px;font:600 32px Inter">Stimme und Musik mit KI erzeugt.</div><div class="a t r" id="i3" style="right:70px;top:1512px;font-size:44px;font-weight:700">@doytschlandtv</div>`);
+R=t0=>{const v=t0-D;
+ sc(s1,v,-1,Z.lass-.2);inn("a1",v,-.3,50,Z.ja-.4);inn("a2",v,Z.ja,30);kis("q",(1-eo(seg(v,-.4,1.2)))*-560);slam("qs",v,Z.ja+1,-8);bar("q",0);
+ sc(s2,v,Z.lass-.05,Z.mrd-.2);inn("b1",v,Z.lass);inn("b2",v,Z.doytsch-.1,30);
+ sc(s3,v,Z.mrd-.05,Z.gen-.2);zoom("p1",v,Z.mrd,Z.gen);$("c1").textContent=(20.7*eo(seg(v,Z.mrd+.3,Z.mrd+1.9))).toFixed(1).replace(".",",");inn("c1",v,Z.mrd+.1);inn("c2",v,Z.mrd+.4);inn("c3",v,Z.rekord-.1);
+ sc(s4,v,Z.gen-.05,Z.ukr-.2);inn("d1",v,Z.gen);$("ws").style.opacity=1;$("ws").style.transform="rotate(-8deg) scale(.62)";bar("w",72*eo(seg(v,Z.gen+.3,Z.gen+1.2)));kis("w",0);
+ sc(s5,v,Z.ukr-.05,Z.wonach-.2);inn("e1",v,Z.ukr);$("e2").style.width=100*6.23/20.71*eo(seg(v,Z.ukr+.5,Z.ukr+1.4))+"%";inn("e3",v,Z.ukr+.9,0);inn("e4",v,Z.ukr+1.1);
+ sc(s6,v,Z.wonach-.05,Z.minister-.2);inn("f1",v,Z.wonach+.2);inn("f3",v,Z.regel);inn("f2",v,Z.arbeit);
+ sc(s7,v,Z.minister-.05,Z.meinung-.2);zoom("p6",v,Z.minister,Z.meinung);inn("g1",v,Z.minister);inn("g2",v,Z.minister+1);
+ sc(s8,v,Z.meinung-.05,Z.wen-.2);inn("h1",v,Z.meinung+.6,30,Z.profit-.4);inn("h2",v,Z.profit-.05,30,Z.industrie-.4);inn("h3",v,Z.industrie-.05,30);slam("h4",v,Z.meinung+.1,-3);
+ sc(s9,v,Z.wen-.05,999);inn("i1",v,Z.wen);kis("z",0);bar("z",72*(1-eb(seg(v,Z.wen+.2,Z.wen+.9))));slam("zs",v,Z.wen+1.2,-8);$("zs").style.fontSize="104px";inn("i2",v,Z.das-.2,20);inn("i3",v,Z.das-.2,20);inn("i4",v,Z.das-.2,20);
+};
+if(COVER){ST.innerHTML="";const c=S(`${T("cv",`20,7 Milliarden Euro. <span class="r">Darf das raus?</span>`,124)}${SZ("y","JA")}<div class="a t" style="left:70px;right:70px;top:1490px;font-size:60px;font-weight:800">Rüstungsexporte 2026: genehmigt</div>`);c.style.opacity=1;$("ys").style.transform="rotate(-8deg)";R=()=>{}}
+window.render=t=>R(t);render(0);
+</script></body></html>

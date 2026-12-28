@@ -2,7 +2,8 @@
 import sys, pathlib, subprocess, tempfile
 from concurrent.futures import ProcessPoolExecutor
 from playwright.sync_api import sync_playwright
-H = pathlib.Path(__file__).with_name("reel-ruestung.html").resolve().as_uri()
+# Fassung 3: Name "ruestung3" nimmt reel-ruestung-3.html
+H = pathlib.Path(__file__).with_name("reel-ruestung-3.html" if len(sys.argv) > 1 and sys.argv[1] == "ruestung3" else "reel-ruestung.html").resolve().as_uri()
 def shots(mode, times, names, extra=""):
     with sync_playwright() as p:
         b = p.chromium.launch(args=["--allow-file-access-from-files"]); pg = b.new_page(viewport={"width": 1080, "height": 1920})
