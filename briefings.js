@@ -23,7 +23,44 @@ window.BRIEFINGS = [
     "Diese Woche: Der Kongress endet am Mittwoch, 30. Dezember. Am Mittwochabend um 20 Uhr erscheint das Protokoll der Sitzung der US-Notenbank vom 9. Dezember. Am Donnerstag, 31. Dezember, endet der Tankrabatt (dpa-AFX Wochenvorschau, 24.12.2026; ADAC über dpa, 22.12.2026)."
    ]
   },
-  "abend": null,
+  "abend": {
+   "titel": "Tagesrückblick",
+   "audio": null,
+   "dauer": null,
+   "themen": [
+    "Kuba: USA greifen Havanna an, Kuba bricht die Beziehungen ab; Trumps Angaben sind nicht unabhängig geprüft",
+    "Rüstungsexporte: Genehmigungen laut Wirtschaftsministerium bis 3. Dezember bei 20,71 Milliarden Euro, ein Rekord",
+    "Energiepreise: Strom in der Grundversorgung laut Verivox rund 2 Prozent günstiger, Gas rund 8,5 Prozent teurer"
+   ],
+   "text": [
+    "Guten Abend. Hier ist dein Tagesrückblick von DoytschlandTv, Montag, 28. Dezember.",
+    "Erstens: Kuba. In der Nacht zum Montag haben die USA nach eigenen Angaben ein militärisches Ziel und eine Marinewerft im Hafen von Havanna angegriffen. Laut Generalstabschef Dan Caine geschah das um 2:57 Uhr Ortszeit, beteiligt waren vier F-35A-Kampfjets. Kubas Präsident Díaz-Canel meldet einen Verletzten und einen gelöschten Brand. Außenminister Bruno Rodríguez erklärte am Montag den Abbruch der diplomatischen Beziehungen zu den USA; das US-Botschaftspersonal muss das Land verlassen, eine Frist steht noch aus. US-Präsident Trump sagt, der Schlag habe einem Drohnen- und Raketenprogramm gegolten und alle Angriffswaffen dort seien zerstört. Belege dafür legte er laut L'essentiel zunächst nicht vor; unabhängig überprüft ist das nicht. Díaz-Canel erklärt, Kuba habe keine Offensivwaffen für Angriffe auf die USA erworben oder entwickelt. Trump nennt Gespräche mit Außenminister Rubio für Montag und Dienstag; Rodríguez bestreitet, dass es bisher welche gab. Russland und China verurteilten den Angriff. Die Bundesregierung hat nach Angaben ihres Sprechers keine hinreichenden Erkenntnisse, die den Angriff völkerrechtlich rechtfertigen. Die EU untersagt europäischen Fluggesellschaften Flüge nach und über Kuba bis zum 4. Januar. Die Lage kann sich schnell ändern. Unsere Einordnung: Nach der UN-Charta ist Gewalt gegen einen anderen Staat nur mit Mandat des Sicherheitsrats oder zur Selbstverteidigung erlaubt; öffentlich belegt hat die US-Regierung bislang weder das Waffenprogramm noch eine drohende Gefahr. (t-online, 28.12.2026; ORF, 28.12.2026; L'essentiel, 28.12.2026; Berliner Zeitung, 28.12.2026)",
+    "Zweitens: Rüstungsexporte. Die Bundesregierung hat bis zum 3. Dezember Rüstungsexporte im Wert von 20,71 Milliarden Euro genehmigt. Das ist laut taz ein Rekord: Der bisherige Höchstwert lag bei rund 13,4 Milliarden Euro im Jahr 2024, der Zuwachs beträgt etwa 55 Prozent. Größter Empfänger ist die Ukraine mit 6,23 Milliarden Euro, rund 30 Prozent des Gesamtwerts, gefolgt von den USA (1,60 Milliarden), den Niederlanden (1,33), Tschechien (1,23) und Litauen (1,22). Israel liegt mit 976 Millionen Euro auf Platz sechs, vor allem wegen eines maritimen Projekts. Rund 70 Prozent der Genehmigungen betrafen Kriegswaffen. Die Zahlen stammen aus der Antwort des Wirtschaftsministeriums auf eine Anfrage des Linken-Abgeordneten Ulrich Thoden und sind vorläufig. Seine Partei fordert ein Ende aller Rüstungsexporte. Eine Genehmigung ist noch keine bestätigte Lieferung. Unsere Einordnung: Entscheidend für die Bewertung sind Empfänger und Verwendung; sie müssen sich am Völkerrecht und an den Menschenrechten messen lassen und nachprüfbar bleiben. (taz, 28.12.2026; Berliner Zeitung, 28.12.2026)",
+    "Drittens: Energiepreise. Zum Jahreswechsel wird Strom in der Grundversorgung laut einer Verivox-Analyse im Schnitt günstiger, Gas teurer. Beim Strom sinkt die Jahresrechnung bei 4.000 Kilowattstunden von 1.597 auf 1.563 Euro, das sind 34 Euro oder rund 2 Prozent weniger. Ohne die Stromsteuersenkung wäre sie laut Bericht um 59 Euro gestiegen. Beim Gas steigt sie bei 20.000 Kilowattstunden von 2.699 auf 2.929 Euro, das sind 230 Euro oder rund 8,5 Prozent mehr. Als Gründe nennt der Bericht höhere Beschaffungskosten nach dem Iran-Krieg und höhere Netzentgelte. Es handelt sich um Beispielrechnungen für die Grundversorgung; wer einen anderen Tarif hat, kann abweichen. (t-online, 28.12.2026)",
+    "Morgen: Am Dienstag, 29. Dezember, wird der Kongress des Chaos Computer Clubs in Hamburg fortgesetzt. Der Baufinanzierer Interhyp veröffentlicht einen neuen Leistbarkeitsindex für Wohnimmobilien, und um 15 Uhr erscheint in den USA der Hauspreisindex der Bundesbehörde FHFA für Oktober. (dpa-AFX Tagesvorschau, 28.12.2026)",
+    "Das war der Tagesrückblick. Einen guten Abend wünscht dir DoytschlandTv."
+   ],
+   "quellen": [
+    {
+     "titel": "t-online, 28.12.2026"
+    },
+    {
+     "titel": "ORF, 28.12.2026"
+    },
+    {
+     "titel": "L'essentiel, 28.12.2026"
+    },
+    {
+     "titel": "Berliner Zeitung, 28.12.2026"
+    },
+    {
+     "titel": "taz, 28.12.2026"
+    },
+    {
+     "titel": "dpa-AFX Tagesvorschau über boerse.de, 28.12.2026"
+    }
+   ]
+  },
   "karussells": [
    {
     "zusatz": true,
