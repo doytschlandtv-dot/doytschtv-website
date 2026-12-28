@@ -6,19 +6,19 @@ window.BRIEFINGS = [
    "audio": null,
    "dauer": null,
    "themen": [
-    "Serbien: Saičić gewinnt laut Teilergebnissen der Wahlbeobachter von CRTA die Präsidentenwahl mit 83,7 Prozent",
+    "Serbien: Saičić gewinnt die Präsidentenwahl; laut Wahlkommission 84,7 Prozent nach Auszählung von rund 98 Prozent der Wahllokale",
     "Wirtschaft: Laut IW-Umfrage erwarten 24 von 50 Verbänden 2027 mehr Produktion, aber nur 5 mehr Jobs",
-    "Kongo: Die Zahl der Ebola-Toten steigt laut Gesundheitsministerium auf 7.021 bei 13.946 bestätigten Fällen",
+    "Kongo: Die Zahl der Ebola-Toten steigt laut Gesundheitsministerium auf 7.066 bei 14.001 bestätigten Fällen",
     "Tankrabatt: Er endet am 31. Dezember; laut ADAC kommen dann 17 Cent Energiesteuer pro Liter hinzu",
     "Heute und diese Woche: Der CCC-Kongress in Hamburg läuft bis Mittwoch; am Mittwochabend erscheint das Protokoll der US-Notenbank"
    ],
    "text": [
     "Guten Morgen. Hier ist dein Morning Briefing von DoytschlandTv für Montag, den 28. Dezember.",
-    "Serbien: Radomir Saičić, Kandidat der Studentenliste, gewinnt laut Teilergebnissen der Wahlbeobachtungsorganisation CRTA die Präsidentenwahl mit 83,7 Prozent. Der Sozialistenchef Ivica Dačić kommt auf 9,2 Prozent, der Geschäftsmann Bogoljub Karić auf 4,2 Prozent. Aleksandar Vučić, dessen Partei SNS die Wahl boykottiert hatte, gratulierte und verwies laut ORF auf die niedrige Beteiligung, die nicht einmal halb so hoch gewesen sei wie bei der Parlamentswahl im Oktober. (ORF, 27.12.2026)",
-    "Wirtschaft: In der Jahresendumfrage des Instituts der deutschen Wirtschaft unter 50 Verbänden erwarten 24 für 2027 mehr Produktion als 2026, 9 rechnen mit einem Geschäftsrückgang. Bei der Beschäftigung ist das Bild schwächer: Nur 5 Verbände erwarten zusätzliche Jobs, die Zahl der Verbände mit geplantem Stellenabbau stieg von 22 auf 28. Genannt werden unter anderem Automobilindustrie, Chemie und Maschinenbau. IW-Direktor Michael Hüther sagt laut ZDFheute, Deutschland bleibe als Standort zu teuer. (ZDFheute, 28.12.2026)",
-    "Kongo: Die Zahl der Ebola-Toten steigt laut dem Gesundheitsministerium auf 7.021, bei 13.946 bestätigten Fällen. Der Ausbruch war am 15. Mai in der Provinz Ituri erklärt worden; es handelt sich um das Bundibugyo-Virus, für das es keinen zugelassenen Impfstoff und keine zugelassene Behandlung gibt. Kämpfe zwischen Regierungstruppen und Rebellen im Osten erschweren laut WHO die Eindämmung. (AP und Reuters über Al Jazeera, 26.12.2026; derStandard, 26.12.2026)",
+    "Serbien: Radomir Saičić, Kandidat der Studentenliste, hat die Präsidentenwahl gewonnen. Laut der staatlichen Wahlkommission kommt er nach Auszählung von rund 98 Prozent der Wahllokale auf 84,7 Prozent. Der Sozialistenchef Ivica Dačić erreicht 8,5 Prozent, der Geschäftsmann Bogoljub Karić 4,2 Prozent. Das amtliche Endergebnis steht noch aus. Aleksandar Vučić, dessen Partei SNS die Wahl boykottiert hatte, gratulierte und verwies laut ORF auf die niedrige Beteiligung, die nicht einmal halb so hoch gewesen sei wie bei der Parlamentswahl im Oktober. (Wahlkommission RIK über Mondo, 28.12.2026; TT über Sweden Herald, 28.12.2026; ORF, 27.12.2026)",
+    "Wirtschaft: In der Jahresendumfrage des Instituts der deutschen Wirtschaft unter 50 Verbänden erwarten 24 für 2027 mehr Produktion als 2026, 9 rechnen mit einem Geschäftsrückgang. Bei der Beschäftigung ist das Bild schwächer: Nur 5 Verbände erwarten zusätzliche Jobs, 28 von 50 rechnen mit Stellenabbau. Im Vorjahr waren es 22 von 46. Genannt werden unter anderem Automobilindustrie, Chemie und Maschinenbau. IW-Direktor Michael Hüther sagt laut ZDFheute, Deutschland bleibe als Standort zu teuer. (ZDFheute, 28.12.2026; IW, 29.12.2025)",
+    "Kongo: Die Zahl der Ebola-Toten steigt laut dem Gesundheitsministerium auf 7.066, bei 14.001 bestätigten Fällen. Der Ausbruch war am 15. Mai in der Provinz Ituri erklärt worden; es handelt sich um das Bundibugyo-Virus, für das es keinen zugelassenen Impfstoff und keine zugelassene Behandlung gibt. Kämpfe zwischen Regierungstruppen und Rebellen im Osten erschweren laut WHO die Eindämmung. (Al Jazeera, 27.12.2026; AP über Africanews, 26.12.2026)",
     "Tankrabatt: Der Tankrabatt läuft am 31. Dezember aus. Laut ADAC kommen dann 17 Cent pro Liter Energiesteuer hinzu; der ADAC rät, vor dem Jahreswechsel voll zu tanken. (dpa über Stuttgarter Zeitung, 22.12.2026)",
-    "Zahl des Tages: 7.021. So viele Menschen sind laut dem Gesundheitsministerium der Demokratischen Republik Kongo an Ebola gestorben (Stand 26.12.2026; AP und Reuters über Al Jazeera).",
+    "Zahl des Tages: 7.066. So viele Menschen sind laut dem Gesundheitsministerium der Demokratischen Republik Kongo an Ebola gestorben (Stand 27.12.2026; Al Jazeera).",
     "Heute: In Hamburg wird der Kongress des Chaos Computer Clubs fortgesetzt (dpa-AFX Wochenvorschau, 24.12.2026).",
     "Diese Woche: Der Kongress endet am Mittwoch, 30. Dezember. Am Mittwochabend um 20 Uhr erscheint das Protokoll der Sitzung der US-Notenbank vom 9. Dezember. Am Donnerstag, 31. Dezember, endet der Tankrabatt (dpa-AFX Wochenvorschau, 24.12.2026; ADAC über dpa, 22.12.2026)."
    ]
@@ -36,7 +36,7 @@ window.BRIEFINGS = [
     "punkte": [
      {
       "kopf": "Serbien",
-      "text": "Saičić gewinnt laut Teilergebnissen von CRTA die Präsidentenwahl mit 83,7 Prozent."
+      "text": "Saičić gewinnt die Präsidentenwahl, laut Wahlkommission mit 84,7 Prozent."
      },
      {
       "kopf": "Wirtschaft 2027",
@@ -44,14 +44,14 @@ window.BRIEFINGS = [
      },
      {
       "kopf": "Ebola im Kongo",
-      "text": "Laut Gesundheitsministerium 7.021 Tote bei 13.946 bestätigten Fällen."
+      "text": "Laut Gesundheitsministerium 7.066 Tote bei 14.001 bestätigten Fällen."
      },
      {
       "kopf": "Tankrabatt",
       "text": "Endet am 31. Dezember; laut ADAC kommen 17 Cent pro Liter Energiesteuer hinzu."
      }
     ],
-    "quelle": "ORF 27.12.; ZDFheute 28.12.; AP/Reuters 26.12.; dpa 22.12.2026 · Mit KI erstellt"
+    "quelle": "TT 28.12.; ZDFheute 28.12.; Al Jazeera 27.12.; dpa 22.12.2026 · Mit KI erstellt"
    }
   ]
  },
