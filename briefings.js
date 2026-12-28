@@ -121,13 +121,13 @@ window.BRIEFINGS = [
    {
     "zusatz": true,
     "thema": "US-Angriff auf Kuba: Was wissen wir, was nicht?",
-    "caption": "Die USA haben in der Nacht (Ortszeit) Ziele im Hafen von Havanna angegriffen. Wir trennen, was bestätigt ist, was behauptet wird und was offen ist. Stand: 28.12.2026, 14 Uhr. Die Lage kann sich schnell ändern.\n\nBestätigt: Kubas Regierung hat den Angriff bestätigt. Ein Reporter der Nachrichtenagentur AFP hörte in Havanna sechs Explosionen. Ein AFP-Foto zeigt Rauch über einer Lagerhalle einer kubanischen Marinebasis.\n\nBehauptet: US-Präsident Donald Trump sagt, dort seien Angriffsdrohnen gebaut und getestet worden, und alle Angriffswaffen seien zerstört. Unabhängig geprüft ist das nicht. Kuba sagt, es bedrohe die USA nicht.\n\nOpfer: Kubas Präsident Miguel Díaz-Canel meldet einen Verletzten. Eine unabhängige Bestätigung und Berichte über Tote fanden wir bis 14 Uhr nicht.\n\nOffen: Ob Kuba militärisch reagiert. Díaz-Canel sagt, Kuba wolle eine Eskalation vermeiden, behalte sich aber Selbstverteidigung vor.\n\nDas Völkerrecht: Die UN-Charta verbietet Gewalt gegen andere Staaten. Ausnahmen sind ein Mandat des Sicherheitsrats und die Selbstverteidigung. Nach ganz herrschender Auffassung muss ein Angriff dafür mindestens unmittelbar bevorstehen. Einen solchen Angriff nannte Trump in seiner Mitteilung nicht. Der Stabschef des Weißen Hauses, Stephen Miller, spricht von einer „klaren und unmittelbaren Gefahr“ für die USA. Kubas Regierung sieht einen Verstoß gegen das Völkerrecht. Der deutschen Bundesregierung liegen nach eigenen Angaben bislang „keine hinreichenden Erkenntnisse“ vor, die den Angriff völkerrechtlich rechtfertigen. Ein Gericht hat darüber nicht entschieden.\n\nSchick das jemandem, der heute nur die Schlagzeile gelesen hat. Folge uns: Wir sagen dir, was belegt ist und was nicht. Quellen auf unserer Website, Link in der Bio.\n\nTitelfoto: Archivbild von 2017, Robert Cutts, CC BY 2.0. Foto Sicherheitsrat: 2023, Wikiweeki, CC BY 4.0. Beide über Wikimedia Commons, zugeschnitten.",
+    "caption": "Die USA haben in der Nacht (Ortszeit) Ziele im Hafen von Havanna angegriffen. Wir trennen, was bestätigt ist, was behauptet wird und was offen ist. Stand: 28.12.2026, 17 Uhr. Die Lage kann sich schnell ändern.\n\nBestätigt: Kubas Regierung hat den Angriff bestätigt. Ein Reporter der Nachrichtenagentur AFP hörte in Havanna sechs Explosionen. Ein AFP-Foto zeigt Rauch über einer Lagerhalle einer kubanischen Marinebasis.\n\nBehauptet: US-Präsident Donald Trump sagt, dort seien Angriffsdrohnen gebaut und getestet worden, und alle Angriffswaffen seien zerstört. Unabhängig geprüft ist das nicht. Kuba sagt, es bedrohe die USA nicht.\n\nOpfer: Kubas Präsident Miguel Díaz-Canel meldet einen Verletzten. Eine unabhängige Bestätigung und Berichte über Tote fanden wir bis 17 Uhr nicht.\n\nNeu seit dem Nachmittag: Kuba bricht die diplomatischen Beziehungen zu den USA ab. Das diplomatische Personal der USA muss das Land verlassen. Außenminister Bruno Rodríguez fordert außerdem Dringlichkeitssitzungen des UN-Sicherheitsrats und der Generalversammlung.\n\nOffen: Ob Kuba auch militärisch reagiert und ob die USA erneut angreifen. Díaz-Canel warnt, man werde auf weitere Angriffe „mit Nachdruck“ reagieren. Trump hält weitere Angriffe für möglich, falls Kuba nicht „die richtigen Antworten“ liefert. Er rechnet nach eigenen Worten aber nicht damit, dass sie nötig werden.\n\nDas Völkerrecht: Die UN-Charta verbietet Gewalt gegen andere Staaten. Ausnahmen sind ein Mandat des Sicherheitsrats und die Selbstverteidigung. Nach ganz herrschender Auffassung muss ein Angriff dafür mindestens unmittelbar bevorstehen. Einen solchen Angriff nannte Trump in seiner Mitteilung nicht. Später räumte er laut Axios ein: Eine ausdrückliche Angriffsabsicht Kubas sei nicht gefunden worden. Die Waffen selbst seien aber eine Bedrohung. Der Stabschef des Weißen Hauses, Stephen Miller, spricht von einer „klaren und unmittelbaren Gefahr“ für die USA. Kubas Regierung sieht einen Verstoß gegen das Völkerrecht. Der deutschen Bundesregierung liegen nach eigenen Angaben bislang „keine hinreichenden Erkenntnisse“ vor, die den Angriff völkerrechtlich rechtfertigen. Ein Gericht hat darüber nicht entschieden.\n\nSchick das jemandem, der heute nur die Schlagzeile gelesen hat. Folge uns: Wir sagen dir, was belegt ist und was nicht. Quellen auf unserer Website, Link in der Bio.\n\nTitelfoto: Archivbild von 2017, Robert Cutts, CC BY 2.0. Foto Sicherheitsrat: 2023, Wikiweeki, CC BY 4.0. Beide über Wikimedia Commons, zugeschnitten.",
     "hashtags": "#doytschlandtv #kuba #usa #völkerrecht #nachrichten",
     "slides": [
      {
       "typ": "cover",
       "titel": "US-Angriff auf Kuba: Was wissen wir, was nicht?",
-      "kicker": "Stand 28.12., 14 Uhr",
+      "kicker": "Stand 28.12., 17 Uhr",
       "bild": {
        "url": "cover-kuba-2026-12-28.jpg"
       }
@@ -170,14 +170,14 @@ window.BRIEFINGS = [
         "text": "Alle Angriffswaffen dort seien zerstört."
        }
       ],
-      "quelle": "AFP; The National; Law Commentary, 28.12.2026"
+      "quelle": "Truth Social; AFP; The National, 28.12.2026"
      },
      {
       "typ": "fakten",
       "label": "Opfer und Folgen",
       "titel": "Kuba meldet einen Verletzten.",
-      "text": "Das sagt Präsident Díaz-Canel. Eine unabhängige Bestätigung und Berichte über Tote fanden wir bis 14 Uhr nicht. Offen ist, ob Kuba militärisch reagiert. Trump plant nach eigenen Worten derzeit keine weiteren Angriffe, droht aber für den Fall eines Gegenschlags.",
-      "quelle": "dpa-AFX; Handelsblatt, 28.12.2026"
+      "text": "Das sagt Präsident Díaz-Canel. Berichte über Tote fanden wir bis 17 Uhr nicht. Kuba bricht die diplomatischen Beziehungen zu den USA ab. Ob es auch militärisch reagiert, ist offen. Trump hält weitere Angriffe für möglich, falls Kuba nicht „die richtigen Antworten“ liefert. Er rechnet nach eigenen Worten aber nicht damit, dass sie nötig werden. Für einen Gegenschlag droht er mit einer harten Reaktion.",
+      "quelle": "Handelsblatt; L'essentiel; taz, 28.12.2026"
      },
      {
       "typ": "cover",
@@ -191,15 +191,15 @@ window.BRIEFINGS = [
       "typ": "einordnung",
       "label": "Das Völkerrecht",
       "titel": "Es gibt zwei Ausnahmen.",
-      "text": "Ein Mandat des UN-Sicherheitsrats oder Selbstverteidigung. Für Selbstverteidigung muss ein Angriff nach ganz herrschender Auffassung zumindest unmittelbar bevorstehen. Einen solchen Angriff nannte Trump in seiner Mitteilung nicht. Sein Stabschef spricht von einer „klaren und unmittelbaren Gefahr“.",
-      "quelle": "UN-Charta, Art. 2, 42 und 51; Bundestag, WD 2-029/25; Law Commentary, Reuters, 28.12.2026"
+      "text": "Ein Mandat des UN-Sicherheitsrats oder Selbstverteidigung. Für Selbstverteidigung muss ein Angriff nach ganz herrschender Auffassung zumindest unmittelbar bevorstehen. Einen solchen Angriff nannte Trump in seiner Mitteilung nicht. Später räumte er laut Axios ein: Eine ausdrückliche Angriffsabsicht Kubas sei nicht gefunden worden. Die Waffen selbst seien aber eine Bedrohung. Sein Stabschef spricht von einer „klaren und unmittelbaren Gefahr“.",
+      "quelle": "UN-Charta, Art. 2, 42 und 51; Bundestag, WD 2-029/25; Law Commentary, Axios, Reuters, 28.12.2026"
      },
      {
       "typ": "fakten",
       "label": "Reaktionen in Berlin",
-      "titel": "Die Regierung hält sich zurück.",
-      "text": "Ihr liegen bislang „keine hinreichenden Erkenntnisse“ vor, die den Angriff völkerrechtlich rechtfertigen. SPD, Grüne und Linke sehen das Völkerrecht gebrochen. In der CDU sieht Norbert Röttgen keine Rechtfertigung. Jürgen Hardt sagt, die Sorge vor kubanischen Kampfdrohnen sei ernst zu nehmen.",
-      "quelle": "dts; Handelsblatt; Deutschlandfunk; Tagesspiegel, 28.12.2026"
+      "titel": "Der Regierungssprecher hält sich zurück.",
+      "text": "Der Regierung liegen laut Sprecher bislang „keine hinreichenden Erkenntnisse“ vor, die den Angriff völkerrechtlich rechtfertigen. SPD, Grüne und Linke sehen das Völkerrecht gebrochen. In der CDU sieht Norbert Röttgen keine Rechtfertigung. Jürgen Hardt sagt, die Sorge vor kubanischen Kampfdrohnen sei ernst zu nehmen.",
+      "quelle": "onvista; web.de; Deutschlandfunk; Tagesspiegel, 28.12.2026"
      },
      {
       "typ": "cta",
@@ -265,17 +265,17 @@ window.BRIEFINGS = [
     "zusatz": true,
     "art": "nachricht",
     "band": "Erklärt",
-    "kicker": "Stand 28.12., 14 Uhr",
+    "kicker": "Stand 28.12., 17 Uhr",
     "titel": "Kuba: Was ist belegt?",
     "rot": "belegt",
-    "text": "Kubas Regierung bestätigt den Angriff. Dass alle Angriffswaffen dort zerstört sind, sagt Trump. Unabhängig geprüft ist das nicht. Kuba meldet einen Verletzten.",
-    "quelle": "AFP; dpa-AFX, 28.12.2026",
+    "text": "Kuba bestätigt den Angriff, meldet einen Verletzten und bricht die Beziehungen zu den USA ab. Dass alle Angriffswaffen dort zerstört sind, sagt Trump. Unabhängig geprüft ist das nicht.",
+    "quelle": "AFP; dpa; taz, 28.12.2026",
     "theme": "dark",
     "bild": {
      "url": "bild-kuba-2026-12-28.jpg",
      "karte": true,
      "fokus": 0.55,
-     "unter": "Quelle: AFP, dpa-AFX · Archivfoto 2017: Robert Cutts, CC BY 2.0, Ausschnitt",
+     "unter": "Quelle: AFP, dpa, taz · Archivfoto 2017: Robert Cutts, CC BY 2.0, Ausschnitt",
      "urheber": "Robert Cutts",
      "lizenz": "CC BY 2.0",
      "quelle": "Wikimedia Commons",
