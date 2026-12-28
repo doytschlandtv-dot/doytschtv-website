@@ -42,7 +42,7 @@ window.BRIEFINGS = [
      {
       "typ": "betrifft",
       "label": "Bundesweit",
-      "titel": "Das gilt überall.",
+      "titel": "Das gilt in ganz Deutschland.",
       "punkte": [
        {
         "kopf": "Kaufen",
@@ -62,7 +62,7 @@ window.BRIEFINGS = [
      {
       "typ": "fakten",
       "label": "Die Uhrzeit",
-      "titel": "18 Uhr gilt nicht überall.",
+      "titel": "Bundesweit gibt es keine Uhrzeit.",
       "text": "Die Bundesregel nennt nur die beiden Tage, keine Uhrzeit. Manche Gemeinden erlauben Feuerwerk nur von 18 bis 6 Uhr.",
       "quelle": "§ 23 1. SprengV; BAM, Abruf 28.12.2026"
      },
@@ -76,8 +76,8 @@ window.BRIEFINGS = [
      },
      {
       "typ": "betrifft",
-      "label": "Verbotszonen",
-      "titel": "Raketen und Böller tabu.",
+      "label": "Verbotszonen: 3 Beispiele",
+      "titel": "Hier sind auch Raketen verboten.",
       "punkte": [
        {
         "kopf": "Berlin, 18–6 Uhr",
@@ -154,7 +154,7 @@ window.BRIEFINGS = [
     "kicker": "Silvester: Raketen und Böller",
     "titel": "Feuerwerk: 2 Tage erlaubt",
     "rot": "2 Tage",
-    "text": "31. Dezember und 1. Januar, ab 18 Jahren. Direkt neben Kirchen und Krankenhäusern ist es verboten. Mehr im Karussell, Link in der Bio.",
+    "text": "31. Dezember und 1. Januar, ab 18 Jahren. Direkt neben Kirchen und Krankenhäusern ist es verboten. Deine Stadt kann strenger sein. Mehr im Karussell, Link in der Bio.",
     "quelle": "1. SprengV; Städte · Mit KI erstellt",
     "theme": "dark",
     "bild": {
