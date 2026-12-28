@@ -121,7 +121,7 @@ window.BRIEFINGS = [
    {
     "zusatz": true,
     "thema": "Ab 1. Januar: Was ändert sich in deinem Geldbeutel?",
-    "caption": "Neues Jahr, neue Beträge. Hier steht, was ab 1. Januar 2027 anders ist, alt gegen neu.\n\nDas wird teurer:\nDeutschlandticket: 66,80 statt 63 Euro im Monat.\nDHL-Paket bis 10 Kilo am Schalter: 12,49 statt 10,49 Euro, online 11,49 Euro.\nStandardbrief: 1,15 Euro statt 95 Cent.\nMedikament auf Rezept: 7,50 bis 15 Euro Zuzahlung statt 5 bis 10 Euro, für gesetzlich Versicherte. Kostet das Mittel weniger als 7,50 Euro, zahlst du nur den Preis.\nPflegebeitrag ohne Kinder: Der Zuschlag steigt von 0,6 auf 0,9 Prozent. Er gilt für die meisten gesetzlich Versicherten ab 23.\n\nHier kommt mehr rein:\nMindestlohn: 14,60 statt 13,90 Euro pro Stunde, brutto.\nMinijob: bis 633 statt 603 Euro im Monat.\n\nDas sinkt:\nStromsteuer: 0,1 statt 2,05 Cent je Kilowattstunde, zunächst nur für 2027. Viele Anbieter erhöhen aber gleichzeitig ihre Preise. Bei 4.000 kWh im Jahr sind es rund 93 Euro weniger Steuer, wenn dein Anbieter die Senkung voll weitergibt. Lies am 1. Januar deinen Zähler ab.\n\nDas bleibt vorerst: Kindergeld 259 Euro, Rundfunkbeitrag 18,36 Euro. Beides kann sich 2027 noch ändern.\n\nGut zu wissen: Die Bundesnetzagentur hat die Preise für Briefe und Pakete vorläufig genehmigt. Das Gesetz zum Pflegebeitrag hat den Bundesrat am 18. Dezember passiert, die Bundesregierung nannte die Änderung am 22. Dezember noch vorbehaltlich der Veröffentlichung im Bundesgesetzblatt.\n\nSpeichere dir die Liste und schick sie an deine Familie. Folge uns: Wir erklären regelmäßig, was sich für dich ändert. Stand: 28.12.2026. Quellen auf unserer Website, Link in der Bio. Titelbild: Illustration, KI-generiert.",
+    "caption": "Neues Jahr, neue Beträge. Hier steht, was ab 1. Januar 2027 anders ist, alt gegen neu.\n\nDas wird teurer:\nDeutschlandticket: 66,80 statt 63 Euro im Monat.\nDHL-Paket bis 10 Kilo am Schalter: 12,49 statt 10,49 Euro, online 11,49 Euro.\nStandardbrief: 1,15 Euro statt 95 Cent.\nMedikament auf Rezept: 7,50 bis 15 Euro Zuzahlung statt 5 bis 10 Euro, für gesetzlich Versicherte. Kostet das Mittel weniger als 7,50 Euro, zahlst du nur den Preis. Kinder unter 18 zahlen bei Medikamenten nichts zu.\nPflegebeitrag ohne Kinder: Der Zuschlag soll von 0,6 auf 0,9 Prozent vom Brutto steigen. Er gilt für die meisten gesetzlich Versicherten ohne Kinder ab 23. Das Gesetz ist beschlossen, aber noch nicht verkündet.\n\nHier kommt mehr rein:\nMindestlohn: 14,60 statt 13,90 Euro pro Stunde, brutto.\nMinijob: bis 633 statt 603 Euro im Monat, im Jahresdurchschnitt.\n\nDas sinkt:\nStromsteuer: 0,1 statt 2,05 Cent je Kilowattstunde, zunächst nur für 2027. Viele Anbieter erhöhen aber gleichzeitig ihre Preise. Bei 4.000 kWh im Jahr sind es rund 93 Euro weniger, inklusive Mehrwertsteuer, wenn dein Anbieter die Senkung voll weitergibt. Lies am 1. Januar deinen Zähler ab.\n\nDas bleibt vorerst: Kindergeld 259 Euro, Rundfunkbeitrag 18,36 Euro. Beides kann sich 2027 noch ändern.\n\nGut zu wissen: Die Bundesnetzagentur hat die Preise für Briefe und Pakete vorläufig genehmigt. Das Gesetz zum Pflegebeitrag hat den Bundesrat am 18. Dezember passiert.\n\nSpeichere dir die Liste und schick sie an deine Familie. Folge uns: Wir erklären regelmäßig, was sich für dich ändert. Stand: 28.12.2026. Quellen auf unserer Website, Link in der Bio. Titelbild: Illustration, KI-generiert.",
     "hashtags": "#doytschlandtv #januar2027 #deutschlandticket #mindestlohn #geld",
     "slides": [
      {
@@ -151,7 +151,7 @@ window.BRIEFINGS = [
         "text": "12,49 Euro, bisher 10,49 Euro."
        },
        {
-        "kopf": "Zuzahlung beim Rezept, höchstens",
+        "kopf": "Rezept, gesetzlich versichert: höchstens",
         "neu": 15,
         "alt": 10,
         "text": "15 Euro Zuzahlung pro Packung für gesetzlich Versicherte, bisher 10 Euro."
@@ -198,7 +198,7 @@ window.BRIEFINGS = [
       "typ": "fakten",
       "label": "Dein Gehaltszettel",
       "titel": "Ohne Kinder: 9 Euro mehr für die Pflege.",
-      "text": "Im Monat, bei 3.000 Euro brutto. Der Zuschlag für Kinderlose steigt von 0,6 auf 0,9 Prozent vom Brutto. Er gilt für die meisten gesetzlich Versicherten ab 23.",
+      "text": "Im Monat, bei 3.000 Euro brutto. Der Zuschlag für die meisten gesetzlich Versicherten ohne Kinder ab 23 soll von 0,6 auf 0,9 Prozent steigen. Beschlossen, aber noch nicht verkündet (Stand 28.12.).",
       "quelle": "Bundesrat, Drucksache 727/26 (§ 55 SGB XI); eigene Rechnung: 0,3 Prozent von 3.000 Euro"
      },
      {
@@ -212,7 +212,7 @@ window.BRIEFINGS = [
        },
        {
         "kopf": "Rundfunkbeitrag: 18,36 Euro",
-        "text": "Das Bundesverfassungsgericht entscheidet erst 2027 über eine Erhöhung."
+        "text": "Das Bundesverfassungsgericht entscheidet voraussichtlich Anfang 2027 über eine Erhöhung."
        }
       ],
       "quelle": "§ 66 EStG; Münster Aktuell, 22.12.2026; KNA über newsroom.de, 24.11.2026"
