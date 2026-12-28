@@ -117,6 +117,115 @@ window.BRIEFINGS = [
       ]
      }
     ]
+   },
+   {
+    "zusatz": true,
+    "thema": "Ab 1. Januar: Was ändert sich in deinem Geldbeutel?",
+    "caption": "Neues Jahr, neue Beträge. Hier steht, was ab 1. Januar 2027 anders ist, alt gegen neu.\n\nDas wird teurer:\nDeutschlandticket: 66,80 statt 63 Euro im Monat.\nDHL-Paket bis 10 Kilo am Schalter: 12,49 statt 10,49 Euro, online 11,49 Euro.\nStandardbrief: 1,15 Euro statt 95 Cent.\nMedikament auf Rezept: 7,50 bis 15 Euro Zuzahlung statt 5 bis 10 Euro, für gesetzlich Versicherte. Kostet das Mittel weniger als 7,50 Euro, zahlst du nur den Preis. Kinder unter 18 zahlen bei Medikamenten nichts zu.\nPflegebeitrag ohne Kinder: Der Zuschlag soll von 0,6 auf 0,9 Prozent vom Brutto steigen. Er gilt für die meisten gesetzlich Versicherten ohne Kinder ab 23. Das Gesetz ist beschlossen, aber noch nicht verkündet.\n\nHier kommt mehr rein:\nMindestlohn: 14,60 statt 13,90 Euro pro Stunde, brutto.\nMinijob: bis 633 statt 603 Euro im Monat, im Jahresdurchschnitt.\n\nDas sinkt:\nStromsteuer: 0,1 statt 2,05 Cent je Kilowattstunde, zunächst nur für 2027. Viele Anbieter erhöhen aber gleichzeitig ihre Preise. Bei 4.000 kWh im Jahr sind es rund 93 Euro weniger, inklusive Mehrwertsteuer, wenn dein Anbieter die Senkung voll weitergibt. Lies am 1. Januar deinen Zähler ab.\n\nDas bleibt vorerst: Kindergeld 259 Euro, Rundfunkbeitrag 18,36 Euro. Beides kann sich 2027 noch ändern.\n\nGut zu wissen: Die Bundesnetzagentur hat die Preise für Briefe und Pakete vorläufig genehmigt. Das Gesetz zum Pflegebeitrag hat den Bundesrat am 18. Dezember passiert.\n\nSpeichere dir die Liste und schick sie an deine Familie. Folge uns: Wir erklären regelmäßig, was sich für dich ändert. Stand: 28.12.2026. Quellen auf unserer Website, Link in der Bio. Bilder: Illustrationen, KI-generiert.",
+    "hashtags": "#doytschlandtv #januar2027 #deutschlandticket #mindestlohn #geld",
+    "slides": [
+     {
+      "typ": "cover",
+      "titel": "Ab 1. Januar: Was ändert sich in deinem Geldbeutel?",
+      "kicker": "Alt gegen neu",
+      "bild": {
+       "url": "cover-januar-geldbeutel-2026-12-28.jpg"
+      }
+     },
+     {
+      "typ": "werte",
+      "label": "Ausgaben",
+      "titel": "Das wird teurer.",
+      "einheit": "Euro",
+      "punkte": [
+       {
+        "kopf": "Deutschlandticket, im Monat",
+        "neu": 66.8,
+        "alt": 63,
+        "text": "66,80 Euro, bisher 63 Euro."
+       },
+       {
+        "kopf": "DHL-Paket bis 10 Kilo, am Schalter",
+        "neu": 12.49,
+        "alt": 10.49,
+        "text": "12,49 Euro, bisher 10,49 Euro."
+       },
+       {
+        "kopf": "Rezept-Zuzahlung, gesetzlich versichert: bis",
+        "neu": 15,
+        "alt": 10,
+        "text": "15 Euro Zuzahlung pro Packung für gesetzlich Versicherte, bisher 10 Euro."
+       }
+      ],
+      "quelle": "Bundesregierung, 22.12.2026; Deutsche Post, Preise ab 1.1.2027; § 61 SGB V"
+     },
+     {
+      "typ": "zahl",
+      "label": "Deutschlandticket",
+      "zahl": "45,60 Euro",
+      "text": "mehr im Jahr, wenn du es jeden Monat hast. Du kannst es monatlich kündigen.",
+      "quelle": "Bundesregierung, 22.12.2026; eigene Rechnung: 12 × 3,80 Euro"
+     },
+     {
+      "typ": "betrifft",
+      "label": "Einnahmen",
+      "titel": "Hier kommt mehr rein.",
+      "punkte": [
+       {
+        "kopf": "Mindestlohn: 14,60 Euro",
+        "text": "Pro Stunde, brutto. Bisher 13,90 Euro."
+       },
+       {
+        "kopf": "Vollzeit: rund 121 Euro mehr",
+        "text": "Im Monat, brutto, bei 40 Stunden pro Woche zum Mindestlohn."
+       },
+       {
+        "kopf": "Minijob: bis 633 Euro",
+        "text": "Im Monat. Bisher 603 Euro."
+       }
+      ],
+      "quelle": "Bundesregierung, 22.12.2026; eigene Rechnung: 40 × 52 ÷ 12 × 0,70 Euro"
+     },
+     {
+      "typ": "cover",
+      "titel": "Stromsteuer: rund 93 Euro weniger im Jahr",
+      "kicker": "Das sinkt",
+      "bild": {
+       "url": "cover-januar-stromkabel-2026-12-28.jpg"
+      }
+     },
+     {
+      "typ": "fakten",
+      "label": "Dein Gehaltszettel",
+      "titel": "Ohne Kinder: 9 Euro mehr für die Pflege.",
+      "text": "Im Monat, bei 3.000 Euro brutto. Der Zuschlag für die meisten gesetzlich Versicherten ohne Kinder ab 23 soll von 0,6 auf 0,9 Prozent steigen. Beschlossen, aber noch nicht verkündet (Stand 28.12.).",
+      "quelle": "Bundesrat, Drucksache 727/26 (§ 55 SGB XI); eigene Rechnung: 0,3 Prozent von 3.000 Euro"
+     },
+     {
+      "typ": "betrifft",
+      "label": "Noch nicht entschieden",
+      "titel": "Das bleibt vorerst gleich.",
+      "punkte": [
+       {
+        "kopf": "Kindergeld: 259 Euro",
+        "text": "267 Euro sind geplant, aber noch nicht beschlossen."
+       },
+       {
+        "kopf": "Rundfunkbeitrag: 18,36 Euro",
+        "text": "Das Bundesverfassungsgericht entscheidet voraussichtlich Anfang 2027 über eine Erhöhung."
+       }
+      ],
+      "quelle": "§ 66 EStG; Münster Aktuell, 22.12.2026; KNA über newsroom.de, 24.11.2026"
+     },
+     {
+      "typ": "cta",
+      "frage": "Was trifft dich am meisten?",
+      "zeilen": [
+       "Schick die Liste an deine Familie.",
+       "Folge uns: Wir erklären, was sich ändert."
+      ]
+     }
+    ]
    }
   ],
   "storys": [
@@ -166,6 +275,24 @@ window.BRIEFINGS = [
      "lizenz": "CC0",
      "quelle": "Wikimedia Commons",
      "seite": "https://commons.wikimedia.org/wiki/File:New_year_fireworks_rockets.jpg"
+    }
+   },
+   {
+    "zusatz": true,
+    "art": "nachricht",
+    "band": "Erklärt",
+    "kicker": "Deutschlandticket ab 1. Januar",
+    "titel": "45,60 Euro mehr im Jahr",
+    "rot": "45,60 Euro",
+    "text": "Das Ticket kostet dann 66,80 statt 63 Euro im Monat. Was sich noch ändert: im Karussell, Link in der Bio.",
+    "quelle": "Bundesregierung, 22.12.2026",
+    "theme": "dark",
+    "bild": {
+     "url": "bild-januar-geldbeutel-2026-12-28.jpg",
+     "karte": true,
+     "fokus": 0.3,
+     "unter": "Quelle: Bundesregierung, 22.12.2026 · Illustration, KI-generiert, kein Foto",
+     "hinweis": "Illustration, KI-generiert, kein Foto"
     }
    }
   ]
