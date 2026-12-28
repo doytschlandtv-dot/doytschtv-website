@@ -3,3 +3,4 @@ Rendern: `python3 tools/reel2/render.py kx out.mp4 <dauer_s> <abs-pfad-zur-confi
 Stimme: ElevenLabs "Cengiz Bozkurt_Deutsch", Modell eleven_v4, ein zusammenhängender Take mit "..." als Pausen. Mix: Stimme `adelay=400,volume=1.7`, Musik `audio/clear-signal.mp3` `volume=0.4` plus `sidechaincompress=threshold=0.02:ratio=10:attack=15:release=400`, `amix=inputs=2:duration=first:normalize=0`.
 Cover: `python3 tools/reel2/cover.py` (Texte im Skript anpassen), schreibt nach `cover/`.
 Briefing: Projekt DoytschlandTv, `redaktion/briefing-youtube-videos-baukasten-2026-10-25.md`.
+Reel Rüstungsexporte (28.12.2026): `reel-ruestung.html`, Fotos in `fotos-ruestung/`. Bilder/Cover/Film: `render_ruestung.py ruestung bilder|cover|film ...`, Ton: `vorrat_ton.sh`. Neue Bildmittel: vollflächiges Foto mit Verlauf (`VOLL`), Balkenliste mit Stempel, Verlauf ohne feste Grenze.

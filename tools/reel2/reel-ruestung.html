@@ -1,0 +1,74 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><title>Reel Rüstungsexporte</title><style>
+@font-face{font-family:"Inter";src:url(../../fonts/inter-latin-wght-normal.woff2);font-weight:100 900}
+@font-face{font-family:"Bodoni Moda";src:url(../../fonts/bodoni-moda-latin-opsz-normal.woff2);font-weight:400 900}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#f8f7f2}
+#st{position:relative;width:1080px;height:1920px;overflow:hidden;background:#f8f7f2;font-family:Inter;color:#0a0a0a}
+.s{position:absolute;inset:0;opacity:0}.a{position:absolute}
+.b{font-family:"Bodoni Moda",serif;font-weight:700;font-variation-settings:"opsz" 28;font-optical-sizing:none;letter-spacing:-.01em}
+.k{position:absolute;left:70px;top:230px;font:700 32px/1 Inter;letter-spacing:.16em;text-transform:uppercase;color:#b2231c}
+.h{position:absolute;left:70px;right:70px;top:300px;font-size:104px;line-height:1.06}
+.r{color:#b2231c}.g{color:#5e5b53}
+.c{position:absolute;background:#fff;border-radius:40px;box-shadow:0 26px 70px rgba(0,0,0,.13);padding:56px}
+.n{position:absolute;left:70px;right:70px;font:600 36px/1.35 Inter;color:#5e5b53}
+.t{font:600 54px/1.25 Inter}
+.stamp{position:absolute;font:700 46px/1 Inter;letter-spacing:.04em;padding:22px 32px;border-radius:18px;border:7px solid #ff5a52;color:#ff5a52;background:#101010;white-space:nowrap}
+.end{background:#f8f7f2;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:48px;text-align:center}
+.end img{width:700px}
+</style></head><body><div id="st"></div><script>
+const q=new URLSearchParams(location.search),M=q.get("m"),COVER=q.get("cover");
+const cl=x=>Math.min(1,Math.max(0,x)),seg=(t,a,b)=>cl((t-a)/(b-a)),eo=x=>1-Math.pow(1-x,3),eio=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2,eb=x=>1+2.70158*Math.pow(x-1,3)+1.70158*Math.pow(x-1,2);
+const ST=document.getElementById("st"),$=i=>document.getElementById(i);
+const S=(h,c="")=>{const d=document.createElement("div");d.className="s "+c;d.innerHTML=h;ST.appendChild(d);return d};
+// Element i: von a bis b einblenden, optional ausblenden ab c
+const inn=(i,t,a,dy=50,c=1e9)=>{const e=$(i);e.style.opacity=eo(seg(t,a,a+.45))*(1-seg(t,c,c+.35));e.style.transform=`translateY(${(1-eo(seg(t,a,a+.5)))*dy}px)`};
+const sc=(e,t,a,b)=>{e.style.opacity=Math.min(seg(t,a,a+.35),1-seg(t,b-.05,b+.3));e.style.visibility=(t<a-.01||t>b+.31)?"hidden":"visible"};
+const END=(cta,sm)=>S(`<img src="../../logo.png"><p style="font:700 34px/1.2 Inter;letter-spacing:.16em;text-transform:uppercase;color:#5e5b53">Deutschland. Auf den Punkt.</p><p class="b" style="font-size:96px;line-height:1.1;padding:0 70px">${cta}</p><p style="font:500 42px/1.35 Inter;color:#3b3a36;padding:0 100px">${sm}</p><p class="r" style="font:700 44px Inter">@doytschlandtv · doytschtv.de</p><p class="g" style="font:500 32px/1.35 Inter">Quellen in der Beschreibung. Stimme und Musik mit KI erzeugt.</p>`,"end");
+const D=.4; // Stimme startet 0,4 s nach dem Bild
+let R;
+const dots=(cv,w,cols,n,red,g)=>{const x=cv.getContext("2d"),st=w/cols;x.clearRect(0,0,cv.width,cv.height);x.fillStyle="#a3a095";for(let i=0;i<n;i++){x.beginPath();x.arc((i%cols+.5)*st,(Math.floor(i/cols)+.5)*st,st*.32,0,7);x.fill()}
+ red.forEach(([i,k])=>{const X=(i%cols+.5)*st,Y=(Math.floor(i/cols)+.5)*st;if(k<=0)return;x.fillStyle="#f8f7f2";x.beginPath();x.arc(X,Y,g*1.9*k,0,7);x.fill();x.strokeStyle="#b2231c";x.lineWidth=5;x.beginPath();x.arc(X,Y,g*1.7*k,0,7);x.stroke();x.fillStyle="#b2231c";x.beginPath();x.arc(X,Y,g*k,0,7);x.fill()})};
+// Wortzeiten aus der Aufnahme (Sekunden)
+const Z={mrd:0,genehmigt:5.6,rekord:6.64,frage:7.56,lass:9.56,doytsch:11.42,gut:12.64,einem:16.0,waffen:18.4,fach:21.4,grenze:23.44,regel:25.86,arbeit:27.9,minister:30.56,interesse:32.14,meinung:36.52,moral:37.78,profit:40.7,industrie:42.68,wie:47.2};
+const RO="#b2231c",HR="#ff5a52",K="#0a0a0a";
+const zoom=(id,v,a,b)=>{$(id).style.transform=`scale(${1+.08*seg(v,a,b)})`};
+const HP="100% 50%",AP="26% 50%",AC="Reichstag, Berlin. Archivfoto 2017: Ansgar Koreng,<br>CC BY-SA 3.0 (DE), Ausschnitt";
+const VOLL=(id,f,pos)=>`<div class="a" style="inset:0;background:#0a0a0a;overflow:hidden"><img id="${id}" src="fotos-ruestung/${f}.jpg" style="width:100%;height:100%;object-fit:cover;object-position:${pos}"></div><div class="a" style="inset:0;background:linear-gradient(180deg,rgba(10,10,10,.62) 0,rgba(10,10,10,.12) 26%,rgba(10,10,10,.2) 40%,rgba(10,10,10,.9) 66%,rgba(10,10,10,.96) 100%)"></div>`;
+const CR=t=>`<div class="a" style="left:70px;right:70px;top:1590px;font:500 26px/1.35 Inter;color:rgba(255,255,255,.8)">${t}</div>`;
+const slam=(i,v,a,r)=>{const x=seg(v,a,a+.4);$(i).style.opacity=cl(x*3);$(i).style.transform=`rotate(${r}deg) scale(${1.45-.45*eb(x)})`};
+
+const s1=S(`${VOLL("p1","hafen",HP)}<div class="k" style="color:${HR}">Rüstungsexporte 2026</div>
+ <div class="a b" id="a1" style="left:66px;top:930px;color:#f8f7f2;font-size:250px;line-height:1"></div><div class="a b" id="a2" style="left:70px;top:1180px;color:#f8f7f2;font-size:92px;line-height:1.05">Milliarden Euro</div>
+ <div class="a t" id="a3" style="left:70px;right:70px;top:1310px;color:#f8f7f2;font-size:46px">genehmigt, 1. Januar bis 3. Dezember, vorläufig</div>
+ <div class="a t" id="a4" style="left:70px;right:70px;top:1450px;color:#f8f7f2;font-size:46px"><b style="background:${RO};border-radius:14px;padding:10px 22px;margin-right:20px">REKORD</b>bisher 2024: 13,4 Mrd.</div>${CR("Symbolfoto: Hamburger Hafen, Martin Damboldt, CC0, Ausschnitt<br>Quelle: dpa, 28.12.2026")}`);
+const s2=S(`<div class="a b" id="b1" style="left:70px;right:70px;top:420px;font-size:170px;line-height:1.04">Profit<br>vor Ethik?</div><div class="a t g" id="b3" style="left:70px;top:900px;font-size:60px">Lass mich das mal einordnen …</div><div class="a b r" id="b2" style="left:70px;top:1000px;font-size:200px;line-height:1.02">auf<br>Doytsch.</div>`);
+const LD=[["Ukraine",6.23],["USA",1.6],["Niederlande",1.33],["Tschechien",1.23],["Litauen",1.22]];
+const s3=S(`<div class="k">Die größten Empfänger</div><div class="b h" style="font-size:92px;top:290px">Genehmigt ist <span class="r">nicht geliefert.</span></div>
+ ${LD.map((l,i)=>`<div class="a" id="c${i}" style="left:70px;top:${560+i*142}px;width:940px;height:122px"><div class="a" id="cb${i}" style="left:0;top:0;height:122px;width:0;border-radius:18px;background:${i?K:RO}"></div><div class="a" style="left:${i?940*l[1]/6.23+24:36}px;top:0;font:700 48px/122px Inter;white-space:nowrap;color:${i?K:"#fff"}">${l[0]} <span style="font-weight:500">${l[1].toFixed(2).replace(".",",")} Mrd.</span></div></div>`).join("")}
+ <div class="stamp" id="c9" style="left:700px;top:1150px;font-size:40px;background:#f8f7f2;border-color:${RO};color:${RO}">GENEHMIGT</div>
+ <div class="a t" id="c7" style="left:70px;right:70px;top:1300px;border:5px dashed #8b887d;border-radius:24px;padding:26px 34px;font-size:46px">GELIEFERT: <span class="g">offen</span></div>
+ <div class="n" id="c8" style="top:1435px;font-size:38px">82 Prozent des Werts gehen an EU, Nato, gleichgestellte Länder und die Ukraine.<br><span style="font-size:28px;font-weight:500">Quelle: dpa, 28.12.2026, vorläufige Zahlen</span></div>`);
+const s4=S(`<div class="k">Sind wir Kriegspartei?</div><div class="c" id="d1" style="left:70px;right:70px;top:310px"><span style="display:inline-block;background:${RO};color:#fff;border-radius:14px;padding:16px 26px;font:700 34px/1 Inter;letter-spacing:.12em">GUTACHTEN 2022</span><div class="b" style="font-size:92px;line-height:1.08;margin-top:40px">Waffen liefern allein: <span class="r">noch keine Konfliktpartei</span></div><div class="t g" id="d2" style="font-size:40px;margin-top:34px">Wissenschaftliche Dienste des Bundestags, WD 2-019/22</div></div>
+ <svg id="d3" class="a" style="left:70px;top:1010px" width="940" height="300"></svg><div class="a b" id="d4" style="left:70px;right:70px;top:1330px;font-size:100px;line-height:1.05">Eine klare Grenze <span class="r">gibt es nicht.</span></div><div class="n" id="d5" style="top:1560px;font-size:28px;font-weight:500">Quelle: WD 2-023/23</div>`);
+const s5=S(`<div class="k">Die Regel der Regierung</div><div class="a b" id="e1" style="left:70px;right:70px;top:330px;font-size:104px;line-height:1.12">„Beschäftigungs&shy;politische Gründe dürfen <span id="e2" style="position:relative;display:inline-block">keine<i id="e3" style="position:absolute;left:0;bottom:-6px;height:12px;width:0;background:${RO}"></i></span> aus&shy;schlaggebende Rolle spielen.“</div>
+ <div class="c" id="e4" style="left:70px;right:70px;top:1090px;padding:46px 50px"><div class="t" style="font-size:48px">Gilt für <span class="r">Kriegswaffen an Drittländer:</span> alle außer EU, Nato und gleichgestellten Ländern wie Japan.</div></div><div class="n" id="e5" style="top:1460px;font-size:30px;font-weight:500">Politische Grundsätze der Bundesregierung, 2019, III.2</div>`);
+const s6=S(`${VOLL("p6","regierungsviertel",AP)}<div class="k" style="color:${HR}">Die andere Sicht</div><div class="a t" id="f1" style="left:70px;right:70px;top:930px;color:#f8f7f2;font-size:48px">Außenminister Johann Wadephul:</div><div class="a b" id="f2" style="left:70px;right:70px;top:1005px;color:#f8f7f2;font-size:78px;line-height:1.12">„[…] auch unser außenpolitisches Interesse, dass wir zur Sicherheit anderer Staaten beitragen können.“</div>${CR(AC+"<br>Quelle: dpa, 28.12.2026")}`);
+const s7=S(`<div class="a" id="g0" style="left:70px;right:70px;top:330px;height:1020px;border-radius:44px;background:#101010"></div>
+ ${[["g1",'Deutschland verliert immer mehr <span style="color:#ff5a52">seine politische Moral.</span>',116],["g2",'Profit geht <span style="color:#ff5a52">vor Ethik.</span>',176],["g3",'Keine Industrie darf auf Kosten <span style="color:#ff5a52">hilfloser Menschen in Kriegsgebieten</span> gestützt werden.',100]].map(x=>`<div class="a b" id="${x[0]}" style="left:130px;right:130px;top:470px;color:#f8f7f2;font-size:${x[2]}px;line-height:1.12">${x[1]}</div>`).join("")}
+ <div class="stamp" id="g4" style="left:120px;top:1295px">MEINUNG, KEINE NACHRICHT</div>`);
+const e=END("Wie siehst<br>du das?","Schreib es in die Kommentare.");
+R=t0=>{const v=t0-D;
+ sc(s1,v,-1,Z.frage-.2);zoom("p1",v,-1,Z.frage);$("a1").textContent=(20.71*eo(seg(v,-.35,1.2))).toFixed(2).replace(".",",");inn("a2",v,-.2);inn("a3",v,2.4);inn("a4",v,Z.rekord-.9);
+ sc(s2,v,Z.frage-.05,Z.gut-.2);inn("b1",v,Z.frage,30);inn("b3",v,Z.lass);inn("b2",v,Z.doytsch-.1,30);
+ sc(s3,v,Z.gut-.05,Z.waffen-.2);LD.forEach((l,i)=>{inn("c"+i,v,Z.gut+.05+i*.22,30);$("cb"+i).style.width=940*l[1]/6.23*eo(seg(v,Z.gut+.1+i*.22,Z.gut+.9+i*.22))+"px"});slam("c9",v,14.34,-6);inn("c7",v,15.2);inn("c8",v,Z.einem);
+ sc(s4,v,Z.waffen-.05,Z.regel-.2);inn("d1",v,Z.waffen);$("d2").style.opacity=eo(seg(v,Z.fach,Z.fach+.4));
+ {const g=eo(seg(v,Z.grenze,Z.grenze+1)),n=47;let h="";for(let i=0;i<n;i++){const m=i/(n-1);if(g<=0||m>g)break;const c=Math.round(m*100);h+=`<rect x="${i*20}" y="60" width="21" height="110" fill="color-mix(in srgb,${RO} ${c}%,#cfcdc4)"/>`}$("d3").innerHTML=h+`<g font-family="Inter" font-weight="700" font-size="38" opacity="${g}"><text x="0" y="230" fill="${K}">Hilfe</text><text x="940" y="230" text-anchor="end" fill="${RO}">Kriegspartei</text><text x="${470}" y="40" text-anchor="middle" fill="${K}">?</text></g>`}
+ inn("d4",v,Z.grenze+.2);inn("d5",v,Z.grenze+.6);
+ sc(s5,v,Z.regel-.05,Z.minister-.2);inn("e1",v,Z.regel);$("e3").style.width=100*eo(seg(v,28.9,29.5))+"%";inn("e4",v,26.5);inn("e5",v,26.8);
+ sc(s6,v,Z.minister-.05,Z.meinung-.2);zoom("p6",v,Z.minister,Z.meinung);inn("f1",v,Z.minister+.1);inn("f2",v,Z.interesse-.1);
+ sc(s7,v,Z.meinung-.05,Z.wie-.2);inn("g0",v,Z.meinung,80);inn("g1",v,Z.moral-.15,30,Z.profit-.4);inn("g2",v,Z.profit-.05,30,Z.industrie-.4);inn("g3",v,Z.industrie-.05,30);slam("g4",v,Z.meinung+.15,-4);
+ sc(e,v,Z.wie-.05,999);
+};
+if(COVER){ST.innerHTML="";const c=S(`${VOLL("cv","hafen",HP)}<div class="k" style="top:880px;color:${HR}">Rüstungsexporte · Rekord</div><div class="a b" style="left:70px;right:60px;top:940px;color:#f8f7f2;font-size:118px;line-height:1.08">20,71 Milliarden<br>Euro<br>Rüstungsexporte</div><div class="a t" style="left:70px;right:70px;top:1400px;color:#f8f7f2;font-size:52px">Genehmigt. <span style="color:${HR}">Geht Profit vor Ethik?</span></div>${CR("Symbolfoto: Hamburger Hafen, Martin Damboldt, CC0, Ausschnitt")}<img src="../../logo.png" class="a" style="display:none">`);c.style.opacity=1;R=()=>{}}
+window.render=t=>R(t);render(0);
+</script></body></html>
