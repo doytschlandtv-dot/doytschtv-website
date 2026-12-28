@@ -54,10 +54,10 @@ window.BRIEFINGS = [
        },
        {
         "kopf": "Verboten",
-        "text": "Direkt neben Kirchen, Krankenhäusern, Kinder- und Altersheimen."
+        "text": "In unmittelbarer Nähe von Kirchen, Krankenhäusern, Kinder- und Altersheimen und besonders brandempfindlichen Gebäuden."
        }
       ],
-      "quelle": "§§ 22 und 23 Erste Verordnung zum Sprengstoffgesetz (1. SprengV); Verbraucherzentrale, 16.12.2026"
+      "quelle": "§§ 22 und 23 Erste Verordnung zum Sprengstoffgesetz (1. SprengV); Stadt Köln, 27.11.2026; Verbraucherzentrale, 16.12.2026"
      },
      {
       "typ": "fakten",
@@ -154,7 +154,7 @@ window.BRIEFINGS = [
     "kicker": "Silvester: Raketen und Böller",
     "titel": "Feuerwerk: 2 Tage erlaubt",
     "rot": "2 Tage",
-    "text": "31. Dezember und 1. Januar, ab 18 Jahren. Direkt neben Kirchen und Krankenhäusern ist es verboten. Deine Stadt kann strenger sein. Mehr im Karussell, Link in der Bio.",
+    "text": "31. Dezember und 1. Januar, ab 18 Jahren. In unmittelbarer Nähe zum Beispiel von Kirchen und Krankenhäusern ist es verboten. Deine Stadt kann strenger sein. Mehr im Karussell, Link in der Bio.",
     "quelle": "1. SprengV; Städte · Mit KI erstellt",
     "theme": "dark",
     "bild": {
