@@ -125,11 +125,11 @@
   }
   /* Themes: light / dark / red */
   var TH = {
-    light: { bg: C.paper, fg: C.ink, mu: "#4a4740", ac: C.red, rule: "#55524b", soft: "#e3bcc0" },
-    dark:  { bg: "#101010", fg: "#f9f7f1", mu: "#b9b5aa", ac: "#ff5a52", rule: "#6b675e", soft: "#3a3834" },
-    red:   { bg: "#b3151b", fg: "#ffffff", mu: "#f4d3d3", ac: "#ffffff", rule: "#e58a8e", soft: "#d0555a" }
+    light: { bg: C.paper, fg: C.ink, mu: "#4a4740", ac: C.red, rule: "#55524b", soft: "#e3bcc0", pe: "#17494d" },
+    dark:  { bg: "#101010", fg: "#f9f7f1", mu: "#b9b5aa", ac: "#ff5a52", rule: "#6b675e", soft: "#3a3834", pe: "#6fb7b5" },
+    red:   { bg: "#b3151b", fg: "#ffffff", mu: "#f4d3d3", ac: "#ffffff", rule: "#e58a8e", soft: "#d0555a", pe: "#ffffff" }
   };
-  var THEME_OF = { hook: "dark", fakten: "light", zahl: "red", betrifft: "light", einordnung: "light", vergleich: "light", meinung: "dark", cta: "light", werte: "light" };
+  var THEME_OF = { hook: "dark", fakten: "light", zahl: "red", betrifft: "light", einordnung: "light", vergleich: "light", meinung: "dark", cta: "light", werte: "light", balken: "light" };
   /* Logo-Marke: weißes D im roten Kreis */
   function mark(ctx, cx, cy, r, ringCol) {
     ctx.save();
@@ -153,6 +153,26 @@
     var t = (Math.round(v * 100) / 100), ganz = t === Math.round(t);
     var a = (ganz ? String(t) : t.toFixed(2)).split(".");
     return a[0].replace(/\B(?=(\d{3})+$)/g, ".") + (a[1] ? "," + a[1] : "");
+  }
+  /* Folientyp "balken": zwei Groessen derselben Art im Vergleich, gleicher Massstab ab null. Zeile 1 Petrol, Zeile 2 Rot.
+     { typ:"balken", label, titel, einheit:"Mio.", punkte:[{ kopf, wert:1.48, text }], text, quelle }. Genau zwei Zeilen, gleiche Einheit.
+     Petrol ist nur Zusatzfarbe: Vergleich oder Entwarnung, nie Flaeche, Titel, Logo oder Partei. */
+  function drawBalken(ctx, s, x, y, mw, bottom, T) {
+    var P = (s.punkte || []).slice(0, 2), max = 0;
+    P.forEach(function (p) { max = Math.max(max, p.wert); });
+    var top = head(ctx, s.titel, IS, 400, x, y + 80, mw, 230, 120, 70, 1.04, T.fg, null, T.ac, 0.004) + 50, rowH = 300;
+    P.forEach(function (p, k) {
+      var ry = top + k * rowH, c = k ? T.ac : T.pe;
+      ctx.textBaseline = "alphabetic"; ctx.textAlign = "left";
+      ctx.font = "700 44px " + SANS; ctx.fillStyle = T.fg; ctx.fillText(p.kopf, x, ry + 120);
+      ctx.textAlign = "right"; ctx.font = "400 62px " + IS; ctx.fillStyle = T.fg;
+      var ew = s.einheit ? ctx.measureText(s.einheit).width + 16 : 0;
+      if (s.einheit) ctx.fillText(s.einheit, x + mw, ry + 120);
+      ctx.font = "700 120px " + PF; ctx.fillStyle = c; ctx.fillText(deZahl(p.wert), x + mw - ew, ry + 120);
+      ctx.textAlign = "left"; ctx.textBaseline = "top";
+      ctx.fillRect(x, ry + 156, mw * p.wert / max, 56);
+    });
+    if (s.text) head(ctx, s.text, SANS, 400, x, top + 2 * rowH, mw, bottom - top - 2 * rowH - 10, 46, 32, 1.35, T.fg, null, T.ac, 0);
   }
   /* Folientyp "werte": Der Wert selbst steht gross, nicht eine laufende Nummer. Der Streifen ist massstabsgetreu ab null,
      gleicher Massstab fuer alle Zeilen: blass = bisher, rot = was dazukommt, gestrichelt = was wegfaellt.
@@ -299,6 +319,10 @@
       }
       ctx.font = "700 30px " + SANS; ctx.fillStyle = mu; ctx.fillText("MEINUNG, KEINE NACHRICHT", x, H - 110);
       counter();
+    } else if (s.typ === "balken") {
+      lab(ctx, s.label || "Im Vergleich", x, y, ac);
+      drawBalken(ctx, s, x, y, mw, bottom, T);
+      foot(s.quelle);
     } else if (s.typ === "werte") {
       lab(ctx, s.label || "Alt und neu", x, y, ac);
       drawWerte(ctx, s, x, y, mw, bottom, T);
