@@ -24,7 +24,101 @@ window.BRIEFINGS = [
    ]
   },
   "abend": null,
-  "karussells": [],
+  "karussells": [
+   {
+    "zusatz": true,
+    "thema": "Silvester: 2 Tage darfst du zünden, aber nicht überall",
+    "caption": "Raketen, Böller, Batterien: Was darfst du an diesem Silvester, und wo nicht? Hier sind die Regeln, ohne Streit.\n\nIn ganz Deutschland gilt:\n1. Kaufen: vom 29. bis 31. Dezember, ab 18 Jahren.\n2. Zünden: am 31. Dezember und 1. Januar, ab 18 Jahren.\n3. Verboten ist Feuerwerk immer in unmittelbarer Nähe von Kirchen, Krankenhäusern, Kinder- und Altersheimen und von besonders brandempfindlichen Gebäuden.\n\nDeine Stadt kann strenger sein. Vier Beispiele für dieses Jahr:\nMünchen: Im Mittleren Ring sind Böller am 31. Dezember und 1. Januar ganztägig verboten, Raketen, Batterien und Fontänen bleiben dort erlaubt. In der Fußgängerzone, am Marienplatz, am Stachus und auf dem Viktualienmarkt ist von 21 bis 2 Uhr beides verboten.\nKöln: Zwischen Rhein und Ringen sind Böller an beiden Tagen ganztägig verboten. In Teilen der Altstadt, am Rheinufer in der Innenstadt und auf drei Brücken gilt von 18 bis 5 Uhr ein Verbot auch für Raketen.\nHamburg: rund um die Binnenalster und auf dem Rathausmarkt, 18 bis 1 Uhr.\nBerlin: Alexanderplatz, Teile der Sonnenallee und des Märkischen Viertels, 18 bis 6 Uhr.\nWo auch Raketen verboten sind, darfst du Raketen und Böller grundsätzlich nicht einmal dabeihaben. Die genauen Grenzen stehen bei deiner Stadt.\n\nBeim Kauf: Achte auf das CE-Zeichen und die Registriernummer. Für Feuerwerk ohne CE-Zeichen drohen bis zu drei Jahre Haft, bei bewusster Gefährdung von Menschen oder wertvollen Sachen bis zu fünf. Zündet etwas nicht, zünde es nicht noch einmal an.\n\nSchick das jemandem, der morgen Feuerwerk kauft. Folge uns: Wir erklären regelmäßig, was für dich gilt. Stand: 28.12.2026. Quellen auf unserer Website, Link in der Bio. Mit KI erstellt und automatisch veröffentlicht.",
+    "hashtags": "#doytschlandtv #silvester #feuerwerk #böller #silvester2026",
+    "slides": [
+     {
+      "typ": "cover",
+      "titel": "Silvester: 2 Tage darfst du zünden, aber nicht überall",
+      "kicker": "Raketen und Böller",
+      "bild": {
+       "url": "cover-silvester-2026-12-28.jpg"
+      }
+     },
+     {
+      "typ": "betrifft",
+      "label": "Bundesweit",
+      "titel": "Das gilt in ganz Deutschland.",
+      "punkte": [
+       {
+        "kopf": "Kaufen",
+        "text": "29. bis 31. Dezember, ab 18 Jahren."
+       },
+       {
+        "kopf": "Zünden",
+        "text": "31. Dezember und 1. Januar, ab 18 Jahren."
+       },
+       {
+        "kopf": "Verboten",
+        "text": "In unmittelbarer Nähe von Kirchen, Krankenhäusern, Kinder- und Altersheimen und besonders brandempfindlichen Gebäuden."
+       }
+      ],
+      "quelle": "§§ 22 und 23 Erste Verordnung zum Sprengstoffgesetz (1. SprengV); Stadt Köln, 27.11.2026; Verbraucherzentrale, 16.12.2026"
+     },
+     {
+      "typ": "fakten",
+      "label": "Die Uhrzeit",
+      "titel": "Bundesweit gibt es keine Uhrzeit.",
+      "text": "Die Bundesregel nennt nur die beiden Tage, keine Uhrzeit. Manche Gemeinden erlauben Feuerwerk nur von 18 bis 6 Uhr.",
+      "quelle": "§ 23 1. SprengV; BAM, Abruf 28.12.2026"
+     },
+     {
+      "typ": "cover",
+      "titel": "Raketen ja, Böller nein. Am Marienplatz ab 21 Uhr auch keine Raketen",
+      "kicker": "München, im Mittleren Ring",
+      "bild": {
+       "url": "cover-silvester-muenchen-2026-12-28.jpg"
+      }
+     },
+     {
+      "typ": "betrifft",
+      "label": "Verbotszonen: 3 Beispiele",
+      "titel": "Hier sind auch Raketen verboten.",
+      "punkte": [
+       {
+        "kopf": "Berlin, 18–6 Uhr",
+        "text": "Alexanderplatz, Teile von Sonnenallee und Märkischem Viertel."
+       },
+       {
+        "kopf": "Hamburg, 18–1 Uhr",
+        "text": "Binnenalster und Rathausmarkt."
+       },
+       {
+        "kopf": "Köln, 18–5 Uhr",
+        "text": "Teile der Altstadt, Rheinufer, drei Brücken."
+       }
+      ],
+      "quelle": "Amtsblatt Berlin, 23.12.2026; Polizei Hamburg, 8.12.2026; Stadt Köln, 27.11.2026"
+     },
+     {
+      "typ": "einordnung",
+      "label": "Und bei dir?",
+      "titel": "So findest du die Regel deiner Stadt.",
+      "text": "Such auf der Seite deiner Stadt nach „Feuerwerk“ oder „Allgemeinverfügung“. Allgemeine Böllerverbote muss die Behörde öffentlich bekannt machen.",
+      "quelle": "§ 24 Absatz 2 1. SprengV"
+     },
+     {
+      "typ": "zahl",
+      "label": "Ohne CE-Zeichen",
+      "zahl": "3 Jahre",
+      "text": "Haft drohen im Höchstfall schon, wenn du Feuerwerk ohne CE-Zeichen besitzt oder zündest. Achte auf die Registriernummer.",
+      "quelle": "Bundesanstalt für Materialforschung und -prüfung (BAM), Abruf 28.12.2026"
+     },
+     {
+      "typ": "cta",
+      "frage": "Was gilt in deiner Stadt?",
+      "zeilen": [
+       "Schick das jemandem mit Raketen.",
+       "Folge uns: Wir erklären, was für dich gilt."
+      ]
+     }
+    ]
+   }
+  ],
   "storys": [
    {
     "zusatz": true,
@@ -52,6 +146,27 @@ window.BRIEFINGS = [
      }
     ],
     "quelle": "TT 28.12.; ZDFheute 28.12.; Al Jazeera 27.12.; dpa 22.12.2026 · Mit KI erstellt"
+   },
+   {
+    "zusatz": true,
+    "art": "nachricht",
+    "band": "Erklärt",
+    "kicker": "Silvester: Raketen und Böller",
+    "titel": "Feuerwerk: 2 Tage erlaubt",
+    "rot": "2 Tage",
+    "text": "31. Dezember und 1. Januar, ab 18 Jahren. In unmittelbarer Nähe zum Beispiel von Kirchen und Krankenhäusern ist es verboten. Deine Stadt kann strenger sein. Mehr im Karussell, Link in der Bio.",
+    "quelle": "1. SprengV; Städte · Mit KI erstellt",
+    "theme": "dark",
+    "bild": {
+     "url": "bild-silvester-2026-12-28.jpg",
+     "karte": true,
+     "fokus": 0.36,
+     "unter": "Quelle: 1. SprengV · Symbolfoto: Ypsilon from Finland, CC0 · Mit KI erstellt",
+     "urheber": "Ypsilon from Finland",
+     "lizenz": "CC0",
+     "quelle": "Wikimedia Commons",
+     "seite": "https://commons.wikimedia.org/wiki/File:New_year_fireworks_rockets.jpg"
+    }
    }
   ]
  },
