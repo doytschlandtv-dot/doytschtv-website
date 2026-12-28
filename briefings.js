@@ -60,11 +60,11 @@ window.BRIEFINGS = [
       "quelle": "§§ 22 und 23 Erste Verordnung zum Sprengstoffgesetz (1. SprengV); Verbraucherzentrale, 16.12.2026"
      },
      {
-      "typ": "zahl",
-      "label": "Ohne CE-Zeichen",
-      "zahl": "3 Jahre",
-      "text": "Haft drohen im Höchstfall schon, wenn du Feuerwerk ohne CE-Zeichen besitzt oder zündest. Achte auf die Registriernummer.",
-      "quelle": "Bundesanstalt für Materialforschung und -prüfung (BAM), Abruf 28.12.2026"
+      "typ": "fakten",
+      "label": "Die Uhrzeit",
+      "titel": "18 Uhr gilt nicht überall.",
+      "text": "Die Bundesregel nennt nur die beiden Tage, keine Uhrzeit. Manche Gemeinden erlauben Feuerwerk nur von 18 bis 6 Uhr.",
+      "quelle": "§ 23 1. SprengV; BAM, Abruf 28.12.2026"
      },
      {
       "typ": "cover",
@@ -95,18 +95,18 @@ window.BRIEFINGS = [
       "quelle": "Amtsblatt Berlin, 23.12.2026; Polizei Hamburg, 8.12.2026; Stadt Köln, 27.11.2026"
      },
      {
-      "typ": "fakten",
-      "label": "Die Uhrzeit",
-      "titel": "18 Uhr gilt nicht überall.",
-      "text": "Die Bundesregel nennt nur die beiden Tage, keine Uhrzeit. Manche Gemeinden erlauben Feuerwerk nur von 18 bis 6 Uhr.",
-      "quelle": "§ 23 1. SprengV; BAM, Abruf 28.12.2026"
-     },
-     {
       "typ": "einordnung",
       "label": "Und bei dir?",
       "titel": "So findest du die Regel deiner Stadt.",
       "text": "Such auf der Seite deiner Stadt nach „Feuerwerk“ oder „Allgemeinverfügung“. Allgemeine Böllerverbote muss die Behörde öffentlich bekannt machen.",
       "quelle": "§ 24 Absatz 2 1. SprengV"
+     },
+     {
+      "typ": "zahl",
+      "label": "Ohne CE-Zeichen",
+      "zahl": "3 Jahre",
+      "text": "Haft drohen im Höchstfall schon, wenn du Feuerwerk ohne CE-Zeichen besitzt oder zündest. Achte auf die Registriernummer.",
+      "quelle": "Bundesanstalt für Materialforschung und -prüfung (BAM), Abruf 28.12.2026"
      },
      {
       "typ": "cta",
