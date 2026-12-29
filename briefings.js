@@ -7,19 +7,19 @@ window.BRIEFINGS = [
    "dauer": null,
    "themen": [
     "Kuba: Der UN-Sicherheitsrat berät heute um 16 Uhr über den US-Angriff; laut Guterres verstößt er gegen das Völkerrecht",
-    "Leverkusen: Nach dem Hauseinsturz in Alkenrath sind laut Feuerwehr zwei Tote geborgen, mindestens zehn Menschen vermisst",
+    "Leverkusen: Nach dem Hauseinsturz in Alkenrath sind laut Feuerwehr zwei Tote geborgen, zehn Menschen vermisst",
     "Lufthansa: Nur 33,78 Prozent der Ufo-Mitglieder stimmen laut dpa-AFX für das Tarifpaket, die nötige Mehrheit fehlt",
     "Kanzlerwahl: SPD-Fraktionsmanager Wiese will sie laut dpa offen oder namentlich statt geheim abhalten",
     "Heute und diese Woche: UN-Sicherheitsrat zu Kuba, CCC-Kongress bis Mittwoch, am Donnerstag Silvester"
    ],
    "text": [
     "Guten Morgen. Hier ist dein Morning Briefing von DoytschlandTv für Dienstag, den 29. Dezember.",
-    "Kuba: Nach dem US-Angriff auf Havanna tagt der UN-Sicherheitsrat heute um 10 Uhr Ortszeit (16 Uhr MEZ). Russland und China, Verbündete Kubas, hatten die Dringlichkeitssitzung beantragt und nennen den Einsatz völkerrechtswidrig. UN-Generalsekretär Guterres sagte, die Angriffe verstießen gegen das Völkerrecht, und mahnte zu Zurückhaltung und Dialog. EU-Kommissionspräsidentin von der Leyen und Ratspräsident Costa riefen zur Deeskalation auf. Präsident Trump spricht von einem Präzisionsschlag gegen eine Anlage im Hafen von Havanna, in der Kampfdrohnen gebaut und getestet würden; das ist eine Angabe der US-Seite. Kubas Präsident Díaz-Canel nennt den Einsatz vollkommen ungerechtfertigt, Kuba habe die diplomatischen Beziehungen zu den USA abgebrochen und eine verletzte Person gemeldet (ORF, 29.12.2026; Tagesspiegel, 28.12.2026).",
-    "Leverkusen: Im Stadtteil Alkenrath ist am Montag gegen 3.30 Uhr ein vierstöckiges Mehrfamilienhaus eingestürzt. Laut Feuerwehr wurden zwei Tote geborgen und vier Menschen gerettet bzw. konnten sich selbst retten; mindestens zehn weitere werden unter den Trümmern vermutet (Stand Montag, 15.22 Uhr). Die Ursache ist unbekannt, die Kriminalpolizei ermittelt. Die Feuerwehr widersprach Gerüchten über eine Gasexplosion: Das Haus habe Fernwärme, Messgeräte zeigten kein Gas an. Rund 300 Einsatzkräfte sind im Einsatz (infranken, 28.12.2026).",
+    "Kuba: Nach dem US-Angriff auf Havanna tagt der UN-Sicherheitsrat heute um 10 Uhr Ortszeit (16 Uhr MEZ). Russland und China, Verbündete Kubas, hatten die Dringlichkeitssitzung beantragt und nennen den Einsatz völkerrechtswidrig. UN-Generalsekretär Guterres sagte, die Angriffe verstießen gegen das Völkerrecht, und mahnte zu Zurückhaltung und Dialog. EU-Kommissionspräsidentin von der Leyen und Ratspräsident Costa riefen zur Deeskalation auf. Präsident Trump spricht von einem Präzisionsschlag gegen eine Anlage im Hafen von Havanna, in der Kampfdrohnen gebaut und getestet würden; das ist eine Angabe der US-Seite. Kubas Präsident Díaz-Canel nennt den Einsatz vollkommen ungerechtfertigt und spricht von einer verletzten Person. Kuba hat die diplomatischen Beziehungen zu den USA abgebrochen (ORF, 29.12.2026; GMX, 28.12.2026; AFP, 29.12.2026).",
+    "Leverkusen: Im Stadtteil Alkenrath ist am Montag gegen 3.30 Uhr ein vierstöckiges Mehrfamilienhaus eingestürzt. Laut Feuerwehr wurden zwei Tote geborgen. Drei Menschen wurden gerettet, eine vierte Person konnte sich selbst retten; zehn Menschen werden noch vermisst (Stand Dienstag, 2.40 Uhr). Die Ursache ist unklar, die Polizei Köln hat ein Todesermittlungsverfahren eingeleitet; gegen eine konkrete Person richtet sich laut Polizei kein Tatverdacht. Die Feuerwehr widersprach Gerüchten über eine Gasexplosion: Das Haus habe Fernwärme, Messgeräte zeigten kein Gas an. In der Nacht suchten über 200 Rettungskräfte weiter, zeitweise waren rund 300 im Einsatz (ZDFheute, 29.12.2026; infranken, 28.12.2026).",
     "Lufthansa: Im Tarifstreit um die rund 20.000 Flugbegleiterinnen und Flugbegleiter hat die Gewerkschaft Ufo die nötige Mehrheit in der Urabstimmung verfehlt: Nur 33,78 Prozent der Mitglieder stimmten dem Tarifpaket zu. Es sah unter anderem ein Grundgehaltsplus von 2,5 Prozent ab dem 1. März 2028 vor. Ufo will das Ergebnis auswerten und danach auf Lufthansa zugehen; ob das Unternehmen neu verhandelt, ist offen (dpa-AFX, 28.12.2026).",
     "Kanzlerwahl: SPD-Fraktionsgeschäftsführer Dirk Wiese will die Wahl des Bundeskanzlers nicht mehr geheim abhalten, sondern offen oder namentlich. Die Bürger hätten ein Anrecht zu erfahren, wie ihre Abgeordneten bei wichtigen personellen Entscheidungen abstimmen, sagt er. Laut dem Bericht bereitet die SPD dafür einen Änderungsantrag vor; das Grundgesetz schreibe keine geheime Wahl vor, eine Änderung der Geschäftsordnung genüge. Stellungnahmen anderer Fraktionen nennt der Bericht nicht (dpa über Handelsblatt, 29.12.2026).",
     "Zahl des Tages: 33,78. So viel Prozent der Ufo-Mitglieder stimmten dem Lufthansa-Tarifpaket zu (dpa-AFX, 28.12.2026).",
-    "Heute: Am Nachmittag berät der UN-Sicherheitsrat über Kuba. In Hamburg wird der Kongress des Chaos Computer Clubs fortgesetzt; der Immobilienvermittler Interhyp veröffentlicht einen neuen Leistbarkeitsindex für Wohnimmobilien (dpa-AFX Tagesvorschau, 28.12.2026).",
+    "Heute: Am Nachmittag berät der UN-Sicherheitsrat über Kuba. In Hamburg wird der Kongress des Chaos Computer Clubs fortgesetzt; der Baufinanzierungsvermittler Interhyp veröffentlicht einen neuen Leistbarkeitsindex für Wohnimmobilien (dpa-AFX Tagesvorschau, 28.12.2026).",
     "Diese Woche: Der CCC-Kongress endet am Mittwoch, 30. Dezember; am Abend um 20 Uhr erscheint das Protokoll der US-Notenbank-Sitzung vom 9. Dezember. Am Donnerstag, 31. Dezember, ist Silvester, die Börse Frankfurt bleibt geschlossen; am Freitag ist Neujahr (dpa-AFX Wochenvorschau, 28.12.2026)."
    ]
   },
@@ -40,7 +40,7 @@ window.BRIEFINGS = [
      },
      {
       "kopf": "Hauseinsturz Leverkusen",
-      "text": "Laut Feuerwehr zwei Tote geborgen, mindestens zehn Vermisste (Stand Montagnachmittag)."
+      "text": "Laut Feuerwehr zwei Tote geborgen, zehn Vermisste (Stand Dienstag, 2.40 Uhr)."
      },
      {
       "kopf": "Lufthansa-Tarif",
@@ -51,7 +51,7 @@ window.BRIEFINGS = [
       "text": "SPD-Politiker Wiese will sie laut dpa offen oder namentlich statt geheim abhalten."
      }
     ],
-    "quelle": "ORF 29.12.; infranken 28.12.; dpa-AFX 28.12.; dpa 29.12. · Mit KI erstellt"
+    "quelle": "ORF 29.12.; ZDFheute 29.12.; dpa-AFX 28.12.; dpa 29.12. · Mit KI erstellt"
    }
   ]
  },
