@@ -50,7 +50,7 @@ window.BRIEFINGS = [
        },
        {
         "kopf": "Der Zählerstand",
-        "text": "Es zählen die Zahlen vor dem Komma, nicht die rot umrandete Stelle dahinter."
+        "text": "Meist zählen nur die Zahlen vor dem Komma, nicht die rot umrandete Stelle dahinter."
        },
        {
         "kopf": "Der Tag",
@@ -78,8 +78,8 @@ window.BRIEFINGS = [
       "typ": "fakten",
       "label": "Kein Foto gemacht?",
       "titel": "Die Senkung verlierst du nicht.",
-      "text": "Dein Anbieter teilt den Verbrauch dann rechnerisch auf beide Jahre auf. Dabei muss er berücksichtigen, dass du je nach Jahreszeit mal mehr, mal weniger verbrauchst.",
-      "quelle": "§ 118 Absatz 55 EnWG (BGBl. 2026 I Nr. 393)"
+      "text": "Dein Anbieter teilt den Verbrauch rechnerisch auf beide Jahre auf und berücksichtigt die Jahreszeit. Ausnahme: Schreibt dein Festpreis auch die Steuern fest, muss er die Senkung nicht weitergeben.",
+      "quelle": "§ 118 Absatz 55 EnWG (BGBl. 2026 I Nr. 393); Verbraucherzentrale, 9.12.2026"
      },
      {
       "typ": "einordnung",
