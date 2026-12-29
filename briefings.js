@@ -82,19 +82,20 @@ window.BRIEFINGS = [
       "quelle": "§ 118 Absatz 55 EnWG (BGBl. 2026 I Nr. 393)"
      },
      {
+      "typ": "einordnung",
+      "theme": "red",
+      "label": "Warum es sich trotzdem lohnt",
+      "titel": "Abgelesen geht vor gerechnet.",
+      "text": "Liegt ein abgelesener Stand vor, muss dein Anbieter laut Gesetzesbegründung damit abrechnen. Und du hast einen Beleg, falls die Rechnung nicht stimmt.",
+      "quelle": "BT-Drucksache 21/9408, Begründung zu § 118 EnWG"
+     },
+     {
       "typ": "cover",
       "titel": "Ein Smart Meter schickt den Stand selbst",
       "kicker": "Kein Foto nötig, gilt nur mit Kommunikationsmodul",
       "bild": {
        "url": "cover-zaehlerfoto-smartmeter-2026-12-29.jpg"
       }
-     },
-     {
-      "typ": "einordnung",
-      "label": "Warum es sich trotzdem lohnt",
-      "titel": "Abgelesen geht vor gerechnet.",
-      "text": "Liegt ein abgelesener Stand vor, muss dein Anbieter laut Gesetzesbegründung damit abrechnen. Und du hast einen Beleg, falls die Rechnung nicht stimmt.",
-      "quelle": "BT-Drucksache 21/9408, Begründung zu § 118 EnWG"
      },
      {
       "typ": "cta",
