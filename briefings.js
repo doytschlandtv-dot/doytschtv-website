@@ -24,7 +24,90 @@ window.BRIEFINGS = [
    ]
   },
   "abend": null,
-  "karussells": [],
+  "karussells": [
+   {
+    "zusatz": true,
+    "thema": "Stromzähler: Mach am 31. Dezember ein Foto",
+    "caption": "Am 1. Januar 2027 sinkt die Stromsteuer von 2,05 auf 0,1 Cent je Kilowattstunde, zunächst nur für 2027. Dein Zählerstand zeigt, wie viel Strom noch ins alte Jahr gehört.\n\nSo geht es:\n1. Fotografiere am 31. Dezember oder 1. Januar Zählernummer und Zählerstand zusammen.\n2. Für die Abrechnung zählen normalerweise nur die Zahlen vor dem Komma. Beim alten Zähler mit Drehscheibe ist die Stelle hinter dem Komma oft rot umrandet.\n3. Schick den Stand deinem Stromanbieter, mit dem Tag, an dem du abgelesen hast.\n\nDigitaler Zähler: Der Wert bei 1.8.0 ist dein Strom aus dem Netz. 2.8.0 ist Strom, den du einspeist, etwa vom Solardach. Ein Smart Meter mit Kommunikationsmodul übermittelt den Stand in der Regel selbst.\n\nKein Foto gemacht? Du verlierst die Senkung nicht. Dein Anbieter teilt den Verbrauch dann rechnerisch auf beide Jahre auf. Dabei muss er berücksichtigen, dass du je nach Jahreszeit mal mehr, mal weniger verbrauchst.\n\nUnd das Geld? Es geht meist um kleine Beträge: 100 Kilowattstunden im falschen Jahr machen bei der Stromsteuer 2,32 Euro aus, Mehrwertsteuer eingerechnet. Das kann zu deinem Nachteil sein oder zu deinem Vorteil.\n\nWichtig: Bei einer absoluten Preisgarantie oder einem Festpreis ohne Steuerklausel muss der Anbieter die Senkung nicht weitergeben. Für Gas gilt sie nicht.\n\nSchick das jemandem, der seinen Zähler im Keller hat. Folge uns: Wir erklären regelmäßig, was sich für dich ändert. Stand: 29.12.2026. Quellen auf unserer Website, Link in der Bio.\n\nSymbolfotos: Bicycle Tourer (2) und Achimsh, CC BY-SA 4.0, Wikimedia Commons, bearbeitet.\n\nMit KI erstellt und automatisch veröffentlicht.",
+    "hashtags": "#doytschlandtv #stromzähler #stromsteuer #strom #silvester",
+    "slides": [
+     {
+      "typ": "cover",
+      "titel": "Stromzähler: Mach am 31. Dezember ein Foto",
+      "kicker": "Die Stromsteuer sinkt",
+      "bild": {
+       "url": "cover-zaehlerfoto-2026-12-29.jpg"
+      }
+     },
+     {
+      "typ": "betrifft",
+      "label": "So geht es",
+      "titel": "Dein Foto in drei Schritten.",
+      "punkte": [
+       {
+        "kopf": "Die Zählernummer",
+        "text": "Muss mit aufs Bild. Vergleiche sie mit deiner Rechnung."
+       },
+       {
+        "kopf": "Der Zählerstand",
+        "text": "Meist zählen nur die Zahlen vor dem Komma, nicht die rot umrandete Stelle dahinter."
+       },
+       {
+        "kopf": "Der Tag",
+        "text": "Schick den Stand deinem Anbieter, mit Datum."
+       }
+      ],
+      "quelle": "Berliner Zeitung, 19.12.2026; EnBW; Vattenfall, Abruf 29.12.2026"
+     },
+     {
+      "typ": "zahl",
+      "label": "Darum geht es wirklich",
+      "zahl": "2,32 Euro",
+      "text": "So viel macht es aus, wenn 100 Kilowattstunden auf der Rechnung im falschen Jahr landen. Zu deinem Nachteil oder Vorteil. Gerechnet: Stromsteuer mit Mehrwertsteuer.",
+      "quelle": "§§ 3 und 16 StromStG; eigene Rechnung: 100 × 1,95 Cent plus 19 Prozent"
+     },
+     {
+      "typ": "cover",
+      "titel": "Wechselt die Anzeige? Notiere den Wert bei 1.8.0",
+      "kicker": "Digitaler Zähler: 1.8.0 ist dein Strom aus dem Netz",
+      "bild": {
+       "url": "cover-zaehlerfoto-digital-2026-12-29.jpg"
+      }
+     },
+     {
+      "typ": "fakten",
+      "label": "Kein Foto gemacht?",
+      "titel": "Die Senkung verlierst du nicht.",
+      "text": "Dein Anbieter teilt den Verbrauch rechnerisch auf beide Jahre auf und berücksichtigt die Jahreszeit. Ausnahme: Schreibt dein Festpreis auch die Steuern fest, muss er die Senkung nicht weitergeben.",
+      "quelle": "§ 118 Absatz 55 EnWG (BGBl. 2026 I Nr. 393); Verbraucherzentrale, 9.12.2026"
+     },
+     {
+      "typ": "einordnung",
+      "theme": "red",
+      "label": "Warum es sich trotzdem lohnt",
+      "titel": "Abgelesen geht vor gerechnet.",
+      "text": "Liegt ein abgelesener Stand vor, muss dein Anbieter laut Gesetzesbegründung damit abrechnen. Und du hast einen Beleg, falls die Rechnung nicht stimmt.",
+      "quelle": "BT-Drucksache 21/9408, Begründung zu § 118 EnWG"
+     },
+     {
+      "typ": "cover",
+      "titel": "Ein Smart Meter schickt den Stand selbst",
+      "kicker": "In der Regel kein Foto nötig, gilt nur mit Kommunikationsmodul",
+      "bild": {
+       "url": "cover-zaehlerfoto-smartmeter-2026-12-29.jpg"
+      }
+     },
+     {
+      "typ": "cta",
+      "frage": "Wo hängt dein Zähler?",
+      "zeilen": [
+       "Schick das jemandem mit Zähler im Keller.",
+       "Folge uns: Wir erklären, was sich ändert."
+      ]
+     }
+    ]
+   }
+  ],
   "storys": [
    {
     "zusatz": true,
@@ -52,6 +135,27 @@ window.BRIEFINGS = [
      }
     ],
     "quelle": "ORF 29.12.; ZDFheute 29.12.; dpa-AFX 28.12.; dpa 29.12. · Mit KI erstellt"
+   },
+   {
+    "zusatz": true,
+    "art": "nachricht",
+    "band": "Erklärt",
+    "kicker": "Stromsteuer sinkt ab 1. Januar",
+    "titel": "Zählerfoto am 31. Dezember",
+    "rot": "Zählerfoto",
+    "text": "Mit Zählernummer und Zählerstand. Ohne Foto verlierst du die Senkung nicht, dann wird dein Verbrauch rechnerisch aufgeteilt. Mehr im Karussell, Link in der Bio.",
+    "quelle": "§ 118 EnWG; BT-Drs. 21/9408 · Mit KI erstellt",
+    "theme": "dark",
+    "bild": {
+     "url": "bild-zaehlerfoto-2026-12-29.jpg",
+     "karte": true,
+     "fokus": 0.25,
+     "unter": "Quelle: § 118 EnWG · Symbolfoto: Bicycle Tourer, CC BY-SA 4.0 · Mit KI erstellt",
+     "urheber": "Bicycle Tourer",
+     "lizenz": "CC BY-SA 4.0",
+     "quelle": "Wikimedia Commons",
+     "seite": "https://commons.wikimedia.org/wiki/File:Drehstromz%C3%A4hler_Siemens.JPG"
+    }
    }
   ]
  },
