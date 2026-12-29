@@ -28,17 +28,17 @@ window.BRIEFINGS = [
    "audio": null,
    "dauer": null,
    "themen": [
-    "Kuba: UN-Sicherheitsrat berät über den US-Angriff, laut Handelsblatt bis 17.54 Uhr kein Beschluss",
-    "Leverkusen: Nach dem Hauseinsturz gehen die Einsatzkräfte laut Berliner Zeitung von sechs statt zehn Vermissten aus",
-    "Kanzlerwahl: SPD-Politiker Wiese will sie laut ZDFheute offen oder namentlich abhalten",
+    "Kuba: Im UN-Sicherheitsrat nennt Guterres den US-Angriff völkerrechtswidrig, die USA verteidigen ihn",
+    "Leverkusen: Nach dem Hauseinsturz sind vier Tote geborgen, vier Menschen werden noch vermisst",
+    "Kanzlerwahl: SPD-Politiker Wiese will sie laut dpa offen oder namentlich abhalten",
     "Bundespräsident: BSW nominiert laut ZDFheute Harald Kujat, Wahl in der Bundesversammlung am 30. Januar"
    ],
    "text": [
     "Guten Abend. Hier ist dein Tagesrückblick von DoytschlandTv, Dienstag, 29. Dezember.",
-    "Kuba: Der UN-Sicherheitsrat hat heute in einer Dringlichkeitssitzung über den US-Angriff auf Havanna beraten. Laut Handelsblatt gab es bis 17.54 Uhr weder einen Beschluss noch eine Abstimmung. UN-Generalsekretär Guterres sagte, die Angriffe verstießen gegen das Völkerrecht, und rief alle Seiten auf, von weiteren militärischen Aktionen abzusehen. Russland nannte die Schläge nach eigener Darstellung „vorsätzlich, unprovoziert und rechtswidrig“ und erklärte, Kuba habe keine Offensivwaffen gegen die USA entwickelt; das sind Angaben der russischen Seite. Der US-Botschafter Michael Waltz verteidigte den Angriff. Als Ziel hatte US-Präsident Trump eine Anlage im Hafen von Havanna genannt, in der Kampfdrohnen gebaut würden; auch das ist eine Angabe der US-Seite. Unsere Einordnung: Das Gewaltverbot der UN-Charta gilt für alle Staaten, und die US-Angabe zum Ziel ist bislang nicht unabhängig belegt (Handelsblatt, 29.12.2026; Morning Briefing von heute mit Bezug auf ORF, 29.12.2026).",
-    "Leverkusen: Zur Lage nach dem Hauseinsturz in Alkenrath gibt es eine Korrektur gegenüber unserem Morning Briefing. Dort standen noch zehn Vermisste. Nach neuesten Erkenntnissen der Einsatzleitung könnten sich noch sechs Menschen unter den Trümmern befinden, weil Meldedaten der Bewohner teils nicht mehr aktuell waren und andere Bewohner offenbar nicht im Haus waren. Zwei Tote sind geborgen, drei Menschen wurden lebend gerettet, eine weitere Person brachte sich selbst in Sicherheit. Die Ursache ist ungeklärt; Polizei und Staatsanwaltschaft Köln haben ein Todesermittlungsverfahren eingeleitet, einen konkreten Tatverdacht gibt es laut Bericht nicht (Berliner Zeitung, 29.12.2026; Stadt Leverkusen, 28.12.2026).",
-    "Kanzlerwahl: Die SPD-Fraktionsführung will die Wahl des Bundeskanzlers künftig offen oder namentlich statt geheim abhalten. Der Parlamentarische Geschäftsführer Dirk Wiese begründet das damit, dass Wähler erfahren sollten, wie ihre Abgeordneten bei wichtigen personellen Entscheidungen abstimmen. Rechtlich genüge eine Änderung der Geschäftsordnung des Bundestages, das Grundgesetz schreibe keine geheime Wahl vor; die SPD bereite dazu einen Änderungsantrag vor. Als Hintergrund nennt der Bericht die Wahl von Friedrich Merz im Mai 2025, der im ersten Wahlgang 310 von 621 abgegebenen Stimmen erhielt, nötig waren 316. Reaktionen anderer Fraktionen nennt der Bericht nicht. Die Angaben gehen auf einen Bericht der Rheinischen Post zurück (ZDFheute, 29.12.2026).",
-    "Bundespräsident: Das BSW schlägt den früheren Generalinspekteur der Bundeswehr, Harald Kujat, als Kandidaten für das Amt des Bundespräsidenten vor. Sahra Wagenknecht begründet das damit, Kujat könne im Verhältnis zu Russland vermitteln. Kujat will seine Beweggründe am 5. Januar in Berlin erläutern. Gewählt wird in der Bundesversammlung am 30. Januar. Laut ZDFheute treten außerdem Ilse Aigner für die Union, Thomas Berthold für die AfD und Seda Basay-Yildiz für die Linke an (ZDFheute, 29.12.2026).",
+    "Kuba: Der UN-Sicherheitsrat hat heute in einer Dringlichkeitssitzung über den US-Angriff auf Havanna beraten. UN-Generalsekretär Guterres sagte, die Angriffe verstießen gegen das Völkerrecht, und rief alle Seiten auf, von weiteren militärischen Aktionen abzusehen. Russland nannte die Schläge nach eigener Darstellung „vorsätzlich, unprovoziert und rechtswidrig“ und erklärte, Kuba habe keine Offensivwaffen gegen die USA entwickelt; das sind Angaben der russischen Seite. Der US-Botschafter Michael Waltz verteidigte den Angriff. Als Ziel hatte US-Präsident Trump eine Anlage im Hafen von Havanna genannt, in der Kampfdrohnen gebaut würden; auch das ist eine Angabe der US-Seite. Unsere Einordnung: Das Gewaltverbot der UN-Charta gilt für alle Staaten, und die US-Angabe zum Ziel ist bislang nicht unabhängig belegt (Handelsblatt, ORF, 29.12.2026).",
+    "Leverkusen: Nach dem Hauseinsturz in Alkenrath sind am Abend zwei weitere Tote geborgen worden, damit sind es vier. Vier Menschen werden noch unter den Trümmern vermutet (Stand 18.30 Uhr). Im Morning Briefing hatten wir zehn Vermisste gemeldet; vier von ihnen waren beim Einsturz nicht im Haus. Drei Menschen wurden lebend gerettet, eine weitere Person brachte sich selbst in Sicherheit. Polizei und Staatsanwaltschaft Köln ermitteln jetzt gegen einen Bewohner. Es geht um den Anfangsverdacht, eine Sprengstoffexplosion mit Todesfolge herbeigeführt zu haben. Der Mann ist schwer verletzt und konnte noch nicht befragt werden. Die Ermittlungen laufen ergebnisoffen, es gilt die Unschuldsvermutung, und die Ursache ist weiter ungeklärt (infranken, taz, t-online, 29.12.2026).",
+    "Kanzlerwahl: Die SPD-Fraktionsführung will die Wahl des Bundeskanzlers künftig offen oder namentlich statt geheim abhalten. Der Parlamentarische Geschäftsführer Dirk Wiese begründet das damit, dass Wähler erfahren sollten, wie ihre Abgeordneten bei wichtigen personellen Entscheidungen abstimmen. Rechtlich genüge eine Änderung der Geschäftsordnung des Bundestages, das Grundgesetz schreibe keine geheime Wahl vor; die SPD bereite dazu einen Änderungsantrag vor. Als Hintergrund nennt der Bericht die Wahl von Friedrich Merz im Mai 2025, der im ersten Wahlgang 310 von 621 abgegebenen Stimmen erhielt, nötig waren 316. Unionsfraktionsvize Günter Krings (CDU) lehnt das ab, die geheime Wahl habe sich bewährt. Auch Linken-Bundesgeschäftsführer Janis Ehling ist dagegen. Die Angaben gehen auf einen Bericht der Rheinischen Post zurück (dpa über Tagesspiegel, 29.12.2026).",
+    "Bundespräsident: Das BSW schlägt den früheren Generalinspekteur der Bundeswehr, Harald Kujat, als Kandidaten für das Amt des Bundespräsidenten vor. Sahra Wagenknecht begründet das damit, Kujat könne im Verhältnis zu Russland vermitteln. Kujat will seine Beweggründe am 5. Januar in Berlin erläutern. Gewählt wird in der Bundesversammlung am 30. Januar. Außerdem treten Ilse Aigner (CSU) auf Vorschlag von Union, SPD und Grünen, Thomas Berthold für die AfD und Seda Basay-Yildiz für die Linke an (ZDFheute, Hersfelder Zeitung, 29.12.2026).",
     "Morgen: Laut dpa-AFX-Tagesvorschau geht in Hamburg der Kongress des Chaos Computer Clubs zu Ende. Um 0.30 Uhr trifft US-Präsident Trump Regierungschefs des Bündnisses „Shield of the Americas“, das sich unter anderem zur Drogenbekämpfung abstimmen will. Um 20 Uhr erscheint das Protokoll der Sitzung der US-Notenbank vom 9. Dezember (dpa-AFX, 29.12.2026).",
     "Das war der Tagesrückblick. Einen guten Abend wünscht dir DoytschlandTv."
    ],
@@ -50,13 +50,22 @@ window.BRIEFINGS = [
      "titel": "ORF, 29.12.2026"
     },
     {
-     "titel": "Berliner Zeitung, 29.12.2026"
+     "titel": "infranken, 29.12.2026"
     },
     {
-     "titel": "Stadt Leverkusen, 28.12.2026"
+     "titel": "taz, 29.12.2026"
+    },
+    {
+     "titel": "t-online, 29.12.2026"
+    },
+    {
+     "titel": "Tagesspiegel (dpa), 29.12.2026"
     },
     {
      "titel": "ZDFheute, 29.12.2026"
+    },
+    {
+     "titel": "Hersfelder Zeitung, 29.12.2026"
     },
     {
      "titel": "dpa-AFX Tagesvorschau, 29.12.2026"
