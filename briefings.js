@@ -42,7 +42,7 @@ window.BRIEFINGS = [
      {
       "typ": "betrifft",
       "label": "So geht es",
-      "titel": "Drei Schritte zum Beleg.",
+      "titel": "Dein Foto in drei Schritten.",
       "punkte": [
        {
         "kopf": "Die Zählernummer",
@@ -63,7 +63,7 @@ window.BRIEFINGS = [
       "typ": "zahl",
       "label": "Darum geht es wirklich",
       "zahl": "2,32 Euro",
-      "text": "Stromsteuer mit Mehrwertsteuer: So viel macht es aus, wenn 100 Kilowattstunden im falschen Jahr landen. Zu deinem Nachteil oder Vorteil.",
+      "text": "So viel macht es aus, wenn 100 Kilowattstunden auf der Rechnung im falschen Jahr landen. Zu deinem Nachteil oder Vorteil. Gerechnet: Stromsteuer mit Mehrwertsteuer.",
       "quelle": "§§ 3 und 16 StromStG; eigene Rechnung: 100 × 1,95 Cent plus 19 Prozent"
      },
      {
@@ -92,7 +92,7 @@ window.BRIEFINGS = [
      {
       "typ": "cover",
       "titel": "Ein Smart Meter schickt den Stand selbst",
-      "kicker": "Kein Foto nötig, gilt nur mit Kommunikationsmodul",
+      "kicker": "In der Regel kein Foto nötig, gilt nur mit Kommunikationsmodul",
       "bild": {
        "url": "cover-zaehlerfoto-smartmeter-2026-12-29.jpg"
       }
