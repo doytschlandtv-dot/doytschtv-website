@@ -2,31 +2,31 @@
    Format: {z: Zeitpunkt der Quelle (ISO), t: Meldung in einem Satz, q: Quelle, u: Link}.
    Meldungen, die älter als 24 Stunden sind, blendet die Startseite von selbst aus. stand = letzte Durchsicht. */
 window.TICKER = {
- "stand": "2026-12-28T21:30:00+01:00",
+ "stand": "2026-12-29T05:55:00+01:00",
  "items": [
   {
-   "z": "2026-12-28T04:31:00+01:00",
-   "t": "Laut Verivox-Analyse wird Strom in der Grundversorgung zum Jahreswechsel im Schnitt rund 2 Prozent günstiger, Gas steigt um 230 Euro auf 2.929 Euro im Jahr (Beispiel: 20.000 Kilowattstunden)",
-   "q": "t-online",
-   "u": "https://www.t-online.de/finanzen/aktuelles/id_101594142/strom-wird-guenstiger-gas-teurer-das-steckt-dahinter.html"
+   "z": "2026-12-28T12:38:00+01:00",
+   "t": "Laut dpa-AFX stimmten nur 33,78 Prozent der Ufo-Mitglieder dem Lufthansa-Tarifpaket für Flugbegleiter zu, die nötige Mehrheit wurde verfehlt",
+   "q": "onvista (dpa-AFX)",
+   "u": "https://www.onvista.de/news/2026/12-28-rueckschlag-bei-tarifeinigung-fuer-lufthansa-flugbegleiter-0-10-26597617"
   },
   {
-   "z": "2026-12-28T09:45:00+01:00",
-   "t": "Laut Wirtschaftsministerium hat die Bundesregierung bis 3. Dezember Rüstungsexporte für 20,71 Milliarden Euro genehmigt, davon 6,23 Milliarden für die Ukraine; vorläufige Zahlen",
-   "q": "taz (nach dpa)",
-   "u": "https://taz.de/Vorlaeufige-Bilanz-fuer-2026/!6241159/"
+   "z": "2026-12-28T15:22:00+01:00",
+   "t": "Nach dem Hauseinsturz in Leverkusen-Alkenrath hat die Feuerwehr laut Einsatzleiter zwei Tote geborgen und vermutet mindestens zehn weitere Menschen unter den Trümmern; die Ursache ist unbekannt",
+   "q": "infranken",
+   "u": "https://www.infranken.de/deutschland/hauseinsturz-leverkusen-zwei-tote-vier-ueberlebende-elf-vermisste-feuerwehr-widerspricht-geruechten-art-6421348"
   },
   {
-   "z": "2026-12-28T15:20:00+01:00",
-   "t": "Kuba bricht nach dem US-Luftangriff auf den Hafen von Havanna die diplomatischen Beziehungen zu den USA ab; Kubas Präsident meldet einen Verletzten, Trumps Angaben zu zerstörten Waffen sind nicht unabhängig geprüft",
-   "q": "t-online",
-   "u": "https://www.t-online.de/nachrichten/ausland/internationale-politik/id_101595164/kuba-bricht-beziehungen-zu-usa-ab-diplomaten-muessen-ausreisen.html"
+   "z": "2026-12-29T00:01:00+01:00",
+   "t": "SPD-Fraktionsgeschäftsführer Wiese will die Kanzlerwahl laut dpa offen oder namentlich statt geheim abhalten",
+   "q": "Handelsblatt (dpa)",
+   "u": "https://www.handelsblatt.com/politik/deutschland/bundestag-spd-fraktionsmanager-will-geheime-kanzlerwahl-abschaffen/100280711.html"
   },
   {
-   "z": "2026-12-28T16:00:00+01:00",
-   "t": "Trump sagt auf einer Pressekonferenz, das militärische Ziel in Kuba sei erreicht, und zeigt sich laut Ticker offen für Gespräche, aber nicht lange (Eigenangabe)",
-   "q": "watson",
-   "u": "https://watson.ch/international/liveticker/877330465-us-angriff-auf-kuba-im-ticker-donald-trump-kuendigt-pressekonferenz-an"
+   "z": "2026-12-29T00:26:00+01:00",
+   "t": "Der UN-Sicherheitsrat berät heute um 16 Uhr MEZ über den US-Angriff auf Kuba; laut Guterres verstoßen die Angriffe gegen das Völkerrecht, die US-Angaben zum getroffenen Ziel sind Eigenangaben",
+   "q": "ORF",
+   "u": "https://orf.at/stories/3452241/"
   }
  ]
 };
