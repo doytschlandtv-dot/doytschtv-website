@@ -69,7 +69,7 @@ window.BRIEFINGS = [
      {
       "typ": "fakten",
       "label": "Warum 12 Uhr zählt",
-      "titel": "Erhöhen dürfen sie nur mittags.",
+      "titel": "Tankstellen dürfen nur mittags erhöhen.",
       "text": "Bis 31. Dezember gilt: eine Erhöhung am Tag, um 12 Uhr. Der ADAC riet schon zum 30. Dezember, weil Preise vorher steigen können. Sonst: Silvester vor 12 Uhr.",
       "quelle": "§ 2 KPAnG, aufgehoben zum 1.1.2027 (BGBl. 2026 I Nr. 412); ADAC, 30.12.2026"
      },
