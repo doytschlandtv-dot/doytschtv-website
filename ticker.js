@@ -23,16 +23,16 @@ window.TICKER = {
    "u": "https://www.tagesschau.de/ausland/amerika/un-sicherheitsrat-usa-kuba-100.html"
   },
   {
-   "z": "2026-12-30T04:59:00+01:00",
-   "t": "Russland greift laut ukrainischen Angaben vor der Feuerpause zum Jahreswechsel Kiew an, mindestens ein Mensch kam ums Leben",
-   "q": "tagesschau.de",
-   "u": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-waffenruhe-100.html"
+   "z": "2026-12-30T04:53:00+01:00",
+   "t": "Nach dem Hauseinsturz in Leverkusen sind laut dpa sechs Tote geborgen, zwei Menschen werden noch vermisst (Stand 4.53 Uhr)",
+   "q": "t-online (dpa)",
+   "u": "https://www.t-online.de/nachrichten/panorama/ungluecke/id_101596832/leverkusen-weitere-leichen-aus-eingestuerztem-haus-geborgen.html"
   },
   {
-   "z": "2026-12-30T05:29:00+01:00",
-   "t": "Nach dem Hauseinsturz in Leverkusen sind laut tagesschau.de sieben Tote geborgen, eine Person wird noch vermisst",
+   "z": "2026-12-30T04:59:00+01:00",
+   "t": "Russland greift laut ukrainischen Angaben vor der Feuerpause Kiew und Umgebung an, in Browary kam mindestens ein Mensch ums Leben",
    "q": "tagesschau.de",
-   "u": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html"
+   "u": "https://www.news.de/politik/860304229/toter-und-verletzte-bei-angriffen-auf-ukraine-kurz-vor-feuerpause-news-der-dpa-aktuell-zu-krieg-und-konflikten/1/"
   }
  ]
 };

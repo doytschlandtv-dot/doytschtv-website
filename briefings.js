@@ -7,19 +7,19 @@ window.BRIEFINGS = [
    "dauer": null,
    "themen": [
     "Kuba: Im UN-Sicherheitsrat nennt Guterres den US-Angriff einen Bruch des Völkerrechts; der US-Botschafter verteidigt ihn",
-    "Leverkusen: Nach dem Hauseinsturz sind laut tagesschau.de sieben Tote geborgen, eine Person wird noch vermisst",
+    "Leverkusen: Nach dem Hauseinsturz sind laut dpa sechs Tote geborgen, zwei Menschen werden noch vermisst (Stand 4.53 Uhr)",
     "Galeria: Das Insolvenzverfahren wird am 1. Januar eröffnet, über die Standorte wird im Januar entschieden",
     "Spanien: König beauftragt Feijóo mit der Regierungsbildung; Vox kündigt 52 Stimmen für ihn an",
     "Heute und diese Woche: Fed-Protokoll um 20 Uhr, CCC-Kongress endet, am Donnerstag Silvester"
    ],
    "text": [
     "Guten Morgen. Hier ist dein Morning Briefing von DoytschlandTv für Mittwoch, den 30. Dezember.",
-    "Kuba: Im UN-Sicherheitsrat hat UN-Generalsekretär António Guterres den US-Militärangriff auf Kuba einen Bruch des Völkerrechts genannt und beide Länder zu äußerster Zurückhaltung aufgerufen. Für Guterres war es nach zehn Jahren im Amt der letzte Auftritt im Sicherheitsrat. Russland und China sprachen von einem eklatanten Verstoß gegen das Völkerrecht. Der US-Botschafter Mike Waltz verteidigte den Schlag: Kuba gefährde mit seinem Drohnen- und Raketenprogramm die USA, der Angriff sei bewusst nachts ausgeführt worden, um zivile Opfer zu vermeiden; das sind Angaben der US-Seite. Nur Kolumbien und Argentinien rechtfertigten den Angriff. Großbritannien erklärte, es habe keine Beweise gesehen, die eine Militäraktion im Einklang mit dem Völkerrecht rechtfertigen. Eine bindende Resolution wäre laut tagesschau.de am Veto der USA gescheitert (tagesschau.de, 30.12.2026).",
-    "Leverkusen: Nach dem Einsturz des Mehrfamilienhauses in Alkenrath sind laut tagesschau.de-Liveblog (Stand 30.12., 5.29 Uhr) sieben Tote geborgen worden; eine Person wird noch vermisst und unter den Trümmern vermutet. Am Dienstag wurde bekannt, dass gegen einen 56-jährigen Deutschen ermittelt wird. Die Ursache ist weiter nicht abschließend geklärt; es gilt die Unschuldsvermutung. Die Feuerwehr hatte am Dienstag erklärt, die Hoffnung auf Überlebende nicht aufzugeben (tagesschau.de, 30.12.2026).",
-    "Galeria: Das Insolvenzverfahren für die Warenhauskette wird zum 1. Januar 2027 eröffnet. Das Unternehmen und das Amtsgericht Düsseldorf bestätigten den Termin; Insolvenzverwalter bleibt Frank Kebekus. Ab dann zahlt Galeria die Löhne der rund 12.000 Beschäftigten wieder selbst, von Oktober bis Dezember lief das über das Insolvenzgeld. Über die Zukunft der einzelnen Standorte soll im Januar entschieden werden. Für die Filialen Berlin Kurfürstendamm, Köln Hohe Straße und München Rotkreuzplatz laufen die Mietverträge im Frühjahr 2027 aus. Mehrere Investoren haben laut Galeria Interesse (tagesschau.de, 29.12.2026).",
+    "Kuba: Im UN-Sicherheitsrat hat UN-Generalsekretär António Guterres den US-Militärangriff auf Kuba einen Bruch des Völkerrechts genannt und beide Länder zu äußerster Zurückhaltung aufgerufen. Für Guterres war es nach zehn Jahren im Amt der letzte Auftritt im Sicherheitsrat. Russland nannte den Einsatz rechtswidrig, China sprach von einem schweren Verstoß gegen das Völkerrecht. Der US-Botschafter Mike Waltz verteidigte den Schlag: Kuba gefährde mit seinem Drohnen- und Raketenprogramm die USA, der Angriff sei bewusst nachts ausgeführt worden, um zivile Opfer zu vermeiden; das sind Angaben der US-Seite. Kolumbien stellte sich hinter die USA. Argentinien verurteilte den Angriff nicht und kritisierte vor allem Kubas Regierung. Großbritannien erklärte, es habe keine Beweise gesehen, die eine Militäraktion im Einklang mit dem Völkerrecht rechtfertigen. Eine bindende Resolution wäre laut tagesschau.de am Veto der USA gescheitert (tagesschau.de, 30.12.2026).",
+    "Leverkusen: Nach dem Einsturz des Mehrfamilienhauses in Alkenrath sind laut dpa (Stand 30.12., 4.53 Uhr) sechs Tote geborgen worden; zwei Menschen werden noch vermisst. Am Dienstag wurde bekannt, dass gegen einen 56-jährigen Deutschen ermittelt wird. Die Ursache ist weiter nicht abschließend geklärt; es gilt die Unschuldsvermutung. Die Feuerwehr hatte am Dienstag erklärt, die Hoffnung auf Überlebende nicht aufzugeben (dpa/t-online, 30.12.2026).",
+    "Galeria: Das Insolvenzverfahren für die Warenhauskette wird zum 1. Januar 2027 eröffnet. Das Unternehmen und das Amtsgericht Düsseldorf bestätigten den Termin; Insolvenzverwalter soll Frank Kebekus werden, bisher vorläufiger Verwalter. Ab dann zahlt Galeria die Löhne der rund 12.000 Beschäftigten wieder selbst, von Oktober bis Dezember lief das über das Insolvenzgeld. Über die Zukunft der einzelnen Standorte soll im Januar entschieden werden. Für die Filialen Berlin Kurfürstendamm, Köln Hohe Straße und München Rotkreuzplatz laufen die Mietverträge im Frühjahr 2027 aus. Mehrere Investoren haben laut Galeria Interesse (tagesschau.de, 29.12.2026).",
     "Spanien: König Felipe VI. hat Alberto Núñez Feijóo, den Vorsitzenden der konservativen Volkspartei PP, mit der Regierungsbildung beauftragt. Die PP hatte die Wahl am 29. November gewonnen, die absolute Mehrheit von 176 Sitzen aber verfehlt. Vox-Chef Santiago Abascal kündigte an, dass alle 52 Abgeordneten seiner Fraktion für Feijóo stimmen; mit zwei Abgeordneten der Regionalpartei UPN käme das rechte Lager auf 186 von 350 Sitzen. Ob Vox in die Regierung eintritt oder eine PP-Regierung nur stützt, ist offen (tagesschau.de, 29.12.2026).",
     "Zahl des Tages: 186. Auf so viele der 350 Sitze im spanischen Abgeordnetenhaus kommt das rechte Lager laut tagesschau.de zusammen, 10 mehr als die nötigen 176 (tagesschau.de, 29.12.2026).",
-    "Heute: Um 20 Uhr erscheint das Protokoll der Fed-Sitzung vom 9. Dezember. In Hamburg endet der Kongress des Chaos Computer Clubs. Russland und die Ukraine wollen laut tagesschau.de heute und morgen Kriegsgefangene austauschen (dpa-AFX Tagesvorschau, 29.12.2026; tagesschau.de, 30.12.2026).",
+    "Heute: Um 20 Uhr erscheint das Protokoll der Fed-Sitzung vom 8. und 9. Dezember. In Hamburg endet der Kongress des Chaos Computer Clubs. Russland und die Ukraine wollen laut tagesschau.de heute und morgen Kriegsgefangene austauschen (dpa-AFX Tagesvorschau, 29.12.2026; tagesschau.de, 30.12.2026).",
     "Diese Woche: Am Donnerstag, 31. Dezember, ist Silvester; die Börse Frankfurt bleibt geschlossen. Für Silvester und Neujahr ist eine zweitägige Feuerpause in der Ukraine vereinbart. Am Freitag, 1. Januar, ist Neujahr, an diesem Tag beginnt auch das Galeria-Insolvenzverfahren (dpa-AFX Wochenvorschau, 29.12.2026; tagesschau.de, 29./30.12.2026)."
    ]
   },
@@ -40,7 +40,7 @@ window.BRIEFINGS = [
      },
      {
       "kopf": "Hauseinsturz Leverkusen",
-      "text": "Laut tagesschau.de sieben Tote geborgen, eine Person wird noch vermisst."
+      "text": "Laut dpa sechs Tote geborgen, zwei Menschen werden noch vermisst."
      },
      {
       "kopf": "Galeria",
@@ -51,7 +51,7 @@ window.BRIEFINGS = [
       "text": "König beauftragt Feijóo mit der Regierungsbildung; Vox sagt 52 Stimmen zu."
      }
     ],
-    "quelle": "tagesschau.de 29./30.12. · Mit KI erstellt"
+    "quelle": "tagesschau.de, dpa 29./30.12. · Mit KI erstellt"
    }
   ]
  },
