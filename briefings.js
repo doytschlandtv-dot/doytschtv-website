@@ -40,23 +40,11 @@ window.BRIEFINGS = [
       }
      },
      {
-      "typ": "betrifft",
+      "typ": "zahl",
+      "theme": "light",
       "label": "Ab 1. Januar, das ist sicher",
-      "titel": "16,7 Cent mehr Steuer je Liter.",
-      "punkte": [
-       {
-        "kopf": "25 Liter: 4,18 Euro",
-        "text": "Ein halb voller 50-Liter-Tank."
-       },
-       {
-        "kopf": "40 Liter: 6,68 Euro",
-        "text": "Im 50-Liter-Tank sind noch 10 Liter."
-       },
-       {
-        "kopf": "50 Liter: 8,35 Euro",
-        "text": "Einmal von leer bis voll."
-       }
-      ],
+      "zahl": "8,35 Euro",
+      "text": "So viel mehr Steuer bei 50 Litern, einmal von leer bis voll: 16,7 Cent je Liter. 40 Liter (noch 10 im Tank): 6,68 Euro. 25 Liter (halb voll): 4,18 Euro.",
       "quelle": "Zoll, 29.9.2026: 14,04 Cent je Liter; eigene Rechnung mit 19 Prozent Mehrwertsteuer"
      },
      {
