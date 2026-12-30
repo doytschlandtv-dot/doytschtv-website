@@ -2,31 +2,37 @@
    Format: {z: Zeitpunkt der Quelle (ISO), t: Meldung in einem Satz, q: Quelle, u: Link}.
    Meldungen, die älter als 24 Stunden sind, blendet die Startseite von selbst aus. stand = letzte Durchsicht. */
 window.TICKER = {
- "stand": "2026-12-29T21:42:49+01:00",
+ "stand": "2026-12-30T05:55:47+01:00",
  "items": [
   {
-   "z": "2026-12-29T00:01:00+01:00",
-   "t": "SPD-Fraktionsgeschäftsführer Wiese will die Kanzlerwahl laut dpa offen oder namentlich statt geheim abhalten",
-   "q": "Handelsblatt (dpa)",
-   "u": "https://www.handelsblatt.com/politik/deutschland/bundestag-spd-fraktionsmanager-will-geheime-kanzlerwahl-abschaffen/100280711.html"
+   "z": "2026-12-29T16:01:00+01:00",
+   "t": "Das Insolvenzverfahren für die Warenhauskette Galeria wird laut Unternehmen und Amtsgericht Düsseldorf am 1. Januar eröffnet",
+   "q": "tagesschau.de",
+   "u": "https://www.tagesschau.de/wirtschaft/unternehmen/galeria-insolvenz-106.html"
   },
   {
-   "z": "2026-12-29T11:50:00+01:00",
-   "t": "Das BSW nominiert laut ZDFheute den früheren Generalinspekteur Harald Kujat für das Bundespräsidentenamt, gewählt wird am 30. Januar",
-   "q": "ZDFheute",
-   "u": "https://www.zdfheute.de/politik/deutschland/bsw-bundespraesident-wahl-kandidat-kujat-100.html"
+   "z": "2026-12-29T16:38:00+01:00",
+   "t": "Spaniens König beauftragt Feijóo mit der Regierungsbildung; Vox-Chef Abascal kündigt laut tagesschau.de die Stimmen aller 52 Abgeordneten an",
+   "q": "tagesschau.de",
+   "u": "https://www.tagesschau.de/ausland/europa/spanien-regierungsbildung-fejioo-100.html"
   },
   {
-   "z": "2026-12-29T17:54:00+01:00",
-   "t": "Im UN-Sicherheitsrat nennt Guterres den US-Angriff auf Kuba einen Verstoß gegen das Völkerrecht, der US-Botschafter verteidigt ihn",
-   "q": "Handelsblatt",
-   "u": "https://www.handelsblatt.com/politik/international/usa-russland-und-china-verurteilen-angriff-auf-kuba-im-un-sicherheitsrat/29669594.html"
+   "z": "2026-12-30T03:49:00+01:00",
+   "t": "Im UN-Sicherheitsrat nennt Guterres den US-Angriff auf Kuba einen Bruch des Völkerrechts, der US-Botschafter verteidigt ihn",
+   "q": "tagesschau.de",
+   "u": "https://www.tagesschau.de/ausland/amerika/un-sicherheitsrat-usa-kuba-100.html"
   },
   {
-   "z": "2026-12-29T18:30:00+01:00",
-   "t": "Nach dem Hauseinsturz in Leverkusen-Alkenrath sind vier Tote geborgen, vier Menschen werden noch vermutet; die Ursache ist ungeklärt",
-   "q": "infranken",
-   "u": "https://www.infranken.de/deutschland/hauseinsturz-in-leverkusen-polizei-ermittelt-gegen-bewohner-drittes-und-viertes-todesopfer-geborgen-art-6421348"
+   "z": "2026-12-30T04:59:00+01:00",
+   "t": "Russland greift laut ukrainischen Angaben vor der Feuerpause zum Jahreswechsel Kiew an, mindestens ein Mensch kam ums Leben",
+   "q": "tagesschau.de",
+   "u": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-waffenruhe-100.html"
+  },
+  {
+   "z": "2026-12-30T05:29:00+01:00",
+   "t": "Nach dem Hauseinsturz in Leverkusen sind laut tagesschau.de sieben Tote geborgen, eine Person wird noch vermisst",
+   "q": "tagesschau.de",
+   "u": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html"
   }
  ]
 };
