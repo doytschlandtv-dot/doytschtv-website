@@ -24,7 +24,89 @@ window.BRIEFINGS = [
    ]
   },
   "abend": null,
-  "karussells": [],
+  "karussells": [
+   {
+    "zusatz": true,
+    "thema": "Volltanken bis 31. Dezember, 12 Uhr: Was bringt das?",
+    "caption": "Am 31. Dezember 2026 endet der Tankrabatt. Ab 1. Januar ist die Steuer auf Benzin und Diesel wieder 16,7 Cent je Liter höher, Mehrwertsteuer eingerechnet.\n\nWas macht das aus?\n25 Liter: 4,18 Euro\n40 Liter: 6,68 Euro\n50 Liter: 8,35 Euro\n\nWarum 12 Uhr? Bis zum 31. Dezember dürfen Tankstellen ihre Preise nur einmal am Tag erhöhen, um 12 Uhr. Laut ADAC springt der Preis dann oft um mehr als 20 Cent je Liter. Deshalb ist es kurz vorher meist am günstigsten. Ab 1. Januar fällt die Regel weg.\n\nWichtig: Der ADAC riet, möglichst schon am 30. Dezember zu tanken, weil die Preise vor dem Jahreswechsel steigen können. An Silvester ist vor 12 Uhr noch einmal Gelegenheit.\n\nWie stark der Preis an deiner Tankstelle steigt, steht nicht fest. Die Steuer richtet sich danach, wann der Sprit das Tanklager oder die Raffinerie verlässt. Den Preis setzt die Tankstelle.\n\nLohnt sich ein Umweg? 10 Kilometer extra kosten rund 1,30 Euro, gerechnet mit 7 Litern auf 100 Kilometer und 1,83 Euro je Liter. So viel sparst du bei der Steuer erst ab etwa 8 Litern.\n\nVergleiche vorher die Preise in einer Tank-App. Der Spritpreisdeckel gilt erst ab 6. Januar.\n\nSchick das jemandem, der noch tanken muss. Folge uns: Wir erklären regelmäßig, was sich für dich ändert. Stand: 30.12.2026. Quellen auf unserer Website, Link in der Bio.\n\nSymbolfotos: Santeri Viinamäki (2), CC BY-SA 4.0, und Thiemo Schuff, CC BY-SA 3.0 DE, Wikimedia Commons, bearbeitet.\n\nMit KI erstellt und automatisch veröffentlicht.",
+    "hashtags": "#doytschlandtv #tanken #tankrabatt #spritpreise #silvester",
+    "slides": [
+     {
+      "typ": "cover",
+      "titel": "Volltanken bis 31. Dezember, 12 Uhr: Was bringt das?",
+      "kicker": "Der Tankrabatt endet",
+      "bild": {
+       "url": "cover-tanken-2026-12-30.jpg"
+      }
+     },
+     {
+      "typ": "betrifft",
+      "label": "Ab 1. Januar, das ist sicher",
+      "titel": "16,7 Cent mehr Steuer je Liter.",
+      "punkte": [
+       {
+        "kopf": "25 Liter: 4,18 Euro",
+        "text": "Ein halb voller 50-Liter-Tank."
+       },
+       {
+        "kopf": "40 Liter: 6,68 Euro",
+        "text": "Im 50-Liter-Tank sind noch 10 Liter."
+       },
+       {
+        "kopf": "50 Liter: 8,35 Euro",
+        "text": "Einmal von leer bis voll."
+       }
+      ],
+      "quelle": "Zoll, 29.9.2026: 14,04 Cent je Liter; eigene Rechnung mit 19 Prozent Mehrwertsteuer"
+     },
+     {
+      "typ": "zahl",
+      "label": "Oft wichtiger: die Uhrzeit",
+      "zahl": "20 Cent",
+      "text": "Oft um mehr als so viel springt der Literpreis laut ADAC um 12 Uhr nach oben. Kurz vorher ist es meist am günstigsten.",
+      "quelle": "ADAC, 30.12.2026"
+     },
+     {
+      "typ": "fakten",
+      "label": "Warum 12 Uhr zählt",
+      "titel": "Erhöhen dürfen sie nur mittags.",
+      "text": "Bis 31. Dezember gilt: eine Erhöhung am Tag, um 12 Uhr. Der ADAC riet schon zum 30. Dezember, weil Preise vorher steigen können. Sonst: Silvester vor 12 Uhr.",
+      "quelle": "§ 2 KPAnG, aufgehoben zum 1.1.2027 (BGBl. 2026 I Nr. 412); ADAC, 30.12.2026"
+     },
+     {
+      "typ": "cover",
+      "titel": "Versteuert wird ab Tanklager, nicht an der Zapfsäule",
+      "kicker": "Es zählt der Tag der Auslieferung, den Preis setzt die Tankstelle",
+      "bild": {
+       "url": "cover-tanken-lieferung-2026-12-30.jpg"
+      }
+     },
+     {
+      "typ": "einordnung",
+      "label": "Lohnt sich ein Umweg?",
+      "titel": "10 Kilometer extra kosten rund 1,30 Euro.",
+      "text": "Bei 7 Litern auf 100 km und 1,83 Euro je Liter. So viel sparst du bei der Steuer erst ab etwa 8 Litern.",
+      "quelle": "Eigene Beispielrechnung; Preis Super E10 am 29.12.2026: Tankerkönig über infranken.de"
+     },
+     {
+      "typ": "cover",
+      "titel": "ADAC rät: höchstens 10 Liter im Auto",
+      "kicker": "Vorrat im Kanister? Nur zugelassen und im Kofferraum gesichert",
+      "bild": {
+       "url": "cover-tanken-kanister-2026-12-30.jpg"
+      }
+     },
+     {
+      "typ": "cta",
+      "frage": "Fährst du extra tanken?",
+      "zeilen": [
+       "Schick das jemandem mit leerem Tank.",
+       "Folge uns: Wir erklären, was sich ändert."
+      ]
+     }
+    ]
+   }
+  ],
   "storys": [
    {
     "zusatz": true,
@@ -52,6 +134,27 @@ window.BRIEFINGS = [
      }
     ],
     "quelle": "tagesschau.de, dpa 29./30.12. · Mit KI erstellt"
+   },
+   {
+    "zusatz": true,
+    "art": "nachricht",
+    "band": "Erklärt",
+    "kicker": "Bis 31. Dezember, 12 Uhr",
+    "titel": "Volltanken: Was bringt das?",
+    "rot": "Was bringt das?",
+    "text": "Bei 50 Litern macht die Steuer 8,35 Euro aus. Um 12 Uhr springt der Preis laut ADAC oft um mehr als 20 Cent je Liter. Mehr im Karussell, Link in der Bio.",
+    "quelle": "Zoll; ADAC, 30.12.2026 · Mit KI erstellt",
+    "theme": "dark",
+    "bild": {
+     "url": "bild-tanken-2026-12-30.jpg",
+     "karte": true,
+     "fokus": 0.5,
+     "unter": "Quelle: Zoll; ADAC · Symbolfoto: S. Viinamäki, CC BY-SA 4.0 · Mit KI erstellt",
+     "urheber": "Santeri Viinamäki",
+     "lizenz": "CC BY-SA 4.0",
+     "quelle": "Wikimedia Commons",
+     "seite": "https://commons.wikimedia.org/wiki/File:Fueling_Car.jpg"
+    }
    }
   ]
  },
