@@ -44,14 +44,14 @@ window.BRIEFINGS = [
       "theme": "light",
       "label": "Ab 1. Januar, das ist sicher",
       "zahl": "8,35 Euro",
-      "text": "So viel mehr Steuer bei 50 Litern, einmal von leer bis voll: 16,7 Cent je Liter. 40 Liter (noch 10 im Tank): 6,68 Euro. 25 Liter (halb voll): 4,18 Euro.",
+      "text": "So viel mehr Steuer fällt bei 50 Litern an. Bei 40 Litern sind es 6,68 Euro, bei 25 Litern 4,18 Euro. Das sind 16,7 Cent je Liter.",
       "quelle": "Zoll, 29.9.2026: 14,04 Cent je Liter; eigene Rechnung mit 19 Prozent Mehrwertsteuer"
      },
      {
       "typ": "zahl",
       "label": "Oft wichtiger: die Uhrzeit",
       "zahl": "20 Cent",
-      "text": "Oft um mehr als so viel springt der Literpreis laut ADAC um 12 Uhr nach oben. Kurz vorher ist es meist am günstigsten.",
+      "text": "Um mehr als diesen Betrag springt der Literpreis um 12 Uhr oft nach oben, sagt der ADAC. Kurz vorher ist es meist am günstigsten.",
       "quelle": "ADAC, 30.12.2026"
      },
      {
@@ -130,7 +130,7 @@ window.BRIEFINGS = [
     "kicker": "Bis 31. Dezember, 12 Uhr",
     "titel": "Volltanken: Was bringt das?",
     "rot": "Was bringt das?",
-    "text": "Bei 50 Litern macht die Steuer 8,35 Euro aus. Um 12 Uhr springt der Preis laut ADAC oft um mehr als 20 Cent je Liter. Mehr im Karussell, Link in der Bio.",
+    "text": "Ab 1. Januar steigt die Steuer bei 50 Litern um 8,35 Euro. Um 12 Uhr springt der Preis laut ADAC oft um mehr als 20 Cent je Liter. Mehr im Karussell, Link in der Bio.",
     "quelle": "Zoll; ADAC, 30.12.2026 · Mit KI erstellt",
     "theme": "dark",
     "bild": {
